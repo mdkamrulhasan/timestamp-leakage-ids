@@ -1,0 +1,16 @@
+diff --git a/NLFlowLyzer/net_layer_flow_capturer/net_layer_flow_capturer.py b/NLFlowLyzer/net_layer_flow_capturer/net_layer_flow_capturer.py
+index 33b73f2..7da1e20 100644
+--- a/NLFlowLyzer/net_layer_flow_capturer/net_layer_flow_capturer.py
++++ b/NLFlowLyzer/net_layer_flow_capturer/net_layer_flow_capturer.py
+@@ -33,9 +33,8 @@ class NetLayerFlowCapturer:
+                 if not isinstance(eth.data, dpkt.ip.IP):
+                     continue
+                 ip = eth.data
+-                # if not isinstance(ip.data, dpkt.tcp.TCP) and \
+-                #     not isinstance(ip.data, dpkt.tcp.UDP):
+-                if not isinstance(ip.data, dpkt.tcp.TCP):
++                # admit UDP as the commented-out test intended (dpkt.udp, not dpkt.tcp)
++                if not isinstance(ip.data, (dpkt.tcp.TCP, dpkt.udp.UDP)):
+                     continue
+ 
+                 net_layer = ip.data

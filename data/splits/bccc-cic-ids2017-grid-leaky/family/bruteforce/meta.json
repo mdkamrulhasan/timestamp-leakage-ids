@@ -1,0 +1,14 @@
+{
+  "dataset": "bccc-cic-ids2017",
+  "n_rows": 2438052,
+  "seed": 0,
+  "grid": true,
+  "protocol": "family",
+  "held_out": "bruteforce",
+  "sizes": {
+    "train": 1744252,
+    "val": 193806,
+    "test": 499994,
+    "test_unseen": 15480
+  }
+}

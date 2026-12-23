@@ -1,0 +1,45 @@
+{
+  "n_test": 481100,
+  "n_benign": 245236,
+  "n_attack": 235864,
+  "auroc": 0.9999974319073195,
+  "pr_auc": 0.9999981441374608,
+  "fpr_test@0.01": 0.009865571667020068,
+  "tpr@0.01": 0.9999872808058882,
+  "macro_f1@0.01": 0.9949638333377169,
+  "fpr_test@0.001": 0.0008669934267399566,
+  "tpr@0.001": 0.9999533629549232,
+  "macro_f1@0.001": 0.9995350254059496,
+  "threshold_rule": "val-benign quantile, randomized ties (exact target FPR on validation)",
+  "by_label": {
+    "-": {
+      "n": 245236,
+      "flag@0.01": 0.009865571667020068,
+      "flag@0.001": 0.0008669934267399566
+    },
+    "gagfyt": {
+      "n": 35864,
+      "flag@0.01": 1.0,
+      "flag@0.001": 1.0
+    },
+    "mirai": {
+      "n": 200000,
+      "flag@0.01": 0.999985,
+      "flag@0.001": 0.999945
+    }
+  },
+  "dataset": "bccc-aposemat-iot-bot-2024-grid-leaky",
+  "protocol": "random",
+  "fold": "all",
+  "model": "xgb",
+  "feature_set": "raw",
+  "transform": "default",
+  "base_model": "xgb",
+  "epochs_run": null,
+  "seed": 1,
+  "n_train": 525521,
+  "n_features": 286,
+  "device": "cpu",
+  "fit_seconds": 37.84,
+  "score_us_per_flow": 1.597
+}

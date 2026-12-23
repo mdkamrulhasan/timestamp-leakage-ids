@@ -1,0 +1,12 @@
+{
+  "dataset": "bccc-cpacket-ids-2026",
+  "n_rows": 2051039,
+  "seed": 0,
+  "grid": true,
+  "protocol": "random",
+  "sizes": {
+    "train": 1435727,
+    "val": 205104,
+    "test": 410208
+  }
+}

@@ -1,0 +1,897 @@
+{
+ "n_flows": 122088,
+ "n_attack": 32573,
+ "n_features": 110,
+ "suspects_zeroed": [
+  "packets_iat_mean",
+  "packet_iat_max",
+  "packet_iat_min",
+  "packet_iat_total",
+  "fwd_packets_iat_mean",
+  "fwd_packets_iat_max",
+  "fwd_packets_iat_min",
+  "fwd_packets_iat_total",
+  "bwd_packets_iat_mean",
+  "bwd_packets_iat_max",
+  "bwd_packets_iat_min",
+  "bwd_packets_iat_total"
+ ],
+ "view": "fixed (epoch -> 0 in T2 suspect columns)",
+ "windows": [
+  {
+   "start": "2017-07-04 08:16",
+   "end": "2017-07-04 09:21",
+   "min": 65,
+   "n_attack": 470,
+   "label": "ftp-patator",
+   "labels": 1,
+   "n_benign": 3885
+  },
+  {
+   "start": "2017-07-04 13:06",
+   "end": "2017-07-04 14:11",
+   "min": 65,
+   "n_attack": 289,
+   "label": "ssh-patator",
+   "labels": 1,
+   "n_benign": 3196
+  },
+  {
+   "start": "2017-07-05 08:46",
+   "end": "2017-07-05 10:31",
+   "min": 105,
+   "n_attack": 18508,
+   "label": "dos_hulk",
+   "labels": 4,
+   "n_benign": 4827
+  },
+  {
+   "start": "2017-07-06 08:21",
+   "end": "2017-07-06 09:01",
+   "min": 40,
+   "n_attack": 140,
+   "label": "web_brute_force",
+   "labels": 1,
+   "n_benign": 1893
+  },
+  {
+   "start": "2017-07-06 09:11",
+   "end": "2017-07-06 09:41",
+   "min": 30,
+   "n_attack": 67,
+   "label": "web_xss",
+   "labels": 2,
+   "n_benign": 968
+  },
+  {
+   "start": "2017-07-07 09:01",
+   "end": "2017-07-07 09:11",
+   "min": 10,
+   "n_attack": 9,
+   "label": "botnet_ares",
+   "labels": 1,
+   "n_benign": 700
+  },
+  {
+   "start": "2017-07-07 09:21",
+   "end": "2017-07-07 15:16",
+   "min": 355,
+   "n_attack": 13082,
+   "label": "port_scan",
+   "labels": 3,
+   "n_benign": 13193
+  },
+  {
+   "start": "2017-07-07 15:56",
+   "end": "2017-07-07 16:01",
+   "min": 5,
+   "n_attack": 2,
+   "label": "botnet_ares",
+   "labels": 1,
+   "n_benign": 187
+  }
+ ],
+ "n_windows": 8,
+ "benign_in_windows": 0.3223,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "max_rows": 200000,
+ "A_fixed": {
+  "benign_in_windows": 0.3223,
+  "n_benign_in": 28849,
+  "n_benign_out": 60665,
+  "a_all": {
+   "auroc_mean": 0.5992,
+   "auroc_min": 0.5967,
+   "auroc_max": 0.6008,
+   "runs": 3,
+   "n_pos": 28849,
+   "n_neg": 60665
+  },
+  "b_hour_matched": {
+   "auroc_mean": 0.5912,
+   "auroc_min": 0.5899,
+   "auroc_max": 0.5935,
+   "runs": 3,
+   "n_pos": 28230,
+   "n_neg": 28230
+  },
+  "c_adjacent_hour_matched": {
+   "auroc_mean": 0.5749,
+   "auroc_min": 0.5738,
+   "auroc_max": 0.576,
+   "runs": 3,
+   "n_pos": 16980,
+   "n_neg": 16980
+  },
+  "placebo_hour_matched": {
+   "auroc_mean": 0.5753,
+   "auroc_min": 0.5367,
+   "auroc_max": 0.6089,
+   "runs": 9,
+   "n_pos": 15141,
+   "n_neg": 15141
+  },
+  "specific_to_windows": 0.0159,
+  "top_features_hour_matched": {
+   "bytes_rate": 0.516,
+   "fwd_bytes_rate": 0.516,
+   "fwd_packets_rate": 0.513,
+   "min_header_bytes": 0.488,
+   "max_header_bytes": 0.488
+  }
+ },
+ "A_as_released": {
+  "benign_in_windows": 0.3223,
+  "n_benign_in": 28849,
+  "n_benign_out": 60665,
+  "a_all": {
+   "auroc_mean": 0.8237,
+   "auroc_min": 0.8237,
+   "auroc_max": 0.8237,
+   "runs": 1,
+   "n_pos": 28849,
+   "n_neg": 60665
+  },
+  "b_hour_matched": {
+   "auroc_mean": 0.8128,
+   "auroc_min": 0.8128,
+   "auroc_max": 0.8128,
+   "runs": 1,
+   "n_pos": 28230,
+   "n_neg": 28230
+  },
+  "c_adjacent_hour_matched": {
+   "auroc_mean": 0.8007,
+   "auroc_min": 0.8007,
+   "auroc_max": 0.8007,
+   "runs": 1,
+   "n_pos": 16980,
+   "n_neg": 16980
+  },
+  "placebo_hour_matched": {
+   "auroc_mean": 0.8115,
+   "auroc_min": 0.8115,
+   "auroc_max": 0.8115,
+   "runs": 1,
+   "n_pos": 15141,
+   "n_neg": 15141
+  },
+  "specific_to_windows": 0.0013,
+  "top_features_hour_matched": {
+   "bwd_packets_iat_min": 0.531,
+   "bwd_packets_iat_mean": 0.528,
+   "bwd_packets_iat_total": 0.528,
+   "bwd_packets_iat_max": 0.527,
+   "fwd_packets_iat_min": 0.521
+  }
+ },
+ "B": {
+  "random": {
+   "summary": [
+    {
+     "model": "gbdt",
+     "fpr_val": 0.01,
+     "fpr_out": 0.00055,
+     "fpr_in": 0.00086,
+     "fpr_out_same_hours": 0.00056,
+     "ratio": 1.74057,
+     "ratio_lo": 0.77255,
+     "ratio_hi": 3.87659,
+     "tpr": 0.78429,
+     "n_test_benign_in": 14400.0,
+     "n_test_benign_out": 30357.0
+    },
+    {
+     "model": "iforest_benign_only",
+     "fpr_val": 0.01,
+     "fpr_out": 0.00975,
+     "fpr_in": 0.01111,
+     "fpr_out_same_hours": 0.00963,
+     "ratio": 1.13972,
+     "ratio_lo": 0.93415,
+     "ratio_hi": 1.37927,
+     "tpr": 0.00174,
+     "n_test_benign_in": 14400.0,
+     "n_test_benign_out": 30357.0
+    }
+   ],
+   "per_seed": [
+    {
+     "model": "gbdt",
+     "seed": 0,
+     "fpr_val": 0.01,
+     "fpr_out": 0.0004,
+     "fpr_in": 0.0007,
+     "fpr_out_same_hours": 0.0004,
+     "ratio": 1.75965,
+     "ratio_lo": 0.72353,
+     "ratio_hi": 3.77856,
+     "tpr": 0.78437,
+     "n_test_benign_in": 14384,
+     "n_test_benign_out": 30373
+    },
+    {
+     "model": "iforest_benign_only",
+     "seed": 0,
+     "fpr_val": 0.01,
+     "fpr_out": 0.00955,
+     "fpr_in": 0.01105,
+     "fpr_out_same_hours": 0.00947,
+     "ratio": 1.15773,
+     "ratio_lo": 0.94703,
+     "ratio_hi": 1.4132,
+     "tpr": 0.00135,
+     "n_test_benign_in": 14384,
+     "n_test_benign_out": 30373
+    },
+    {
+     "model": "gbdt",
+     "seed": 1,
+     "fpr_val": 0.01,
+     "fpr_out": 0.00089,
+     "fpr_in": 0.00104,
+     "fpr_out_same_hours": 0.0009,
+     "ratio": 1.17659,
+     "ratio_lo": 0.58328,
+     "ratio_hi": 2.11787,
+     "tpr": 0.78572,
+     "n_test_benign_in": 14355,
+     "n_test_benign_out": 30402
+    },
+    {
+     "model": "iforest_benign_only",
+     "seed": 1,
+     "fpr_val": 0.01,
+     "fpr_out": 0.0103,
+     "fpr_in": 0.0117,
+     "fpr_out_same_hours": 0.01006,
+     "ratio": 1.13675,
+     "ratio_lo": 0.94468,
+     "ratio_hi": 1.36259,
+     "tpr": 0.00209,
+     "n_test_benign_in": 14355,
+     "n_test_benign_out": 30402
+    },
+    {
+     "model": "gbdt",
+     "seed": 2,
+     "fpr_val": 0.01,
+     "fpr_out": 0.00036,
+     "fpr_in": 0.00083,
+     "fpr_out_same_hours": 0.00037,
+     "ratio": 2.28547,
+     "ratio_lo": 1.01084,
+     "ratio_hi": 5.73336,
+     "tpr": 0.78277,
+     "n_test_benign_in": 14461,
+     "n_test_benign_out": 30296
+    },
+    {
+     "model": "iforest_benign_only",
+     "seed": 2,
+     "fpr_val": 0.01,
+     "fpr_out": 0.00941,
+     "fpr_in": 0.01058,
+     "fpr_out_same_hours": 0.00936,
+     "ratio": 1.12469,
+     "ratio_lo": 0.91075,
+     "ratio_hi": 1.36202,
+     "tpr": 0.00178,
+     "n_test_benign_in": 14461,
+     "n_test_benign_out": 30296
+    }
+   ],
+   "per_window": [
+    {
+     "model": "gbdt",
+     "window": 0,
+     "start": "2017-07-04 08:16",
+     "end": "2017-07-04 09:21",
+     "label": "ftp-patator",
+     "n_benign_test": 5866,
+     "fpr": 0.00017,
+     "ci_lo": 3e-05,
+     "ci_hi": 0.00097
+    },
+    {
+     "model": "gbdt",
+     "window": 1,
+     "start": "2017-07-04 13:06",
+     "end": "2017-07-04 14:11",
+     "label": "ssh-patator",
+     "n_benign_test": 4790,
+     "fpr": 0.00209,
+     "ci_lo": 0.00113,
+     "ci_hi": 0.00384
+    },
+    {
+     "model": "gbdt",
+     "window": 2,
+     "start": "2017-07-05 08:46",
+     "end": "2017-07-05 10:31",
+     "label": "dos_hulk",
+     "n_benign_test": 7221,
+     "fpr": 0.00111,
+     "ci_lo": 0.00056,
+     "ci_hi": 0.00218
+    },
+    {
+     "model": "gbdt",
+     "window": 3,
+     "start": "2017-07-06 08:21",
+     "end": "2017-07-06 09:01",
+     "label": "web_brute_force",
+     "n_benign_test": 2851,
+     "fpr": 0.00105,
+     "ci_lo": 0.00036,
+     "ci_hi": 0.00309
+    },
+    {
+     "model": "gbdt",
+     "window": 4,
+     "start": "2017-07-06 09:11",
+     "end": "2017-07-06 09:41",
+     "label": "web_xss",
+     "n_benign_test": 1448,
+     "fpr": 0.00138,
+     "ci_lo": 0.00038,
+     "ci_hi": 0.00502
+    },
+    {
+     "model": "gbdt",
+     "window": 5,
+     "start": "2017-07-07 09:01",
+     "end": "2017-07-07 09:11",
+     "label": "botnet_ares",
+     "n_benign_test": 1022,
+     "fpr": 0.00098,
+     "ci_lo": 0.00017,
+     "ci_hi": 0.00552
+    },
+    {
+     "model": "gbdt",
+     "window": 6,
+     "start": "2017-07-07 09:21",
+     "end": "2017-07-07 15:16",
+     "label": "port_scan",
+     "n_benign_test": 19721,
+     "fpr": 0.00061,
+     "ci_lo": 0.00035,
+     "ci_hi": 0.00106
+    },
+    {
+     "model": "gbdt",
+     "window": 7,
+     "start": "2017-07-07 15:56",
+     "end": "2017-07-07 16:01",
+     "label": "botnet_ares",
+     "n_benign_test": 281,
+     "fpr": 0.0,
+     "ci_lo": -0.0,
+     "ci_hi": 0.01349
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 0,
+     "start": "2017-07-04 08:16",
+     "end": "2017-07-04 09:21",
+     "label": "ftp-patator",
+     "n_benign_test": 5866,
+     "fpr": 0.01722,
+     "ci_lo": 0.01419,
+     "ci_hi": 0.02088
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 1,
+     "start": "2017-07-04 13:06",
+     "end": "2017-07-04 14:11",
+     "label": "ssh-patator",
+     "n_benign_test": 4790,
+     "fpr": 0.0119,
+     "ci_lo": 0.0092,
+     "ci_hi": 0.01539
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 2,
+     "start": "2017-07-05 08:46",
+     "end": "2017-07-05 10:31",
+     "label": "dos_hulk",
+     "n_benign_test": 7221,
+     "fpr": 0.01399,
+     "ci_lo": 0.01153,
+     "ci_hi": 0.01697
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 3,
+     "start": "2017-07-06 08:21",
+     "end": "2017-07-06 09:01",
+     "label": "web_brute_force",
+     "n_benign_test": 2851,
+     "fpr": 0.00526,
+     "ci_lo": 0.00319,
+     "ci_hi": 0.00866
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 4,
+     "start": "2017-07-06 09:11",
+     "end": "2017-07-06 09:41",
+     "label": "web_xss",
+     "n_benign_test": 1448,
+     "fpr": 0.01105,
+     "ci_lo": 0.00681,
+     "ci_hi": 0.01787
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 5,
+     "start": "2017-07-07 09:01",
+     "end": "2017-07-07 09:11",
+     "label": "botnet_ares",
+     "n_benign_test": 1022,
+     "fpr": 0.00783,
+     "ci_lo": 0.00397,
+     "ci_hi": 0.01537
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 6,
+     "start": "2017-07-07 09:21",
+     "end": "2017-07-07 15:16",
+     "label": "port_scan",
+     "n_benign_test": 19721,
+     "fpr": 0.00898,
+     "ci_lo": 0.00775,
+     "ci_hi": 0.01039
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 7,
+     "start": "2017-07-07 15:56",
+     "end": "2017-07-07 16:01",
+     "label": "botnet_ares",
+     "n_benign_test": 281,
+     "fpr": 0.01779,
+     "ci_lo": 0.00762,
+     "ci_hi": 0.04097
+    }
+   ],
+   "seeds": 3
+  },
+  "blocked60min": {
+   "summary": [
+    {
+     "model": "gbdt",
+     "fpr_val": 0.01,
+     "fpr_out": 0.00215,
+     "fpr_in": 0.00266,
+     "fpr_out_same_hours": 0.00217,
+     "ratio": 1.66459,
+     "ratio_lo": 0.78492,
+     "ratio_hi": 4.22532,
+     "tpr": 0.60058,
+     "n_test_benign_in": 12352.0,
+     "n_test_benign_out": 26795.33333
+    },
+    {
+     "model": "iforest_benign_only",
+     "fpr_val": 0.01,
+     "fpr_out": 0.00858,
+     "fpr_in": 0.00848,
+     "fpr_out_same_hours": 0.00844,
+     "ratio": 0.98606,
+     "ratio_lo": 0.76997,
+     "ratio_hi": 1.25546,
+     "tpr": 0.00116,
+     "n_test_benign_in": 12352.0,
+     "n_test_benign_out": 26795.33333
+    }
+   ],
+   "per_seed": [
+    {
+     "model": "gbdt",
+     "seed": 0,
+     "fpr_val": 0.01,
+     "fpr_out": 0.00033,
+     "fpr_in": 0.00096,
+     "fpr_out_same_hours": 0.00029,
+     "ratio": 2.9421,
+     "ratio_lo": 1.20263,
+     "ratio_hi": 9.25442,
+     "tpr": 0.63496,
+     "n_test_benign_in": 13514,
+     "n_test_benign_out": 21409
+    },
+    {
+     "model": "iforest_benign_only",
+     "seed": 0,
+     "fpr_val": 0.01,
+     "fpr_out": 0.00883,
+     "fpr_in": 0.0091,
+     "fpr_out_same_hours": 0.00857,
+     "ratio": 1.03099,
+     "ratio_lo": 0.8143,
+     "ratio_hi": 1.30377,
+     "tpr": 0.00097,
+     "n_test_benign_in": 13514,
+     "n_test_benign_out": 21409
+    },
+    {
+     "model": "gbdt",
+     "seed": 1,
+     "fpr_val": 0.01,
+     "fpr_out": 0.00543,
+     "fpr_in": 0.0064,
+     "fpr_out_same_hours": 0.0055,
+     "ratio": 1.17777,
+     "ratio_lo": 0.88511,
+     "ratio_hi": 1.53664,
+     "tpr": 0.35983,
+     "n_test_benign_in": 13753,
+     "n_test_benign_out": 27610
+    },
+    {
+     "model": "iforest_benign_only",
+     "seed": 1,
+     "fpr_val": 0.01,
+     "fpr_out": 0.01116,
+     "fpr_in": 0.01083,
+     "fpr_out_same_hours": 0.01104,
+     "ratio": 0.97119,
+     "ratio_lo": 0.7999,
+     "ratio_hi": 1.17138,
+     "tpr": 0.0025,
+     "n_test_benign_in": 13753,
+     "n_test_benign_out": 27610
+    },
+    {
+     "model": "gbdt",
+     "seed": 2,
+     "fpr_val": 0.01,
+     "fpr_out": 0.0007,
+     "fpr_in": 0.00061,
+     "fpr_out_same_hours": 0.00072,
+     "ratio": 0.8739,
+     "ratio_lo": 0.26703,
+     "ratio_hi": 1.88489,
+     "tpr": 0.80695,
+     "n_test_benign_in": 9789,
+     "n_test_benign_out": 31367
+    },
+    {
+     "model": "iforest_benign_only",
+     "seed": 2,
+     "fpr_val": 0.01,
+     "fpr_out": 0.00577,
+     "fpr_in": 0.00552,
+     "fpr_out_same_hours": 0.0057,
+     "ratio": 0.95598,
+     "ratio_lo": 0.69571,
+     "ratio_hi": 1.29123,
+     "tpr": 0.0,
+     "n_test_benign_in": 9789,
+     "n_test_benign_out": 31367
+    }
+   ],
+   "per_window": [
+    {
+     "model": "gbdt",
+     "window": 0,
+     "start": "2017-07-04 08:16",
+     "end": "2017-07-04 09:21",
+     "label": "ftp-patator",
+     "n_benign_test": 2424,
+     "fpr": 0.00041,
+     "ci_lo": 7e-05,
+     "ci_hi": 0.00233
+    },
+    {
+     "model": "gbdt",
+     "window": 1,
+     "start": "2017-07-04 13:06",
+     "end": "2017-07-04 14:11",
+     "label": "ssh-patator",
+     "n_benign_test": 5844,
+     "fpr": 0.00462,
+     "ci_lo": 0.00318,
+     "ci_hi": 0.00671
+    },
+    {
+     "model": "gbdt",
+     "window": 2,
+     "start": "2017-07-05 08:46",
+     "end": "2017-07-05 10:31",
+     "label": "dos_hulk",
+     "n_benign_test": 8162,
+     "fpr": 0.00466,
+     "ci_lo": 0.00339,
+     "ci_hi": 0.00638
+    },
+    {
+     "model": "gbdt",
+     "window": 3,
+     "start": "2017-07-06 08:21",
+     "end": "2017-07-06 09:01",
+     "label": "web_brute_force",
+     "n_benign_test": 1893,
+     "fpr": 0.00053,
+     "ci_lo": 9e-05,
+     "ci_hi": 0.00299
+    },
+    {
+     "model": "gbdt",
+     "window": 4,
+     "start": "2017-07-06 09:11",
+     "end": "2017-07-06 09:41",
+     "label": "web_xss",
+     "n_benign_test": 968,
+     "fpr": 0.0,
+     "ci_lo": 0.0,
+     "ci_hi": 0.00395
+    },
+    {
+     "model": "gbdt",
+     "window": 6,
+     "start": "2017-07-07 09:21",
+     "end": "2017-07-07 15:16",
+     "label": "port_scan",
+     "n_benign_test": 17578,
+     "fpr": 0.00228,
+     "ci_lo": 0.00167,
+     "ci_hi": 0.0031
+    },
+    {
+     "model": "gbdt",
+     "window": 7,
+     "start": "2017-07-07 15:56",
+     "end": "2017-07-07 16:01",
+     "label": "botnet_ares",
+     "n_benign_test": 187,
+     "fpr": 0.0,
+     "ci_lo": 0.0,
+     "ci_hi": 0.02013
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 0,
+     "start": "2017-07-04 08:16",
+     "end": "2017-07-04 09:21",
+     "label": "ftp-patator",
+     "n_benign_test": 2424,
+     "fpr": 0.01031,
+     "ci_lo": 0.007,
+     "ci_hi": 0.01518
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 1,
+     "start": "2017-07-04 13:06",
+     "end": "2017-07-04 14:11",
+     "label": "ssh-patator",
+     "n_benign_test": 5844,
+     "fpr": 0.01027,
+     "ci_lo": 0.00799,
+     "ci_hi": 0.01319
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 2,
+     "start": "2017-07-05 08:46",
+     "end": "2017-07-05 10:31",
+     "label": "dos_hulk",
+     "n_benign_test": 8162,
+     "fpr": 0.01164,
+     "ci_lo": 0.00953,
+     "ci_hi": 0.01421
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 3,
+     "start": "2017-07-06 08:21",
+     "end": "2017-07-06 09:01",
+     "label": "web_brute_force",
+     "n_benign_test": 1893,
+     "fpr": 0.00317,
+     "ci_lo": 0.00145,
+     "ci_hi": 0.0069
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 4,
+     "start": "2017-07-06 09:11",
+     "end": "2017-07-06 09:41",
+     "label": "web_xss",
+     "n_benign_test": 968,
+     "fpr": 0.01136,
+     "ci_lo": 0.00636,
+     "ci_hi": 0.02023
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 6,
+     "start": "2017-07-07 09:21",
+     "end": "2017-07-07 15:16",
+     "label": "port_scan",
+     "n_benign_test": 17578,
+     "fpr": 0.00711,
+     "ci_lo": 0.00597,
+     "ci_hi": 0.00847
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 7,
+     "start": "2017-07-07 15:56",
+     "end": "2017-07-07 16:01",
+     "label": "botnet_ares",
+     "n_benign_test": 187,
+     "fpr": 0.02139,
+     "ci_lo": 0.00835,
+     "ci_hi": 0.0537
+    }
+   ],
+   "seeds": 3
+  }
+ },
+ "C": {
+  "blocked60min": {
+   "summary": [
+    {
+     "arm": "IN",
+     "n_benign_train": 13167.3333,
+     "n_attack_train": 17934.6667,
+     "auroc_all": 0.9742,
+     "auroc_vs_in": 0.9757,
+     "auroc_vs_out": 0.9733,
+     "tpr_at_val_thr": 0.6808,
+     "fpr_in": 0.0028,
+     "fpr_out": 0.0038,
+     "n_test_benign_in": 12352.0,
+     "n_test_benign_out": 26795.3333,
+     "n_test_attack": 14638.3333,
+     "auroc_all_sd": 0.0129,
+     "tpr_at_val_thr_sd": 0.11,
+     "fpr_in_sd": 0.0031,
+     "fpr_out_sd": 0.0022
+    },
+    {
+     "arm": "MIX",
+     "n_benign_train": 13167.3333,
+     "n_attack_train": 17934.6667,
+     "auroc_all": 0.9684,
+     "auroc_vs_in": 0.9703,
+     "auroc_vs_out": 0.9673,
+     "tpr_at_val_thr": 0.6033,
+     "fpr_in": 0.003,
+     "fpr_out": 0.0031,
+     "n_test_benign_in": 12352.0,
+     "n_test_benign_out": 26795.3333,
+     "n_test_attack": 14638.3333,
+     "auroc_all_sd": 0.0221,
+     "tpr_at_val_thr_sd": 0.2212,
+     "fpr_in_sd": 0.0036,
+     "fpr_out_sd": 0.0029
+    },
+    {
+     "arm": "OUT",
+     "n_benign_train": 13167.3333,
+     "n_attack_train": 17934.6667,
+     "auroc_all": 0.9713,
+     "auroc_vs_in": 0.9717,
+     "auroc_vs_out": 0.971,
+     "tpr_at_val_thr": 0.6506,
+     "fpr_in": 0.007,
+     "fpr_out": 0.0032,
+     "n_test_benign_in": 12352.0,
+     "n_test_benign_out": 26795.3333,
+     "n_test_attack": 14638.3333,
+     "auroc_all_sd": 0.0163,
+     "tpr_at_val_thr_sd": 0.1482,
+     "fpr_in_sd": 0.0098,
+     "fpr_out_sd": 0.0029
+    }
+   ],
+   "seeds": 3
+  },
+  "random": {
+   "summary": [
+    {
+     "arm": "IN",
+     "n_benign_train": 11585.3333,
+     "n_attack_train": 16286.0,
+     "auroc_all": 0.9948,
+     "auroc_vs_in": 0.996,
+     "auroc_vs_out": 0.9942,
+     "tpr_at_val_thr": 0.784,
+     "fpr_in": 0.0011,
+     "fpr_out": 0.001,
+     "n_test_benign_in": 14400.0,
+     "n_test_benign_out": 30357.0,
+     "n_test_attack": 16287.0,
+     "auroc_all_sd": 0.0001,
+     "tpr_at_val_thr_sd": 0.0023,
+     "fpr_in_sd": 0.0004,
+     "fpr_out_sd": 0.0006
+    },
+    {
+     "arm": "MIX",
+     "n_benign_train": 11585.3333,
+     "n_attack_train": 16286.0,
+     "auroc_all": 0.9947,
+     "auroc_vs_in": 0.9959,
+     "auroc_vs_out": 0.9942,
+     "tpr_at_val_thr": 0.7832,
+     "fpr_in": 0.0011,
+     "fpr_out": 0.001,
+     "n_test_benign_in": 14400.0,
+     "n_test_benign_out": 30357.0,
+     "n_test_attack": 16287.0,
+     "auroc_all_sd": 0.0001,
+     "tpr_at_val_thr_sd": 0.0007,
+     "fpr_in_sd": 0.0001,
+     "fpr_out_sd": 0.0003
+    },
+    {
+     "arm": "OUT",
+     "n_benign_train": 11585.3333,
+     "n_attack_train": 16286.0,
+     "auroc_all": 0.9948,
+     "auroc_vs_in": 0.9959,
+     "auroc_vs_out": 0.9942,
+     "tpr_at_val_thr": 0.7842,
+     "fpr_in": 0.0013,
+     "fpr_out": 0.001,
+     "n_test_benign_in": 14400.0,
+     "n_test_benign_out": 30357.0,
+     "n_test_attack": 16287.0,
+     "auroc_all_sd": 0.0002,
+     "tpr_at_val_thr_sd": 0.0017,
+     "fpr_in_sd": 0.0007,
+     "fpr_out_sd": 0.0005
+    }
+   ],
+   "seeds": 3
+  }
+ },
+ "timing_s": {
+  "prep": 0.4,
+  "A": 18.8,
+  "B": 33.7,
+  "C": 44.5
+ },
+ "spec": {
+  "display": "CIC-IDS2017 (BCCC, NTLFlowLyzer)",
+  "meter": "NTLFlowLyzer"
+ },
+ "sample": {
+  "frac": 0.05,
+  "seed": 0,
+  "keep_attacks": false
+ }
+}

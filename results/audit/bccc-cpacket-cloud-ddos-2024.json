@@ -1,0 +1,796 @@
+{
+ "info": {
+  "label_col": "activity",
+  "label_how": "config",
+  "dropped_rows": 2885,
+  "flag_col": "label",
+  "label_vs_flag": {
+   "attack-killall-v2": {
+    "0": 0,
+    "1": 299
+   },
+   "attack-killer-tcp": {
+    "0": 0,
+    "1": 333
+   },
+   "attack-tcp-bypass-v1": {
+    "0": 0,
+    "1": 6806
+   },
+   "attack-tcp-control": {
+    "0": 0,
+    "1": 309
+   },
+   "attack-tcp-flag-ack": {
+    "0": 0,
+    "1": 514
+   },
+   "attack-tcp-flag-ack-psh": {
+    "0": 0,
+    "1": 373
+   },
+   "attack-tcp-flag-mix": {
+    "0": 0,
+    "1": 374
+   },
+   "attack-tcp-flag-osyn": {
+    "0": 0,
+    "1": 45
+   },
+   "attack-tcp-flag-osynp": {
+    "0": 0,
+    "1": 36
+   },
+   "attack-tcp-flag-rst-ack": {
+    "0": 0,
+    "1": 83
+   },
+   "attack-tcp-flag-syn": {
+    "0": 0,
+    "1": 392
+   },
+   "attack-tcp-flag-syn-ack": {
+    "0": 0,
+    "1": 426
+   },
+   "attack-tcp-flag-syn-tfo": {
+    "0": 0,
+    "1": 188
+   },
+   "attack-tcp-flag-syn-time": {
+    "0": 0,
+    "1": 59
+   },
+   "attack-tcp-igmp": {
+    "0": 0,
+    "1": 357
+   },
+   "attack-tcp-syn": {
+    "0": 0,
+    "1": 330
+   },
+   "attack-tcp-valid-syn": {
+    "0": 0,
+    "1": 401
+   },
+   "benign": {
+    "0": 15024,
+    "1": 0
+   },
+   "benign-email-receive": {
+    "0": 89,
+    "1": 0
+   },
+   "benign-email-send": {
+    "0": 94,
+    "1": 0
+   },
+   "benign-ftp": {
+    "0": 23,
+    "1": 0
+   },
+   "benign-ssh": {
+    "0": 133,
+    "1": 0
+   },
+   "benign-systemic": {
+    "0": 2433,
+    "1": 0
+   },
+   "benign-telnet": {
+    "0": 241,
+    "1": 0
+   },
+   "benign-web_browsing_http-s": {
+    "0": 2627,
+    "1": 0
+   }
+  },
+  "time_col": "timestamp",
+  "time_how": "date string %Y-%m-%d %H:%M:%S.%f",
+  "time_implausible_rows": 0,
+  "time_unusable_rows": 0,
+  "time_unusable_by_file": {},
+  "t1_cols": [
+   "timestamp"
+  ],
+  "excluded_cols": [
+   "activity",
+   "dst_ip",
+   "dst_port",
+   "flow_id",
+   "label",
+   "row_in_file",
+   "source_file",
+   "src_ip",
+   "src_port",
+   "timestamp"
+  ]
+ },
+ "n_flows": 31989,
+ "n_attack": 11325,
+ "n_features": 300,
+ "thresholds": {
+  "t2_flows": 0.001,
+  "t3_rho": 0.9,
+  "t3_r2": 0.8,
+  "t4_auroc": 0.75,
+  "t5_gap": 0.05,
+  "oracle": 0.9
+ },
+ "T1": {
+  "columns": [
+   {
+    "column": "timestamp",
+    "numeric": false,
+    "spearman_with_time": null,
+    "caught_by_default_drop": true
+   }
+  ],
+  "missed_by_default_drop": [],
+  "flag": "present",
+  "time_col": "timestamp",
+  "time_parse": "date string %Y-%m-%d %H:%M:%S.%f"
+ },
+ "T2": {
+  "window": "capture period +/- 30 days (2023-11-14 09:05 .. 2024-01-18 16:53)",
+  "columns": {
+   "fwd_packets_iat_mean": {
+    "unit": "s",
+    "share_in_window": 0.59542,
+    "share_on_diagonal": 0.59542,
+    "clock_offset_h": 5.0
+   },
+   "fwd_packets_iat_max": {
+    "unit": "s",
+    "share_in_window": 0.59542,
+    "share_on_diagonal": 0.59542,
+    "clock_offset_h": 5.0
+   },
+   "fwd_packets_iat_min": {
+    "unit": "s",
+    "share_in_window": 0.59542,
+    "share_on_diagonal": 0.59542,
+    "clock_offset_h": 5.0
+   },
+   "fwd_packets_iat_total": {
+    "unit": "s",
+    "share_in_window": 0.59542,
+    "share_on_diagonal": 0.59542,
+    "clock_offset_h": 5.0
+   },
+   "fwd_packets_iat_median": {
+    "unit": "s",
+    "share_in_window": 0.59542,
+    "share_on_diagonal": 0.59542,
+    "clock_offset_h": 5.0
+   },
+   "fwd_packets_iat_mode": {
+    "unit": "s",
+    "share_in_window": 0.59542,
+    "share_on_diagonal": 0.59542,
+    "clock_offset_h": 5.0
+   },
+   "packets_iat_mean": {
+    "unit": "s",
+    "share_in_window": 0.49908,
+    "share_on_diagonal": 0.49908,
+    "clock_offset_h": 5.0
+   },
+   "packet_iat_max": {
+    "unit": "s",
+    "share_in_window": 0.49908,
+    "share_on_diagonal": 0.49908,
+    "clock_offset_h": 5.0
+   },
+   "packet_iat_min": {
+    "unit": "s",
+    "share_in_window": 0.49908,
+    "share_on_diagonal": 0.49908,
+    "clock_offset_h": 5.0
+   },
+   "packet_iat_total": {
+    "unit": "s",
+    "share_in_window": 0.49908,
+    "share_on_diagonal": 0.49908,
+    "clock_offset_h": 5.0
+   },
+   "packets_iat_median": {
+    "unit": "s",
+    "share_in_window": 0.49908,
+    "share_on_diagonal": 0.49908,
+    "clock_offset_h": 5.0
+   },
+   "packets_iat_mode": {
+    "unit": "s",
+    "share_in_window": 0.49908,
+    "share_on_diagonal": 0.49908,
+    "clock_offset_h": 5.0
+   },
+   "bwd_packets_iat_mean": {
+    "unit": "s",
+    "share_in_window": 0.21357,
+    "share_on_diagonal": 0.21357,
+    "clock_offset_h": 5.0
+   },
+   "bwd_packets_iat_max": {
+    "unit": "s",
+    "share_in_window": 0.21357,
+    "share_on_diagonal": 0.21357,
+    "clock_offset_h": 5.0
+   },
+   "bwd_packets_iat_min": {
+    "unit": "s",
+    "share_in_window": 0.21357,
+    "share_on_diagonal": 0.21357,
+    "clock_offset_h": 5.0
+   },
+   "bwd_packets_iat_total": {
+    "unit": "s",
+    "share_in_window": 0.21357,
+    "share_on_diagonal": 0.21357,
+    "clock_offset_h": 5.0
+   },
+   "bwd_packets_iat_median": {
+    "unit": "s",
+    "share_in_window": 0.21357,
+    "share_on_diagonal": 0.21357,
+    "clock_offset_h": 5.0
+   },
+   "bwd_packets_iat_mode": {
+    "unit": "s",
+    "share_in_window": 0.21357,
+    "share_on_diagonal": 0.21357,
+    "clock_offset_h": 5.0
+   }
+  },
+  "n_columns_in_window": 18,
+  "n_suspect_columns": 18,
+  "suspects": [
+   "packets_iat_mean",
+   "packet_iat_max",
+   "packet_iat_min",
+   "packet_iat_total",
+   "packets_iat_median",
+   "packets_iat_mode",
+   "fwd_packets_iat_mean",
+   "fwd_packets_iat_max",
+   "fwd_packets_iat_min",
+   "fwd_packets_iat_total",
+   "fwd_packets_iat_median",
+   "fwd_packets_iat_mode",
+   "bwd_packets_iat_mean",
+   "bwd_packets_iat_max",
+   "bwd_packets_iat_min",
+   "bwd_packets_iat_total",
+   "bwd_packets_iat_median",
+   "bwd_packets_iat_mode"
+  ],
+  "flows_with_epoch_value": 0.68974,
+  "flows_on_diagonal": 0.68974,
+  "flows_on_diagonal_benign": 0.69928,
+  "flows_on_diagonal_attack": 0.67232,
+  "flag": "LEAK",
+  "strength": {
+   "(a) suspect columns only, raw": {
+    "auroc": 0.9935,
+    "tpr_1pct": 0.8956,
+    "n_test": 15995,
+    "attack_test": 5663
+   },
+   "(b) suspect columns only, epoch -> 0": {
+    "auroc": 0.8381,
+    "tpr_1pct": 0.3175,
+    "n_test": 15995,
+    "attack_test": 5663
+   },
+   "(c) all features, raw": {
+    "auroc": 0.9976,
+    "tpr_1pct": 0.9541,
+    "n_test": 15995,
+    "attack_test": 5663
+   },
+   "(d) all features, epoch -> 0": {
+    "auroc": 0.9868,
+    "tpr_1pct": 0.8891,
+    "n_test": 15995,
+    "attack_test": 5663
+   }
+  }
+ },
+ "T3": {
+  "top_rho_benign": {
+   "fwd_packets_iat_median": 0.5127,
+   "fwd_packets_iat_mean": 0.5093,
+   "fwd_packets_iat_total": 0.5058,
+   "fwd_packets_iat_max": 0.5056,
+   "fwd_packets_iat_mode": 0.4684,
+   "fwd_packets_iat_min": 0.4642,
+   "bwd_payload_bytes_cov": 0.3846,
+   "bwd_skewness_header_bytes": 0.3804,
+   "bwd_payload_bytes_skewness": 0.3758,
+   "skewness_packets_delta_time": 0.3591
+  },
+  "max_abs_rho": 0.5127,
+  "monotone_columns": [],
+  "r2_benign_time": {
+   "r2_benign_time": 0.8696,
+   "mae_hours": 5.92,
+   "span_hours": 128.0,
+   "n": 20664,
+   "top_features": {
+    "fwd_packets_iat_median": 0.459,
+    "mode_fwd_packets_delta_len": 0.225,
+    "packets_iat_mode": 0.081,
+    "mean_packets_delta_time": 0.075,
+    "fwd_min_header_bytes": 0.029
+   }
+  },
+  "r2_benign_time_without_t2": {
+   "r2_benign_time": 0.5666,
+   "mae_hours": 19.38,
+   "span_hours": 128.0,
+   "n": 20664,
+   "top_features": {
+    "syn_flag_percentage_in_total": 0.374,
+    "fwd_mode_header_bytes": 0.214,
+    "mean_header_bytes_delta_len": 0.096,
+    "fwd_min_header_bytes": 0.066,
+    "duration": 0.041
+   }
+  },
+  "file_order_rho": 0.9993,
+  "flag": "warn"
+ },
+ "T4": {
+  "schedule": [
+   {
+    "label": "attack-killall-v2",
+    "count": 299,
+    "start": "2023-12-18 10:00",
+    "end": "2023-12-18 10:29",
+    "span_h": 0.49,
+    "windows_gap30min": 1
+   },
+   {
+    "label": "attack-killer-tcp",
+    "count": 333,
+    "start": "2023-12-18 11:30",
+    "end": "2023-12-18 11:59",
+    "span_h": 0.5,
+    "windows_gap30min": 1
+   },
+   {
+    "label": "attack-tcp-bypass-v1",
+    "count": 6806,
+    "start": "2023-12-18 09:30",
+    "end": "2023-12-18 09:59",
+    "span_h": 0.5,
+    "windows_gap30min": 1
+   },
+   {
+    "label": "attack-tcp-control",
+    "count": 309,
+    "start": "2023-12-18 13:00",
+    "end": "2023-12-18 13:29",
+    "span_h": 0.5,
+    "windows_gap30min": 1
+   },
+   {
+    "label": "attack-tcp-flag-ack",
+    "count": 514,
+    "start": "2023-12-18 14:30",
+    "end": "2023-12-18 14:59",
+    "span_h": 0.5,
+    "windows_gap30min": 1
+   },
+   {
+    "label": "attack-tcp-flag-ack-psh",
+    "count": 373,
+    "start": "2023-12-18 15:30",
+    "end": "2023-12-18 15:59",
+    "span_h": 0.5,
+    "windows_gap30min": 1
+   },
+   {
+    "label": "attack-tcp-flag-mix",
+    "count": 374,
+    "start": "2023-12-18 13:30",
+    "end": "2023-12-18 13:59",
+    "span_h": 0.5,
+    "windows_gap30min": 1
+   },
+   {
+    "label": "attack-tcp-flag-osyn",
+    "count": 45,
+    "start": "2023-12-19 10:30",
+    "end": "2023-12-19 10:58",
+    "span_h": 0.48,
+    "windows_gap30min": 1
+   },
+   {
+    "label": "attack-tcp-flag-osynp",
+    "count": 36,
+    "start": "2023-12-19 11:00",
+    "end": "2023-12-19 11:29",
+    "span_h": 0.49,
+    "windows_gap30min": 1
+   },
+   {
+    "label": "attack-tcp-flag-rst-ack",
+    "count": 83,
+    "start": "2023-12-19 09:00",
+    "end": "2023-12-19 09:29",
+    "span_h": 0.5,
+    "windows_gap30min": 1
+   },
+   {
+    "label": "attack-tcp-flag-syn",
+    "count": 392,
+    "start": "2023-12-18 14:00",
+    "end": "2023-12-18 14:29",
+    "span_h": 0.5,
+    "windows_gap30min": 1
+   },
+   {
+    "label": "attack-tcp-flag-syn-ack",
+    "count": 426,
+    "start": "2023-12-18 15:00",
+    "end": "2023-12-18 15:29",
+    "span_h": 0.5,
+    "windows_gap30min": 1
+   },
+   {
+    "label": "attack-tcp-flag-syn-tfo",
+    "count": 188,
+    "start": "2023-12-19 09:30",
+    "end": "2023-12-19 09:59",
+    "span_h": 0.49,
+    "windows_gap30min": 1
+   },
+   {
+    "label": "attack-tcp-flag-syn-time",
+    "count": 59,
+    "start": "2023-12-19 10:00",
+    "end": "2023-12-19 10:29",
+    "span_h": 0.49,
+    "windows_gap30min": 1
+   },
+   {
+    "label": "attack-tcp-igmp",
+    "count": 357,
+    "start": "2023-12-18 10:30",
+    "end": "2023-12-18 10:59",
+    "span_h": 0.49,
+    "windows_gap30min": 1
+   },
+   {
+    "label": "attack-tcp-syn",
+    "count": 330,
+    "start": "2023-12-18 11:00",
+    "end": "2023-12-18 11:29",
+    "span_h": 0.5,
+    "windows_gap30min": 1
+   },
+   {
+    "label": "attack-tcp-valid-syn",
+    "count": 401,
+    "start": "2023-12-18 08:56",
+    "end": "2023-12-18 09:29",
+    "span_h": 0.55,
+    "windows_gap30min": 1
+   },
+   {
+    "label": "benign",
+    "count": 15024,
+    "start": "2023-12-14 09:01",
+    "end": "2023-12-19 16:59",
+    "span_h": 127.98,
+    "windows_gap30min": 4
+   },
+   {
+    "label": "benign-email-receive",
+    "count": 89,
+    "start": "2023-12-14 09:17",
+    "end": "2023-12-19 15:57",
+    "span_h": 126.67,
+    "windows_gap30min": 22
+   },
+   {
+    "label": "benign-email-send",
+    "count": 94,
+    "start": "2023-12-14 09:25",
+    "end": "2023-12-19 16:55",
+    "span_h": 127.5,
+    "windows_gap30min": 21
+   },
+   {
+    "label": "benign-ftp",
+    "count": 23,
+    "start": "2023-12-14 11:41",
+    "end": "2023-12-19 14:08",
+    "span_h": 122.45,
+    "windows_gap30min": 11
+   },
+   {
+    "label": "benign-ssh",
+    "count": 133,
+    "start": "2023-12-14 09:30",
+    "end": "2023-12-19 15:54",
+    "span_h": 126.4,
+    "windows_gap30min": 15
+   },
+   {
+    "label": "benign-systemic",
+    "count": 2433,
+    "start": "2023-12-14 09:04",
+    "end": "2023-12-19 16:59",
+    "span_h": 127.91,
+    "windows_gap30min": 4
+   },
+   {
+    "label": "benign-telnet",
+    "count": 241,
+    "start": "2023-12-14 09:01",
+    "end": "2023-12-19 16:53",
+    "span_h": 127.88,
+    "windows_gap30min": 13
+   },
+   {
+    "label": "benign-web_browsing_http-s",
+    "count": 2627,
+    "start": "2023-12-14 09:01",
+    "end": "2023-12-19 16:49",
+    "span_h": 127.8,
+    "windows_gap30min": 4
+   }
+  ],
+  "window_min": 5,
+  "attack_bins": 105,
+  "benign_in_windows": 0.1677,
+  "in_window_auroc": {
+   "auroc": 0.9882,
+   "tpr_1pct": 0.7107,
+   "n_test": 10332,
+   "attack_test": 1732
+  },
+  "in_window_auroc_hour_matched": {
+   "auroc": 0.9912,
+   "tpr_1pct": 0.7835,
+   "n_test": 3429,
+   "attack_test": 1714
+  },
+  "flag": "risk"
+ },
+ "T5": {
+  "as released": {
+   "random": {
+    "auroc": 0.9976,
+    "tpr_1pct": 0.9541,
+    "n_test": 15995,
+    "attack_test": 5663
+   },
+   "blocked_1min": {
+    "auroc": 0.9963,
+    "tpr_1pct": 0.9424,
+    "n_test": 15399,
+    "attack_test": 5152,
+    "blocks": 1921
+   },
+   "blocked_10min": {
+    "auroc": 0.9899,
+    "tpr_1pct": 0.8756,
+    "n_test": 11033,
+    "attack_test": 2123,
+    "blocks": 195
+   },
+   "blocked_60min": {
+    "auroc": 0.9965,
+    "tpr_1pct": 0.9736,
+    "n_test": 16836,
+    "attack_test": 8484,
+    "blocks": 35
+   },
+   "gap_1min": {
+    "auroc": 0.0013,
+    "tpr_1pct": 0.0117
+   },
+   "gap_10min": {
+    "auroc": 0.0077,
+    "tpr_1pct": 0.0785
+   },
+   "gap_60min": {
+    "auroc": 0.0011,
+    "tpr_1pct": -0.0195
+   }
+  },
+  "epoch -> 0": {
+   "random": {
+    "auroc": 0.9868,
+    "tpr_1pct": 0.8891,
+    "n_test": 15995,
+    "attack_test": 5663
+   },
+   "blocked_1min": {
+    "auroc": 0.9829,
+    "tpr_1pct": 0.8744,
+    "n_test": 15399,
+    "attack_test": 5152,
+    "blocks": 1921
+   },
+   "blocked_10min": {
+    "auroc": 0.967,
+    "tpr_1pct": 0.7593,
+    "n_test": 11033,
+    "attack_test": 2123,
+    "blocks": 195
+   },
+   "blocked_60min": {
+    "auroc": 0.8712,
+    "tpr_1pct": 0.1822,
+    "n_test": 16836,
+    "attack_test": 8484,
+    "blocks": 35
+   },
+   "gap_1min": {
+    "auroc": 0.0039,
+    "tpr_1pct": 0.0147
+   },
+   "gap_10min": {
+    "auroc": 0.0198,
+    "tpr_1pct": 0.1298
+   },
+   "gap_60min": {
+    "auroc": 0.1156,
+    "tpr_1pct": 0.7069
+   }
+  },
+  "flag": "risk"
+ },
+ "oracle": {
+  "random_split": {
+   "auroc": 0.9728,
+   "tpr_1pct": 0.6055,
+   "n_test": 15995,
+   "attack_test": 5663
+  },
+  "hour_of_day_only": {
+   "auroc": 0.8564,
+   "tpr_1pct": 0.5702,
+   "n_test": 15995,
+   "attack_test": 5663
+  },
+  "blocked_10min": {
+   "auroc": 0.9269,
+   "tpr_1pct": 0.0,
+   "n_test": 11033,
+   "attack_test": 2123
+  },
+  "per_label": {
+   "attack-tcp-bypass-v1": {
+    "n": 6806,
+    "auroc": 0.9995,
+    "tpr_1pct": 0.9824
+   },
+   "attack-tcp-flag-ack": {
+    "n": 514,
+    "auroc": 0.9952,
+    "tpr_1pct": 0.8366
+   },
+   "attack-tcp-flag-syn-ack": {
+    "n": 426,
+    "auroc": 0.995,
+    "tpr_1pct": 0.9859
+   },
+   "attack-tcp-valid-syn": {
+    "n": 401,
+    "auroc": 0.9926,
+    "tpr_1pct": 0.6517
+   },
+   "attack-tcp-flag-syn": {
+    "n": 392,
+    "auroc": 0.9941,
+    "tpr_1pct": 0.8418
+   },
+   "attack-tcp-flag-mix": {
+    "n": 374,
+    "auroc": 0.9957,
+    "tpr_1pct": 1.0
+   },
+   "attack-tcp-flag-ack-psh": {
+    "n": 373,
+    "auroc": 0.9969,
+    "tpr_1pct": 0.9626
+   },
+   "attack-tcp-igmp": {
+    "n": 357,
+    "auroc": 0.9967,
+    "tpr_1pct": 1.0
+   },
+   "attack-killer-tcp": {
+    "n": 333,
+    "auroc": 0.9924,
+    "tpr_1pct": 0.3952
+   },
+   "attack-tcp-syn": {
+    "n": 330,
+    "auroc": 0.9956,
+    "tpr_1pct": 0.8727
+   },
+   "attack-tcp-control": {
+    "n": 309,
+    "auroc": 0.995,
+    "tpr_1pct": 0.7032
+   },
+   "attack-killall-v2": {
+    "n": 299,
+    "auroc": 0.9947,
+    "tpr_1pct": 0.7667
+   },
+   "attack-tcp-flag-syn-tfo": {
+    "n": 188,
+    "auroc": 0.9971,
+    "tpr_1pct": 1.0
+   },
+   "attack-tcp-flag-rst-ack": {
+    "n": 83,
+    "auroc": 0.9262,
+    "tpr_1pct": 0.9286
+   },
+   "attack-tcp-flag-syn-time": {
+    "n": 59,
+    "auroc": 0.9973,
+    "tpr_1pct": 1.0
+   }
+  },
+  "flag": "time separates"
+ },
+ "timing_s": {
+  "T1": 0.0,
+  "T2": 3.3,
+  "T3": 1.6,
+  "T4": 1.9,
+  "T5": 8.0,
+  "oracle": 2.8
+ },
+ "meta": {
+  "files": {
+   "/path/to/data/BCCC-cPacket-Cloud-DDoS-2024/merged_CSVs.csv": {
+    "rows": 700776,
+    "sampled": 34874,
+    "bytes": 1206804773
+   }
+  },
+  "warnings": [],
+  "sample_frac": 0.05,
+  "seed": 0,
+  "sample_seconds": 3.8
+ },
+ "spec": {
+  "display": "Cloud-DDoS-2024 (BCCC, NTLFlowLyzer)",
+  "meter": "NTLFlowLyzer",
+  "paths": [
+   "${DATA}"
+  ]
+ }
+}

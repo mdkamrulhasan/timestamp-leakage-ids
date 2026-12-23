@@ -1,0 +1,103 @@
+{
+ "dataset": "bccc-aposemat-iot-bot-2024",
+ "audit": "bccc-aposemat-iot-bot-2024",
+ "sample": 0.05,
+ "n_flows": 2405496,
+ "n_attack": 1179317,
+ "n_features": 286,
+ "labels": {
+  "-": 1226179,
+  "mirai": 1000000,
+  "gagfyt": 179317
+ },
+ "families": {
+  "benign": 1226179,
+  "mirai": 1000000,
+  "gafgyt": 179317
+ },
+ "fix": {
+  "col_names": [
+   "packets_iat_mean",
+   "packet_iat_std",
+   "packet_iat_max",
+   "packet_iat_min",
+   "packet_iat_total",
+   "packets_iat_median",
+   "packets_iat_cov",
+   "packets_iat_mode",
+   "packets_iat_variance",
+   "fwd_packets_iat_mean",
+   "fwd_packets_iat_std",
+   "fwd_packets_iat_max",
+   "fwd_packets_iat_min",
+   "fwd_packets_iat_total",
+   "fwd_packets_iat_median",
+   "fwd_packets_iat_cov",
+   "fwd_packets_iat_mode",
+   "fwd_packets_iat_variance",
+   "bwd_packets_iat_mean",
+   "bwd_packets_iat_std",
+   "bwd_packets_iat_max",
+   "bwd_packets_iat_min",
+   "bwd_packets_iat_total",
+   "bwd_packets_iat_median",
+   "bwd_packets_iat_mode",
+   "bwd_packets_iat_variance"
+  ],
+  "lo": 1542729581.899964,
+  "hi": 1571596127.7180653,
+  "fill": 0.0,
+  "max_plausible": 1000000.0,
+  "window": [
+   "2018-11-20 15:59:41.899964160",
+   "2019-10-20 18:28:47.718065152"
+  ]
+ },
+ "fix_stats": {
+  "values_set_to_fill": 23566362,
+  "values_set_to_nan": 1344,
+  "flows_with_epoch_in_fixed_cols": 0.81646,
+  "epoch_values_left_after_fix": {}
+ },
+ "splits": {
+  "random/all": {
+   "train": 1683846,
+   "val": 240550,
+   "test": 481100
+  },
+  "family/gafgyt": {
+   "train": 1602849,
+   "val": 178095,
+   "test": 624552,
+   "test_unseen": 179317
+  },
+  "family/mirai": {
+   "train": 1011957,
+   "val": 112440,
+   "test": 1281099,
+   "test_unseen": 1000000
+  },
+  "extra/later": {
+   "train": 1442964,
+   "val": 160330,
+   "test": 622885,
+   "test_unseen": 222062
+  }
+ },
+ "attack_months": {
+  "gafgyt": {
+   "2018-12": 0,
+   "2019-01": 0,
+   "2019-02": 0,
+   "2019-03": 0,
+   "2019-09": 179316
+  },
+  "mirai": {
+   "2018-12": 89595,
+   "2019-01": 600051,
+   "2019-02": 88232,
+   "2019-03": 222062,
+   "2019-09": 0
+  }
+ }
+}

@@ -1,0 +1,72 @@
+# Datasets for the cross-dataset timestamp-leak audit.
+#
+# Paths are relative to `data_root` (override with the env var LZD_DATA_ROOT) unless absolute;
+# ${VAR} is expanded from the environment. A path may be a CSV file or a folder (searched with `glob`).
+# Missing paths are skipped with a warning; a path starting with "?" is optional (no warning).
+#
+# Every field below except `paths` is optional: the loader detects the label column, the timestamp
+# column and its unit (see src/audit/io.py). Set a field only when detection picks the wrong column;
+# `python scripts/leak_audit.py inspect <name>` shows what it detects.
+#
+#   label_col:      label column (normalized lower_snake_case name)
+#   time_col:       capture-time column (string dates, or numbers in s / ms / us / ns)
+#   time_unit:      s | ms | us | ns  (numbers only; default: from magnitude)
+#   dayfirst:       true for dates like 14/02/2018 (original CIC CSVs); default: inferred from the values
+#   benign:         label values (prefix, case-insensitive) that mean benign
+#   drop_labels:    label values to exclude (e.g. "suspicious" = out-of-timeline traffic)
+#   label_from_file: true = the file name is the label (for releases with one file per class and no label column)
+#   exclude:        regex on file names to skip (default skips feature dictionaries / readmes)
+data_root: /path/to/project/data
+
+defaults:
+  glob: "**/*.csv"
+  exclude: "(?i)(feature|dictionary|readme|description|_info)"
+  benign: [benign, normal, background]
+  drop_labels: [suspicious]
+
+datasets:
+  bccc-cic-ids2017:
+    display: "CIC-IDS2017 (BCCC, NTLFlowLyzer)"
+    meter: NTLFlowLyzer
+    paths: [BCCC-CIC-IDS2017]
+
+  # The folder named BCCC-CSE-CIC-IDS2018 holds the ORIGINAL UNB release (CICFlowMeter-V3 CSVs from the
+  # public S3 bucket, *_TrafficForML_CICFlowMeter.csv, timestamps dd/mm/yyyy), not BCCC's NTLFlowLyzer
+  # re-extraction. Add a bccc-cse-cic-ids2018 entry once that release is downloaded.
+  cse-cic-ids2018-original:
+    display: "CSE-CIC-IDS2018 (original, CICFlowMeter)"
+    meter: CICFlowMeter-V3
+    paths: [BCCC-CSE-CIC-IDS2018/cse-cic-ids2018/csv]
+    dayfirst: true
+
+  bccc-aposemat-iot-bot-2024:
+    display: "Aposemat IoT-Bot-2024 (BCCC)"
+    meter: NTLFlowLyzer
+    # Benign_IoT23.csv (35 GB) was moved into the folder; "?" = also read it from the top level if it is there.
+    paths: [BCCC-Aposemat-IoT-BoT-2024, "?Benign_IoT23.csv"]
+    # Mirai_merged.csv (111 GB) is read inside Mirai_merged.zip. Timestamps are mixed: full dates, and values
+    # like "17:11.3" (Excel-mangled mm:ss.f, no date) that are counted per file and left out of time checks.
+    label_col: sample_classification     # class / family
+    flag_col: binary_classification      # benign vs. attack
+
+  bccc-cpacket-ids-2026:
+    display: "cPacket-IDS-2026 (BCCC)"
+    meter: unknown
+    # 17 standalone zips (~1 GB each), read in place: each holds a date folder
+    # (e.g. from-Monday-Sep-15-2025-13pm/) with thousands of per-pcap CSVs (*.pcapN.csv).
+    # CSVs/Pretraining (8 zips) is left out until we know whether it is labelled; add it here if so.
+    paths: [BCCC-cPacket-IDS-2026/CSVs/Training]
+
+  nf-unsw-nb15-v3:
+    display: "NF-UNSW-NB15-v3 (NetFlow v3)"
+    meter: nProbe (NetFlow v3)
+    paths: [f7546561558c07c5_NFV3DATA-A11964_A11964/data/NF-UNSW-NB15-v3.csv]
+    label_col: attack            # `label` is the 0/1 column; `attack` holds the class name ("Benign", ...)
+    time_col: flow_start_milliseconds
+    time_unit: ms
+
+  bccc-cpacket-cloud-ddos-2024:
+    display: "Cloud-DDoS-2024 (BCCC, NTLFlowLyzer)"
+    meter: NTLFlowLyzer
+    paths: ["${DATA}"]           # merged_CSVs.csv; DATA is set in ~/.lzd_env (see scripts/slurm/common.sh)
+    label_col: activity

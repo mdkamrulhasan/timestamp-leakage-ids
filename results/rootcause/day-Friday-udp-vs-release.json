@@ -1,0 +1,133 @@
+{
+ "window_local": [
+  "2017-07-07 07:59:50.315195",
+  "2017-07-07 16:02:41.005391"
+ ],
+ "edge_s": 300,
+ "ours_flows": 626692,
+ "release_flows_in_window": 626666,
+ "ours_before_edge": 623212,
+ "release_before_edge": 623186,
+ "matched": 623186,
+ "share_ours_matched": 1.0,
+ "share_release_matched": 1.0,
+ "release_duplicate_keys_dropped": 138,
+ "ours_duplicate_keys": 138,
+ "release_matched_by_protocol": {
+  "TCP": {
+   "n": 448709,
+   "epoch_iat": 258946,
+   "one_packet_direction": 258946,
+   "one_packet_flow": 79483
+  },
+  "UDP": {
+   "n": 174477,
+   "epoch_iat": 34566,
+   "one_packet_direction": 34566,
+   "one_packet_flow": 295
+  }
+ },
+ "release_unmatched_by_protocol": {},
+ "release_unmatched_tcp": 0,
+ "release_unmatched_tcp_with_our_5tuple": 0,
+ "release_unmatched_tcp_examples": [],
+ "release_files_in_window": {
+  "friday_benign.csv": 364102,
+  "portscan.csv": 161323,
+  "ddos_loit.csv": 95733,
+  "botnet_ares.csv": 5508
+ },
+ "packets_count_equal": 1.0,
+ "iat_columns_compared": [
+  "packets_iat_mean",
+  "packet_iat_std",
+  "packet_iat_max",
+  "packet_iat_min",
+  "packet_iat_total",
+  "fwd_packets_iat_mean",
+  "fwd_packets_iat_std",
+  "fwd_packets_iat_max",
+  "fwd_packets_iat_min",
+  "fwd_packets_iat_total",
+  "bwd_packets_iat_mean",
+  "bwd_packets_iat_std",
+  "bwd_packets_iat_max",
+  "bwd_packets_iat_min",
+  "bwd_packets_iat_total"
+ ],
+ "iat_all_equal": 1.0,
+ "matched_leak_by_release_label": {
+  "Benign": {
+   "n": 360636,
+   "ours_epoch": 0.3542,
+   "release_epoch": 0.3542
+  },
+  "Port_Scan": {
+   "n": 161323,
+   "ours_epoch": 0.9987,
+   "release_epoch": 0.9987
+  },
+  "DDoS_LOIT": {
+   "n": 95733,
+   "ours_epoch": 0.0005,
+   "release_epoch": 0.0005
+  },
+  "Botnet_ARES": {
+   "n": 5494,
+   "ours_epoch": 0.8396,
+   "release_epoch": 0.8396
+  }
+ },
+ "ours_one_packet": {
+  "one_packet_flows": 80816,
+  "share_of_flows": 0.129,
+  "by_flag": {
+   "ACK only": {
+    "n": 56936,
+    "share": 0.7045
+   },
+   "RST": {
+    "n": 21339,
+    "share": 0.264
+   },
+   "FIN": {
+    "n": 1283,
+    "share": 0.0159
+   },
+   "SYN": {
+    "n": 963,
+    "share": 0.0119
+   },
+   "other": {
+    "n": 295,
+    "share": 0.0037
+   }
+  }
+ },
+ "release_one_packet_in_window": {
+  "one_packet_flows": 80802,
+  "share_of_flows": 0.1289,
+  "by_flag": {
+   "ACK only": {
+    "n": 56922,
+    "share": 0.7045
+   },
+   "RST": {
+    "n": 21339,
+    "share": 0.2641
+   },
+   "FIN": {
+    "n": 1283,
+    "share": 0.0159
+   },
+   "SYN": {
+    "n": 963,
+    "share": 0.0119
+   },
+   "other": {
+    "n": 295,
+    "share": 0.0037
+   }
+  }
+ }
+}

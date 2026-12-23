@@ -1,0 +1,15 @@
+{
+  "dataset": "bccc-cpacket-cloud-ddos-2024",
+  "n_rows": 641668,
+  "seed": 42,
+  "nrows_per_file": null,
+  "protocol": "scenario",
+  "group_col": "label",
+  "held_out": "attack-killall-v2",
+  "sizes": {
+    "train": 457657,
+    "val": 50851,
+    "test": 133160,
+    "test_unseen": 6033
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "dataset": "bccc-cpacket-ids-2026",
+  "n_rows": 2051039,
+  "seed": 0,
+  "grid": true,
+  "protocol": "family",
+  "held_out": "slowloris",
+  "sizes": {
+    "train": 1470128,
+    "val": 163348,
+    "test": 417563,
+    "test_unseen": 9193
+  }
+}

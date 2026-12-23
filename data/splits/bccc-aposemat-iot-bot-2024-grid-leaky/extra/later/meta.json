@@ -1,0 +1,22 @@
+{
+  "dataset": "bccc-aposemat-iot-bot-2024",
+  "n_rows": 2405496,
+  "seed": 0,
+  "grid": true,
+  "protocol": "extra",
+  "held_out": "later",
+  "cut": "2019-03-01 00:00:00",
+  "held_out_labels": {
+    "mirai": 222062
+  },
+  "excluded_families": [
+    "gafgyt"
+  ],
+  "excluded_flows": 179317,
+  "sizes": {
+    "train": 1442964,
+    "val": 160330,
+    "test": 622885,
+    "test_unseen": 222062
+  }
+}

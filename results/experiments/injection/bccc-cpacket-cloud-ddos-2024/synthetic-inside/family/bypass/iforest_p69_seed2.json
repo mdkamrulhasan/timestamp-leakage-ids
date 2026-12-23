@@ -1,0 +1,170 @@
+{
+  "n_test": 239028,
+  "n_benign": 82639,
+  "n_attack": 156389,
+  "auroc": 0.6980706834120876,
+  "pr_auc": 0.7625221325846965,
+  "n_unseen": 138368,
+  "n_known": 18021,
+  "auroc_unseen": 0.6915903024601116,
+  "pr_auc_unseen": 0.7611897728075804,
+  "fpr_test@0.01": 0.00925713041058096,
+  "tpr@0.01": 0.0008696263803720211,
+  "macro_f1@0.01": 0.2561099015902436,
+  "tpr_unseen@0.01": 8.672525439407955e-05,
+  "tpr_known@0.01": 0.006880861217468509,
+  "fpr_test@0.001": 0.0007744527402316098,
+  "tpr@0.001": 6.3943116203825075e-06,
+  "macro_f1@0.001": 0.25676785458128076,
+  "tpr_unseen@0.001": 7.227104532839963e-06,
+  "tpr_known@0.001": 0.0,
+  "threshold_rule": "val-benign quantile, randomized ties (exact target FPR on validation)",
+  "by_label": {
+    "attack-killall-v2": {
+      "n": 1205,
+      "flag@0.01": 0.017427385892116183,
+      "flag@0.001": 0.0
+    },
+    "attack-killer-tcp": {
+      "n": 1273,
+      "flag@0.01": 0.0007855459544383347,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-bypass-v1": {
+      "n": 138368,
+      "flag@0.01": 8.672525439407955e-05,
+      "flag@0.001": 7.227104532839963e-06
+    },
+    "attack-tcp-control": {
+      "n": 1153,
+      "flag@0.01": 0.02515177797051171,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-ack": {
+      "n": 2064,
+      "flag@0.01": 0.0014534883720930232,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-ack-psh": {
+      "n": 1547,
+      "flag@0.01": 0.003232062055591467,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-mix": {
+      "n": 1478,
+      "flag@0.01": 0.0027063599458728013,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-osyn": {
+      "n": 174,
+      "flag@0.01": 0.034482758620689655,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-osynp": {
+      "n": 173,
+      "flag@0.01": 0.03468208092485549,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-rst-ack": {
+      "n": 316,
+      "flag@0.01": 0.0189873417721519,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-syn": {
+      "n": 1648,
+      "flag@0.01": 0.0018203883495145632,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-syn-ack": {
+      "n": 1666,
+      "flag@0.01": 0.0,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-syn-tfo": {
+      "n": 705,
+      "flag@0.01": 0.015602836879432624,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-syn-time": {
+      "n": 279,
+      "flag@0.01": 0.06451612903225806,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-igmp": {
+      "n": 1426,
+      "flag@0.01": 0.002805049088359046,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-syn": {
+      "n": 1345,
+      "flag@0.01": 0.002973977695167286,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-valid-syn": {
+      "n": 1569,
+      "flag@0.01": 0.0019120458891013384,
+      "flag@0.001": 0.0
+    },
+    "benign": {
+      "n": 60588,
+      "flag@0.01": 0.0004951475539710833,
+      "flag@0.001": 0.0
+    },
+    "benign-email-receive": {
+      "n": 295,
+      "flag@0.01": 0.17627118644067796,
+      "flag@0.001": 0.061016949152542375
+    },
+    "benign-email-send": {
+      "n": 385,
+      "flag@0.01": 0.15584415584415584,
+      "flag@0.001": 0.06233766233766234
+    },
+    "benign-ftp": {
+      "n": 101,
+      "flag@0.01": 0.15841584158415842,
+      "flag@0.001": 0.0
+    },
+    "benign-ssh": {
+      "n": 616,
+      "flag@0.01": 0.05194805194805195,
+      "flag@0.001": 0.00487012987012987
+    },
+    "benign-systemic": {
+      "n": 9575,
+      "flag@0.01": 0.021096605744125325,
+      "flag@0.001": 0.0
+    },
+    "benign-telnet": {
+      "n": 964,
+      "flag@0.01": 0.002074688796680498,
+      "flag@0.001": 0.0
+    },
+    "benign-web_browsing_http-s": {
+      "n": 10115,
+      "flag@0.01": 0.03667820069204152,
+      "flag@0.001": 0.0018783984181908056
+    }
+  },
+  "dataset": "bccc-cpacket-cloud-ddos-2024",
+  "protocol": "family",
+  "fold": "bypass",
+  "model": "iforest",
+  "seed": 2,
+  "n_train": 194850,
+  "n_features": 313,
+  "fit_seconds": 2.16,
+  "rate": 0.69,
+  "rate_realized": 0.69,
+  "mode": "synthetic",
+  "overlap": "inside",
+  "t_after": null,
+  "n_injected": {
+    "train": 134229,
+    "val": 27829,
+    "test": 164900
+  },
+  "injected_share_train_attack": 0.6884,
+  "injected_share_train_benign": 0.6891,
+  "injected_share_unseen": 0.6909
+}

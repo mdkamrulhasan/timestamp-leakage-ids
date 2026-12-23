@@ -1,0 +1,108 @@
+{
+  "n_test": 499994,
+  "n_benign": 357247,
+  "n_attack": 142747,
+  "auroc": 0.9896643549516668,
+  "pr_auc": 0.9800026451787609,
+  "n_unseen": 15480,
+  "n_known": 127267,
+  "auroc_unseen": 0.905077456416293,
+  "pr_auc_unseen": 0.20853081312308552,
+  "fpr_test@0.01": 0.010172177792955574,
+  "tpr@0.01": 0.8941413830062979,
+  "macro_f1@0.01": 0.9528856705846179,
+  "tpr_unseen@0.01": 0.024031007751937984,
+  "tpr_known@0.01": 0.9999764275106665,
+  "fpr_test@0.001": 0.0011517469623504844,
+  "tpr@0.001": 0.8866668494939011,
+  "macro_f1@0.001": 0.957889237224016,
+  "tpr_unseen@0.001": 0.0001937984496124031,
+  "tpr_known@0.001": 0.9944921524409776,
+  "threshold_rule": "val-benign quantile, randomized ties (exact target FPR on validation)",
+  "by_label": {
+    "benign": {
+      "n": 357247,
+      "flag@0.01": 0.010172177792955574,
+      "flag@0.001": 0.0011517469623504844
+    },
+    "botnet_ares": {
+      "n": 1102,
+      "flag@0.01": 1.0,
+      "flag@0.001": 0.8330308529945554
+    },
+    "ddos_loit": {
+      "n": 19147,
+      "flag@0.01": 1.0,
+      "flag@0.001": 0.9996344074789785
+    },
+    "dos_goldeneye": {
+      "n": 1636,
+      "flag@0.01": 1.0,
+      "flag@0.001": 0.9737163814180929
+    },
+    "dos_hulk": {
+      "n": 69885,
+      "flag@0.01": 1.0,
+      "flag@0.001": 0.9999570723331187
+    },
+    "dos_slowhttptest": {
+      "n": 1351,
+      "flag@0.01": 1.0,
+      "flag@0.001": 0.847929855880176
+    },
+    "dos_slowloris": {
+      "n": 1056,
+      "flag@0.01": 0.9981060606060606,
+      "flag@0.001": 0.8726131907308378
+    },
+    "ftp-patator": {
+      "n": 9531,
+      "flag@0.01": 0.03619767075857727,
+      "flag@0.001": 0.0
+    },
+    "heartbleed": {
+      "n": 2,
+      "flag@0.01": 1.0,
+      "flag@0.001": 1.0
+    },
+    "port_scan": {
+      "n": 32265,
+      "flag@0.01": 1.0,
+      "flag@0.001": 0.998977219897722
+    },
+    "ssh-patator": {
+      "n": 5949,
+      "flag@0.01": 0.0045385779122541605,
+      "flag@0.001": 0.0005042864346949068
+    },
+    "web_brute_force": {
+      "n": 537,
+      "flag@0.01": 0.9981378026070763,
+      "flag@0.001": 0.845437616387337
+    },
+    "web_sql_injection": {
+      "n": 4,
+      "flag@0.01": 1.0,
+      "flag@0.001": 0.5
+    },
+    "web_xss": {
+      "n": 282,
+      "flag@0.01": 1.0,
+      "flag@0.001": 0.9787234042553191
+    }
+  },
+  "dataset": "bccc-cic-ids2017-grid-leaky",
+  "protocol": "family",
+  "fold": "bruteforce",
+  "model": "xgb",
+  "feature_set": "raw",
+  "transform": "default",
+  "base_model": "xgb",
+  "epochs_run": null,
+  "seed": 2,
+  "n_train": 606739,
+  "n_features": 111,
+  "device": "cpu",
+  "fit_seconds": 27.19,
+  "score_us_per_flow": 1.344
+}

@@ -1,0 +1,20 @@
+{
+  "dataset": "bccc-cic-ids2017",
+  "n_rows": 2438052,
+  "seed": 0,
+  "grid": true,
+  "protocol": "extra",
+  "held_out": "later",
+  "cut": "2017-07-07 00:00:00",
+  "held_out_labels": {
+    "port_scan": 161323,
+    "ddos_loit": 95733,
+    "botnet_ares": 5508
+  },
+  "sizes": {
+    "train": 1566351,
+    "val": 174040,
+    "test": 697661,
+    "test_unseen": 262564
+  }
+}

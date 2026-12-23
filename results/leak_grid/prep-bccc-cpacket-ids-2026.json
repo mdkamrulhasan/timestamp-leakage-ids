@@ -1,0 +1,144 @@
+{
+ "dataset": "bccc-cpacket-ids-2026",
+ "audit": "bccc-cpacket-ids-2026",
+ "sample": 0.05,
+ "n_flows": 2051039,
+ "n_attack": 51039,
+ "n_features": 320,
+ "labels": {
+  "benign": 2000000,
+  "syn flood - hping3": 4922,
+  "slowloris (slow headers) - slowhttptest": 4709,
+  "apache - mhddos": 4401,
+  "slowloris-type-3": 4299,
+  "even - mhddos": 4125,
+  "slowloris-type-2": 3976,
+  "fragmented / malformed packets hping3": 3555,
+  "cfbuam - mhddos": 3112,
+  "killer - mhddos": 3012,
+  "cookie - mhddos": 2353,
+  "bot - mhddos": 2261,
+  "post flood - mhddos": 2231,
+  "spoofed-source syn - hping3": 1870,
+  "rhex - mhddos": 1759,
+  "tor - mhddos": 1216,
+  "slowloris-type-4": 918,
+  "stress - mhddos": 768,
+  "downloader - mhddos": 402,
+  "dgb - mhddos": 358,
+  "get flood - mhddos": 347,
+  "head - mhddos": 344,
+  "get flood - wrk": 60,
+  "cfb - mhddos": 41
+ },
+ "families": {
+  "benign": 2000000,
+  "mhddos": 26689,
+  "hping3": 10347,
+  "slowloris": 9193,
+  "slowhttptest": 4709,
+  "wrk": 60,
+  "cfb - mhddos": 41
+ },
+ "fix": {
+  "col_names": [
+   "packets_iat_mean",
+   "packet_iat_std",
+   "packet_iat_max",
+   "packet_iat_min",
+   "packet_iat_total",
+   "packets_iat_median",
+   "packets_iat_cov",
+   "packets_iat_mode",
+   "packets_iat_variance",
+   "fwd_packets_iat_mean",
+   "fwd_packets_iat_std",
+   "fwd_packets_iat_max",
+   "fwd_packets_iat_min",
+   "fwd_packets_iat_total",
+   "fwd_packets_iat_median",
+   "fwd_packets_iat_cov",
+   "fwd_packets_iat_mode",
+   "fwd_packets_iat_variance",
+   "bwd_packets_iat_mean",
+   "bwd_packets_iat_std",
+   "bwd_packets_iat_max",
+   "bwd_packets_iat_min",
+   "bwd_packets_iat_total",
+   "bwd_packets_iat_median",
+   "bwd_packets_iat_mode",
+   "bwd_packets_iat_variance"
+  ],
+  "lo": 1755358605.4452512,
+  "hi": 1761996676.7616086,
+  "fill": 0.0,
+  "max_plausible": 1000000.0,
+  "window": [
+   "2025-08-16 15:36:45.445251328",
+   "2025-11-01 11:31:16.761608704"
+  ]
+ },
+ "fix_stats": {
+  "values_set_to_fill": 14603682,
+  "values_set_to_nan": 0,
+  "flows_with_epoch_in_fixed_cols": 0.68438,
+  "epoch_values_left_after_fix": {}
+ },
+ "splits": {
+  "random/all": {
+   "train": 1435727,
+   "val": 205104,
+   "test": 410208
+  },
+  "family/hping3": {
+   "train": 1469297,
+   "val": 163256,
+   "test": 418486,
+   "test_unseen": 10347
+  },
+  "family/mhddos": {
+   "train": 1457532,
+   "val": 161948,
+   "test": 431559,
+   "test_unseen": 26689
+  },
+  "family/slowhttptest": {
+   "train": 1473357,
+   "val": 163707,
+   "test": 413975,
+   "test_unseen": 4709
+  },
+  "family/slowloris": {
+   "train": 1470128,
+   "val": 163348,
+   "test": 417563,
+   "test_unseen": 9193
+  },
+  "extra/later": {
+   "train": 1467560,
+   "val": 163063,
+   "test": 420416,
+   "test_unseen": 12760
+  }
+ },
+ "attack_months": {
+  "cfb - mhddos": {
+   "2025-09": 41
+  },
+  "hping3": {
+   "2025-09": 10347
+  },
+  "mhddos": {
+   "2025-09": 26689
+  },
+  "slowhttptest": {
+   "2025-09": 4709
+  },
+  "slowloris": {
+   "2025-09": 9193
+  },
+  "wrk": {
+   "2025-09": 60
+  }
+ }
+}

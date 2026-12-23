@@ -1,0 +1,80 @@
+# leaky vs. fixed detector grid on every release with the NTLFlowLyzer timestamp leak.
+# Same models, metric and protocols as the Cloud-DDoS-2024 runs (results/leakage_paper, Table "leak"):
+#   models     LR, RF, XGBoost, MLP (3 seeds)
+#   protocols  random split | family holdout (one attack family at a time) | later-capture holdout
+#              (attacks captured after `later.cut` held out together) | the family fold with the largest
+#              leaky-fixed gap is reported on its own (Cloud-DDoS-2024: Bypass), picked by scripts/summarize_leak_grid.py
+#   metric     TPR at 1% benign FPR (threshold from benign validation flows), unseen attacks for holdouts
+#
+# Each dataset is read through the audit loader (configs/audit/datasets.yaml, `audit` = its name there), so
+# columns, labels and capture time are detected exactly as in the audit, and the Parquet sample cache of the
+# audit is reused when `sample_frac` matches (data/processed/audit/<name>-f<frac>-s<seed>.parquet).
+#
+#   leaky copy = features as released (identity, time and label columns removed, as in the audit)
+#   fixed copy = the same matrix with every IAT column (regex `fix.columns`) repaired the way the paper
+#                did it (configs/data/cloud_ddos_2024.yaml, iat_fix): values inside the capture period (+/- 30 d,
+#                in s/ms/us/ns) -> `fix.fill` (0 = undefined IAT, as CICFlowMeter writes it); remaining values
+#                above `fix.max_plausible` seconds -> NaN (imputed with training medians).
+# Both copies use the same split indices, so the only difference is the leaked values.
+seed: 0
+cap_per_label: 200000      # training rows per fine label (run_baselines --cap-per-label); Cloud-DDoS-2024 used 50k, but
+                           # here benign is one label, so 50k would leave very few benign training flows
+test_cap: 2000000          # max flows per test set (random subsample of the test flows, held-out flows included)
+min_unseen: 100            # family folds with fewer held-out flows are skipped (CIC-IDS2017 Heartbleed: 12)
+split: {test_frac: 0.2, val_frac: 0.1, benign_test_frac: 0.2}
+fix: {columns: "iat", fill: 0.0, max_plausible: 1000000}
+
+datasets:
+  bccc-cic-ids2017:
+    audit: bccc-cic-ids2017
+    short: CIC-IDS2017
+    sample_frac: 1.0         # whole release: 2.44 M flows (1.79 M benign), 1 GB as float32
+    # Labels are lower-cased. Heartbleed (12 flows) has no family: it stays in training as a known attack.
+    families:
+      dos:        [dos_hulk, dos_goldeneye, dos_slowloris, dos_slowhttptest]
+      ddos:       [ddos_loit]
+      portscan:   [port_scan]
+      bruteforce: [ftp-patator, ssh-patator]
+      web:        [web_brute_force, web_xss, web_sql_injection]
+      botnet:     [botnet_ares]
+    # Friday (Jul 7) attacks held out: Botnet ARES, PortScan, DDoS LOIT; Tue-Thu attacks known.
+    # Times are the release's timestamp column (local time), compared as naive datetimes.
+    later: {cut: "2017-07-07 00:00:00"}
+
+  bccc-aposemat-iot-bot-2024:
+    audit: bccc-aposemat-iot-bot-2024
+    short: IoT-Bot-2024
+    sample_frac: 0.05        # the audit's 5% sample (5.3 M flows), reused from its cache
+    max_per_family: 1000000  # Mirai: 3.9 M sampled flows -> 1 M (keeps the matrix ~2.7 GB); Gafgyt and benign kept
+    # sample_classification is "-" for benign, gagfyt or mirai for attacks (benign vs. attack from
+    # binary_classification). Two families, so two folds.
+    families:
+      gafgyt: [gagfyt]
+      mirai:  [mirai]
+    # Gafgyt was captured in Sept 2019, Mirai Dec 2018 - Mar 2019 (prep report, 1 M capped sample: Dec 90k, Jan 600k,
+    # Feb 88k, Mar 222k). First run (quantile 0.75, cut 2019-03-08) held out Gafgyt + late Mirai, and every model
+    # detected 100% of it with or without the leak, because Gafgyt is trivially separable (100% in its family fold).
+    # So the later-capture fold is Mirai only: March Mirai held out, Dec-Feb Mirai known, Gafgyt left out.
+    later: {cut: "2019-03-01 00:00:00", exclude_families: [gafgyt]}
+
+  bccc-cpacket-ids-2026:
+    audit: bccc-cpacket-ids-2026
+    short: cPacket-IDS-2026
+    # The audit's all-attacks sample (leak_audit.py run --keep-attacks): every attack flow (51k) plus 5% of
+    # benign (8.05 M), cached as data/processed/audit/bccc-cpacket-ids-2026-allattacks-f0.05-s0.parquet.
+    sample_frac: 0.05
+    keep_attacks: true
+    max_benign: 2000000      # 8.05 M benign -> 2 M (matrix ~2.6 GB instead of ~10 GB); benign test slice 400k
+    # Families = attack tool (the release's labels name it). slowloris-type-2/3/4 name no tool: own family.
+    # get flood - wrk has 60 flows (< min_unseen): known only.
+    families:
+      hping3:       ["syn flood - hping3", "fragmented / malformed packets hping3", "spoofed-source syn - hping3"]
+      slowhttptest: ["slowloris (slow headers) - slowhttptest"]
+      slowloris:    [slowloris-type-2, slowloris-type-3, slowloris-type-4]
+      mhddos:       ["apache - mhddos", "even - mhddos", "cfbuam - mhddos", "killer - mhddos", "cookie - mhddos",
+                     "bot - mhddos", "post flood - mhddos", "rhex - mhddos", "tor - mhddos", "stress - mhddos",
+                     "downloader - mhddos", "dgb - mhddos", "get flood - mhddos", "head - mhddos"]
+      wrk:          ["get flood - wrk"]
+    # Capture Sep 15 - Oct 1 2025: attacks after the 75% quantile of attack time held out (check attack_months /
+    # the cut in the prep report).
+    later: {quantile: 0.75}

@@ -1,0 +1,751 @@
+[
+ {
+  "name": "bccc-cic-ids2017",
+  "n_flows": 122088,
+  "timestamp_parsed": 1.0,
+  "groups": {
+   "total": {
+    "columns": 5,
+    "count_col": "packets_count",
+    "single_and_epoch": 27229,
+    "single_no_epoch": 0,
+    "multi_and_epoch": 0,
+    "multi_no_epoch": 94859,
+    "share_single": 0.22303,
+    "share_epoch": 0.22303,
+    "agreement": 1.0,
+    "stats_epoch_when_single": [
+     "max",
+     "mean",
+     "min",
+     "total"
+    ]
+   },
+   "fwd": {
+    "columns": 5,
+    "count_col": "fwd_packets_count",
+    "single_and_epoch": 37814,
+    "single_no_epoch": 0,
+    "multi_and_epoch": 0,
+    "multi_no_epoch": 84274,
+    "share_single": 0.30973,
+    "share_epoch": 0.30973,
+    "agreement": 1.0,
+    "stats_epoch_when_single": [
+     "max",
+     "mean",
+     "min",
+     "total"
+    ]
+   },
+   "bwd": {
+    "columns": 5,
+    "count_col": "bwd_packets_count",
+    "single_and_epoch": 27579,
+    "single_no_epoch": 0,
+    "multi_and_epoch": 0,
+    "multi_no_epoch": 94509,
+    "share_single": 0.22589,
+    "share_epoch": 0.22589,
+    "agreement": 1.0,
+    "stats_epoch_when_single": [
+     "max",
+     "mean",
+     "min",
+     "total"
+    ]
+   }
+  },
+  "columns": {
+   "packets_iat_mean": {
+    "share_epoch": 0.22303,
+    "share_on_diagonal": 0.22303
+   },
+   "packet_iat_std": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "packet_iat_max": {
+    "share_epoch": 0.22303,
+    "share_on_diagonal": 0.22303
+   },
+   "packet_iat_min": {
+    "share_epoch": 0.22303,
+    "share_on_diagonal": 0.22303
+   },
+   "packet_iat_total": {
+    "share_epoch": 0.22303,
+    "share_on_diagonal": 0.22303
+   },
+   "fwd_packets_iat_mean": {
+    "share_epoch": 0.30973,
+    "share_on_diagonal": 0.30973
+   },
+   "fwd_packets_iat_std": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "fwd_packets_iat_max": {
+    "share_epoch": 0.30973,
+    "share_on_diagonal": 0.30973
+   },
+   "fwd_packets_iat_min": {
+    "share_epoch": 0.30973,
+    "share_on_diagonal": 0.30973
+   },
+   "fwd_packets_iat_total": {
+    "share_epoch": 0.30973,
+    "share_on_diagonal": 0.30973
+   },
+   "bwd_packets_iat_mean": {
+    "share_epoch": 0.22589,
+    "share_on_diagonal": 0.22589
+   },
+   "bwd_packets_iat_std": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "bwd_packets_iat_max": {
+    "share_epoch": 0.22589,
+    "share_on_diagonal": 0.22589
+   },
+   "bwd_packets_iat_min": {
+    "share_epoch": 0.22589,
+    "share_on_diagonal": 0.22589
+   },
+   "bwd_packets_iat_total": {
+    "share_epoch": 0.22589,
+    "share_on_diagonal": 0.22589
+   }
+  },
+  "flows_with_epoch_value": 0.385,
+  "flows_on_diagonal": 0.385,
+  "clock_offset_h": [
+   4.0
+  ],
+  "flows_with_single_packet_direction": 0.385,
+  "flow_level_agreement": 1.0,
+  "by_label": {
+   "benign": 0.3517,
+   "dos_hulk": 0.3774,
+   "port_scan": 0.9989,
+   "ddos_loit": 0.0006,
+   "ftp-patator": 0.5617,
+   "dos_goldeneye": 0.0543,
+   "dos_slowhttptest": 0.2563,
+   "ssh-patator": 0.4948,
+   "botnet_ares": 0.853,
+   "dos_slowloris": 0.1758,
+   "web_brute_force": 0.4571,
+   "web_xss": 0.4615,
+   "web_sql_injection": 0.5
+  },
+  "path": "data/processed/audit/bccc-cic-ids2017-f0.parquet"
+ },
+ {
+  "name": "bccc-cpacket-cloud-ddos-2024",
+  "n_flows": 34874,
+  "timestamp_parsed": 1.0,
+  "groups": {
+   "total": {
+    "columns": 10,
+    "count_col": "packets_count",
+    "single_and_epoch": 16457,
+    "single_no_epoch": 0,
+    "multi_and_epoch": 0,
+    "multi_no_epoch": 18417,
+    "share_single": 0.4719,
+    "share_epoch": 0.4719,
+    "agreement": 1.0,
+    "stats_epoch_when_single": [
+     "max",
+     "mean",
+     "median",
+     "min",
+     "mode",
+     "total"
+    ]
+   },
+   "fwd": {
+    "columns": 10,
+    "count_col": "fwd_packets_count",
+    "single_and_epoch": 19784,
+    "single_no_epoch": 0,
+    "multi_and_epoch": 0,
+    "multi_no_epoch": 15090,
+    "share_single": 0.5673,
+    "share_epoch": 0.5673,
+    "agreement": 1.0,
+    "stats_epoch_when_single": [
+     "max",
+     "mean",
+     "median",
+     "min",
+     "mode",
+     "total"
+    ]
+   },
+   "bwd": {
+    "columns": 10,
+    "count_col": "bwd_packets_count",
+    "single_and_epoch": 7105,
+    "single_no_epoch": 0,
+    "multi_and_epoch": 0,
+    "multi_no_epoch": 27769,
+    "share_single": 0.20373,
+    "share_epoch": 0.20373,
+    "agreement": 1.0,
+    "stats_epoch_when_single": [
+     "max",
+     "mean",
+     "median",
+     "min",
+     "mode",
+     "total"
+    ]
+   }
+  },
+  "columns": {
+   "packets_iat_mean": {
+    "share_epoch": 0.4719,
+    "share_on_diagonal": 0.4719
+   },
+   "packet_iat_std": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "packet_iat_max": {
+    "share_epoch": 0.4719,
+    "share_on_diagonal": 0.4719
+   },
+   "packet_iat_min": {
+    "share_epoch": 0.4719,
+    "share_on_diagonal": 0.4719
+   },
+   "packet_iat_total": {
+    "share_epoch": 0.4719,
+    "share_on_diagonal": 0.4719
+   },
+   "packets_iat_median": {
+    "share_epoch": 0.4719,
+    "share_on_diagonal": 0.4719
+   },
+   "packets_iat_skewness": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "packets_iat_cov": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "packets_iat_mode": {
+    "share_epoch": 0.4719,
+    "share_on_diagonal": 0.4719
+   },
+   "packets_iat_variance": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "fwd_packets_iat_mean": {
+    "share_epoch": 0.5673,
+    "share_on_diagonal": 0.5673
+   },
+   "fwd_packets_iat_std": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "fwd_packets_iat_max": {
+    "share_epoch": 0.5673,
+    "share_on_diagonal": 0.5673
+   },
+   "fwd_packets_iat_min": {
+    "share_epoch": 0.5673,
+    "share_on_diagonal": 0.5673
+   },
+   "fwd_packets_iat_total": {
+    "share_epoch": 0.5673,
+    "share_on_diagonal": 0.5673
+   },
+   "fwd_packets_iat_median": {
+    "share_epoch": 0.5673,
+    "share_on_diagonal": 0.5673
+   },
+   "fwd_packets_iat_skewness": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "fwd_packets_iat_cov": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "fwd_packets_iat_mode": {
+    "share_epoch": 0.5673,
+    "share_on_diagonal": 0.5673
+   },
+   "fwd_packets_iat_variance": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "bwd_packets_iat_mean": {
+    "share_epoch": 0.20373,
+    "share_on_diagonal": 0.20373
+   },
+   "bwd_packets_iat_std": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "bwd_packets_iat_max": {
+    "share_epoch": 0.20373,
+    "share_on_diagonal": 0.20373
+   },
+   "bwd_packets_iat_min": {
+    "share_epoch": 0.20373,
+    "share_on_diagonal": 0.20373
+   },
+   "bwd_packets_iat_total": {
+    "share_epoch": 0.20373,
+    "share_on_diagonal": 0.20373
+   },
+   "bwd_packets_iat_median": {
+    "share_epoch": 0.20373,
+    "share_on_diagonal": 0.20373
+   },
+   "bwd_packets_iat_skewness": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "bwd_packets_iat_cov": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "bwd_packets_iat_mode": {
+    "share_epoch": 0.20373,
+    "share_on_diagonal": 0.20373
+   },
+   "bwd_packets_iat_variance": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   }
+  },
+  "flows_with_epoch_value": 0.65438,
+  "flows_on_diagonal": 0.65438,
+  "clock_offset_h": [
+   5.0
+  ],
+  "flows_with_single_packet_direction": 0.65438,
+  "flow_level_agreement": 1.0,
+  "by_label": {
+   "benign": 0.6993,
+   "attack": 0.6723,
+   "suspicious": 0.2624
+  },
+  "path": "data/processed/audit/bccc-cpacket-cloud-ddos-2024-f0.parquet"
+ },
+ {
+  "name": "bccc-cpacket-ids-2026",
+  "n_flows": 8049145,
+  "timestamp_parsed": 1.0,
+  "groups": {
+   "total": {
+    "columns": 10,
+    "count_col": "packets_count",
+    "single_and_epoch": 3420325,
+    "single_no_epoch": 0,
+    "multi_and_epoch": 0,
+    "multi_no_epoch": 4628820,
+    "share_single": 0.42493,
+    "share_epoch": 0.42493,
+    "agreement": 1.0,
+    "stats_epoch_when_single": [
+     "max",
+     "mean",
+     "median",
+     "min",
+     "mode",
+     "total"
+    ]
+   },
+   "fwd": {
+    "columns": 10,
+    "count_col": "fwd_packets_count",
+    "single_and_epoch": 3632442,
+    "single_no_epoch": 0,
+    "multi_and_epoch": 0,
+    "multi_no_epoch": 4416703,
+    "share_single": 0.45128,
+    "share_epoch": 0.45128,
+    "agreement": 1.0,
+    "stats_epoch_when_single": [
+     "max",
+     "mean",
+     "median",
+     "min",
+     "mode",
+     "total"
+    ]
+   },
+   "bwd": {
+    "columns": 10,
+    "count_col": "bwd_packets_count",
+    "single_and_epoch": 2357846,
+    "single_no_epoch": 0,
+    "multi_and_epoch": 0,
+    "multi_no_epoch": 5691299,
+    "share_single": 0.29293,
+    "share_epoch": 0.29293,
+    "agreement": 1.0,
+    "stats_epoch_when_single": [
+     "max",
+     "mean",
+     "median",
+     "min",
+     "mode",
+     "total"
+    ]
+   }
+  },
+  "columns": {
+   "packets_iat_mean": {
+    "share_epoch": 0.42493,
+    "share_on_diagonal": 0.42493
+   },
+   "packet_iat_std": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "packet_iat_max": {
+    "share_epoch": 0.42493,
+    "share_on_diagonal": 0.42493
+   },
+   "packet_iat_min": {
+    "share_epoch": 0.42493,
+    "share_on_diagonal": 0.42493
+   },
+   "packet_iat_total": {
+    "share_epoch": 0.42493,
+    "share_on_diagonal": 0.42493
+   },
+   "packets_iat_median": {
+    "share_epoch": 0.42493,
+    "share_on_diagonal": 0.42493
+   },
+   "packets_iat_skewness": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "packets_iat_cov": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "packets_iat_mode": {
+    "share_epoch": 0.42493,
+    "share_on_diagonal": 0.42493
+   },
+   "packets_iat_variance": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "fwd_packets_iat_mean": {
+    "share_epoch": 0.45128,
+    "share_on_diagonal": 0.45128
+   },
+   "fwd_packets_iat_std": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "fwd_packets_iat_max": {
+    "share_epoch": 0.45128,
+    "share_on_diagonal": 0.45128
+   },
+   "fwd_packets_iat_min": {
+    "share_epoch": 0.45128,
+    "share_on_diagonal": 0.45128
+   },
+   "fwd_packets_iat_total": {
+    "share_epoch": 0.45128,
+    "share_on_diagonal": 0.45128
+   },
+   "fwd_packets_iat_median": {
+    "share_epoch": 0.45128,
+    "share_on_diagonal": 0.45128
+   },
+   "fwd_packets_iat_skewness": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "fwd_packets_iat_cov": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "fwd_packets_iat_mode": {
+    "share_epoch": 0.45128,
+    "share_on_diagonal": 0.45128
+   },
+   "fwd_packets_iat_variance": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "bwd_packets_iat_mean": {
+    "share_epoch": 0.29293,
+    "share_on_diagonal": 0.29293
+   },
+   "bwd_packets_iat_std": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "bwd_packets_iat_max": {
+    "share_epoch": 0.29293,
+    "share_on_diagonal": 0.29293
+   },
+   "bwd_packets_iat_min": {
+    "share_epoch": 0.29293,
+    "share_on_diagonal": 0.29293
+   },
+   "bwd_packets_iat_total": {
+    "share_epoch": 0.29293,
+    "share_on_diagonal": 0.29293
+   },
+   "bwd_packets_iat_median": {
+    "share_epoch": 0.29293,
+    "share_on_diagonal": 0.29293
+   },
+   "bwd_packets_iat_skewness": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "bwd_packets_iat_cov": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "bwd_packets_iat_mode": {
+    "share_epoch": 0.29293,
+    "share_on_diagonal": 0.29293
+   },
+   "bwd_packets_iat_variance": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   }
+  },
+  "flows_with_epoch_value": 0.67753,
+  "flows_on_diagonal": 0.67753,
+  "clock_offset_h": [
+   4.0
+  ],
+  "flows_with_single_packet_direction": 0.67753,
+  "flow_level_agreement": 1.0,
+  "by_label": {
+   "benign": 0.6774,
+   "slowloris (slow headers) - slowhttptest": 0.9754,
+   "apache - mhddos": 0.9421,
+   "syn flood - hping3": 1.0,
+   "slowloris-type-3": 0.9659,
+   "even - mhddos": 0.9848,
+   "slowloris-type-2": 0.9843,
+   "fragmented / malformed packets hping3": 0.9888,
+   "killer - mhddos": 0.8758,
+   "cfbuam - mhddos": 0.9787,
+   "cookie - mhddos": 0.9839,
+   "post flood - mhddos": 0.9913,
+   "spoofed-source syn - hping3": 1.0,
+   "rhex - mhddos": 0.9278,
+   "bot - mhddos": 0.875,
+   "tor - mhddos": 0.9041,
+   "slowloris-type-4": 0.9583,
+   "stress - mhddos": 0.4048,
+   "downloader - mhddos": 0.3636,
+   "get flood - mhddos": 0.9,
+   "head - mhddos": 0.9444,
+   "dgb - mhddos": 0.8,
+   "cfb - mhddos": 0.25,
+   "get flood - wrk": 1.0
+  },
+  "path": "data/processed/audit/bccc-cpacket-ids-2026-f0.parquet"
+ },
+ {
+  "name": "bccc-aposemat-iot-bot-2024",
+  "n_flows": 5299836,
+  "timestamp_parsed": 1.0,
+  "groups": {
+   "total": {
+    "columns": 10,
+    "count_col": "packets_count",
+    "single_and_epoch": 3949415,
+    "single_no_epoch": 43,
+    "multi_and_epoch": 0,
+    "multi_no_epoch": 1350378,
+    "share_single": 0.7452,
+    "share_epoch": 0.7452,
+    "agreement": 0.999992,
+    "stats_epoch_when_single": [
+     "max",
+     "mean",
+     "median",
+     "min",
+     "mode",
+     "total"
+    ]
+   },
+   "fwd": {
+    "columns": 10,
+    "count_col": "fwd_packets_count",
+    "single_and_epoch": 3949914,
+    "single_no_epoch": 40,
+    "multi_and_epoch": 0,
+    "multi_no_epoch": 1349882,
+    "share_single": 0.7453,
+    "share_epoch": 0.74529,
+    "agreement": 0.999992,
+    "stats_epoch_when_single": [
+     "max",
+     "mean",
+     "median",
+     "min",
+     "mode",
+     "total"
+    ]
+   },
+   "bwd": {
+    "columns": 10,
+    "count_col": "bwd_packets_count",
+    "single_and_epoch": 994,
+    "single_no_epoch": 141,
+    "multi_and_epoch": 0,
+    "multi_no_epoch": 5298701,
+    "share_single": 0.00021,
+    "share_epoch": 0.00019,
+    "agreement": 0.999973,
+    "stats_epoch_when_single": []
+   }
+  },
+  "columns": {
+   "packets_iat_mean": {
+    "share_epoch": 0.7452,
+    "share_on_diagonal": 0.74519
+   },
+   "packet_iat_std": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "packet_iat_max": {
+    "share_epoch": 0.7452,
+    "share_on_diagonal": 0.74519
+   },
+   "packet_iat_min": {
+    "share_epoch": 0.7452,
+    "share_on_diagonal": 0.74519
+   },
+   "packet_iat_total": {
+    "share_epoch": 0.7452,
+    "share_on_diagonal": 0.74519
+   },
+   "packets_iat_median": {
+    "share_epoch": 0.7452,
+    "share_on_diagonal": 0.74519
+   },
+   "packets_iat_skewness": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "packets_iat_cov": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "packets_iat_mode": {
+    "share_epoch": 0.7452,
+    "share_on_diagonal": 0.74519
+   },
+   "packets_iat_variance": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "fwd_packets_iat_mean": {
+    "share_epoch": 0.74529,
+    "share_on_diagonal": 0.74529
+   },
+   "fwd_packets_iat_std": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "fwd_packets_iat_max": {
+    "share_epoch": 0.74529,
+    "share_on_diagonal": 0.74529
+   },
+   "fwd_packets_iat_min": {
+    "share_epoch": 0.74529,
+    "share_on_diagonal": 0.74529
+   },
+   "fwd_packets_iat_total": {
+    "share_epoch": 0.74529,
+    "share_on_diagonal": 0.74529
+   },
+   "fwd_packets_iat_median": {
+    "share_epoch": 0.74529,
+    "share_on_diagonal": 0.74529
+   },
+   "fwd_packets_iat_skewness": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "fwd_packets_iat_cov": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "fwd_packets_iat_mode": {
+    "share_epoch": 0.74529,
+    "share_on_diagonal": 0.74529
+   },
+   "fwd_packets_iat_variance": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "bwd_packets_iat_mean": {
+    "share_epoch": 0.00019,
+    "share_on_diagonal": 0.00019
+   },
+   "bwd_packets_iat_std": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "bwd_packets_iat_max": {
+    "share_epoch": 0.00019,
+    "share_on_diagonal": 0.00019
+   },
+   "bwd_packets_iat_min": {
+    "share_epoch": 0.00019,
+    "share_on_diagonal": 0.00019
+   },
+   "bwd_packets_iat_total": {
+    "share_epoch": 0.00019,
+    "share_on_diagonal": 0.00019
+   },
+   "bwd_packets_iat_median": {
+    "share_epoch": 0.00019,
+    "share_on_diagonal": 0.00019
+   },
+   "bwd_packets_iat_skewness": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "bwd_packets_iat_cov": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "bwd_packets_iat_mode": {
+    "share_epoch": 0.00019,
+    "share_on_diagonal": 0.00019
+   },
+   "bwd_packets_iat_variance": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   }
+  },
+  "flows_with_epoch_value": 0.74538,
+  "flows_on_diagonal": 0.7454,
+  "clock_offset_h": [
+   5.0
+  ],
+  "flows_with_single_packet_direction": 0.74541,
+  "flow_level_agreement": 0.999966,
+  "path": "data/processed/audit/bccc-aposemat-iot-bot-2024-f0.05-s0.parquet"
+ }
+]

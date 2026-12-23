@@ -1,0 +1,161 @@
+{
+  "n_test": 128334,
+  "n_benign": 82639,
+  "n_attack": 45695,
+  "auroc": 0.746315584081428,
+  "pr_auc": 0.5423268814731048,
+  "fpr_test@0.01": 0.00959595348443229,
+  "tpr@0.01": 0.0023634971003392057,
+  "macro_f1@0.01": 0.3919270723383049,
+  "fpr_test@0.001": 0.0009559651012233933,
+  "tpr@0.001": 4.37684648210964e-05,
+  "macro_f1@0.001": 0.3915236902584447,
+  "threshold_rule": "val-benign quantile, randomized ties (exact target FPR on validation)",
+  "by_label": {
+    "attack-killall-v2": {
+      "n": 1207,
+      "flag@0.01": 0.019055509527754765,
+      "flag@0.001": 0.0
+    },
+    "attack-killer-tcp": {
+      "n": 1251,
+      "flag@0.01": 0.0015987210231814548,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-bypass-v1": {
+      "n": 27674,
+      "flag@0.01": 0.00021681000216810002,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-control": {
+      "n": 1149,
+      "flag@0.01": 0.010443864229765013,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-ack": {
+      "n": 2137,
+      "flag@0.01": 0.0009358914365933552,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-ack-psh": {
+      "n": 1496,
+      "flag@0.01": 0.00267379679144385,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-mix": {
+      "n": 1483,
+      "flag@0.01": 0.0020229265003371545,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-osyn": {
+      "n": 173,
+      "flag@0.01": 0.03468208092485549,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-osynp": {
+      "n": 178,
+      "flag@0.01": 0.028089887640449437,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-rst-ack": {
+      "n": 289,
+      "flag@0.01": 0.01730103806228374,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-syn": {
+      "n": 1569,
+      "flag@0.01": 0.0012746972594008922,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-syn-ack": {
+      "n": 1641,
+      "flag@0.01": 0.0018281535648994515,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-syn-tfo": {
+      "n": 726,
+      "flag@0.01": 0.012396694214876033,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-syn-time": {
+      "n": 272,
+      "flag@0.01": 0.051470588235294115,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-igmp": {
+      "n": 1450,
+      "flag@0.01": 0.007586206896551724,
+      "flag@0.001": 0.001379310344827586
+    },
+    "attack-tcp-syn": {
+      "n": 1391,
+      "flag@0.01": 0.0,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-valid-syn": {
+      "n": 1609,
+      "flag@0.01": 0.0006215040397762585,
+      "flag@0.001": 0.0
+    },
+    "benign": {
+      "n": 60457,
+      "flag@0.01": 0.0009593595448004367,
+      "flag@0.001": 4.962204542071224e-05
+    },
+    "benign-email-receive": {
+      "n": 279,
+      "flag@0.01": 0.18996415770609318,
+      "flag@0.001": 0.043010752688172046
+    },
+    "benign-email-send": {
+      "n": 387,
+      "flag@0.01": 0.165374677002584,
+      "flag@0.001": 0.11886304909560723
+    },
+    "benign-ftp": {
+      "n": 96,
+      "flag@0.01": 0.20833333333333334,
+      "flag@0.001": 0.020833333333333332
+    },
+    "benign-ssh": {
+      "n": 597,
+      "flag@0.01": 0.04522613065326633,
+      "flag@0.001": 0.005025125628140704
+    },
+    "benign-systemic": {
+      "n": 9615,
+      "flag@0.01": 0.01924076963078523,
+      "flag@0.001": 0.0
+    },
+    "benign-telnet": {
+      "n": 954,
+      "flag@0.01": 0.0,
+      "flag@0.001": 0.0
+    },
+    "benign-web_browsing_http-s": {
+      "n": 10254,
+      "flag@0.01": 0.037643846303881415,
+      "flag@0.001": 0.0012677979325141408
+    }
+  },
+  "dataset": "bccc-cpacket-cloud-ddos-2024",
+  "protocol": "random",
+  "fold": "all",
+  "model": "iforest",
+  "seed": 2,
+  "n_train": 240712,
+  "n_features": 313,
+  "fit_seconds": 2.35,
+  "rate": 1.0,
+  "rate_realized": 1.0,
+  "mode": "synthetic",
+  "overlap": "inside",
+  "t_after": null,
+  "n_injected": {
+    "train": 240712,
+    "val": 64167,
+    "test": 128334
+  },
+  "injected_share_train_attack": 1.0,
+  "injected_share_train_benign": 1.0
+}

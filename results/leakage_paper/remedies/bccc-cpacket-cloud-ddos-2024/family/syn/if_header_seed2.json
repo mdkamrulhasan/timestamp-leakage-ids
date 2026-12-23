@@ -1,0 +1,157 @@
+{
+  "n_test": 158568,
+  "n_benign": 82639,
+  "n_attack": 75929,
+  "auroc": 0.6326797523384521,
+  "pr_auc": 0.6900991828598313,
+  "n_unseen": 37793,
+  "n_known": 38136,
+  "auroc_unseen": 0.4539803241753358,
+  "pr_auc_unseen": 0.3203311796608672,
+  "fpr_test@0.01": 0.01106546130418347,
+  "tpr@0.01": 0.0014355516337631207,
+  "macro_f1@0.01": 0.34167522178298,
+  "tpr_unseen@0.01": 0.0021167941153123595,
+  "tpr_known@0.01": 0.0007604363331235578,
+  "fpr_test@0.001": 0.0008833601568266799,
+  "tpr@0.001": 0.0,
+  "macro_f1@0.001": 0.3424071263280997,
+  "tpr_unseen@0.001": 0.0,
+  "tpr_known@0.001": 0.0,
+  "threshold_rule": "val-benign quantile, randomized ties (exact target FPR on validation)",
+  "by_label": {
+    "attack-killall-v2": {
+      "n": 1216,
+      "flag@0.01": 0.001644736842105263,
+      "flag@0.001": 0.0
+    },
+    "attack-killer-tcp": {
+      "n": 1305,
+      "flag@0.01": 0.0007662835249042146,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-bypass-v1": {
+      "n": 27674,
+      "flag@0.01": 0.00025294500252945004,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-control": {
+      "n": 1112,
+      "flag@0.01": 0.002697841726618705,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-ack": {
+      "n": 2064,
+      "flag@0.01": 0.00048449612403100775,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-ack-psh": {
+      "n": 1547,
+      "flag@0.01": 0.003232062055591467,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-mix": {
+      "n": 1478,
+      "flag@0.01": 0.0027063599458728013,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-osyn": {
+      "n": 867,
+      "flag@0.01": 0.010380622837370242,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-osynp": {
+      "n": 890,
+      "flag@0.01": 0.0022471910112359553,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-rst-ack": {
+      "n": 316,
+      "flag@0.01": 0.0,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-syn": {
+      "n": 7845,
+      "flag@0.01": 0.0024219247928616953,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-syn-ack": {
+      "n": 8204,
+      "flag@0.01": 0.0003656752803510483,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-syn-tfo": {
+      "n": 3631,
+      "flag@0.01": 0.0016524373450839988,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-syn-time": {
+      "n": 1360,
+      "flag@0.01": 0.016176470588235296,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-igmp": {
+      "n": 1424,
+      "flag@0.01": 0.004213483146067416,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-syn": {
+      "n": 6953,
+      "flag@0.01": 0.0011505824823817058,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-valid-syn": {
+      "n": 8043,
+      "flag@0.01": 0.0013676488872311327,
+      "flag@0.001": 0.0
+    },
+    "benign": {
+      "n": 60588,
+      "flag@0.01": 0.006245547367145261,
+      "flag@0.001": 0.0007592262494223278
+    },
+    "benign-email-receive": {
+      "n": 295,
+      "flag@0.01": 0.08475284593979257,
+      "flag@0.001": 0.0
+    },
+    "benign-email-send": {
+      "n": 385,
+      "flag@0.01": 0.020781934483427023,
+      "flag@0.001": 0.0
+    },
+    "benign-ftp": {
+      "n": 101,
+      "flag@0.01": 0.13862420570415251,
+      "flag@0.001": 0.0
+    },
+    "benign-ssh": {
+      "n": 616,
+      "flag@0.01": 0.1331168831168831,
+      "flag@0.001": 0.003246753246753247
+    },
+    "benign-systemic": {
+      "n": 9575,
+      "flag@0.01": 0.014205837652468727,
+      "flag@0.001": 0.00020887728459530026
+    },
+    "benign-telnet": {
+      "n": 964,
+      "flag@0.01": 0.10995959001672137,
+      "flag@0.001": 0.017634854771784232
+    },
+    "benign-web_browsing_http-s": {
+      "n": 10115,
+      "flag@0.01": 0.016313130344323856,
+      "flag@0.001": 0.0005931784478497281
+    }
+  },
+  "dataset": "bccc-cpacket-cloud-ddos-2024",
+  "protocol": "family",
+  "fold": "syn",
+  "model": "if_header",
+  "seed": 2,
+  "n_train": 217639,
+  "n_header_features": 57,
+  "threshold_on": "half of benign validation (other half calibrates fusion)"
+}

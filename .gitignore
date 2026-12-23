@@ -1,0 +1,30 @@
+# Dataset files are under BCCC licence: never commit them
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+*.pcap
+*.parquet
+*.csv.gz
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+# Experiment artefacts
+# Per-flow scores (~200 MB); regenerate with scripts/run_baselines.py
+results/scores/
+experiments/*/checkpoints/
+wandb/
+mlruns/
+.env
+# Split index arrays are regenerated deterministically; only meta.json is committed
+data/splits/**/*.npy
+!data/splits/**/meta.json
+logs/*
+!logs/.gitkeep
+# Leakage-paper per-flow scores (regenerate with scripts/slurm/leakage_runs.sbatch)
+results/leakage_paper/scores/
+# leaky-vs-fixed grid: per-flow scores (regenerate with scripts/slurm/leak_grid.sbatch)
+results/leak_grid/scores/
+# Transform sweep per-flow scores (regenerate with scripts/slurm/sweep_*.sbatch)
+results/experiments/sweep/scores/

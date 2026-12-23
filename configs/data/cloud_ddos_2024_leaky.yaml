@@ -1,0 +1,53 @@
+# Deliberately leaky copy of cloud_ddos_2024.yaml for the leak audit (leakage paper). Do not use for results.
+# BCCC-cPacket-Cloud-DDoS-2024 (fallback / pipeline-development dataset)
+name: bccc-cpacket-cloud-ddos-2024-leaky
+
+# Override on the cluster with:  --data-dir /scratch/<user>/data/bccc-cpacket-cloud-ddos-2024
+# or the env var LZD_DATA_DIR. Relative paths are resolved from the repo root.
+data_dir: data/raw/bccc-cpacket-cloud-ddos-2024
+file_glob: "**/*.csv"            # the BCCC download is one file: merged_CSVs.csv (~1.2 GB, 700,776 rows, 324 cols)
+
+# Column names are normalized to lower_snake_case before these are applied.
+# The first candidate that exists is used.
+# Verified 2026-12-14 against merged_CSVs.csv:
+#   `label`    = Benign | Attack | Suspicious          (coarse)
+#   `activity` = e.g. Benign-SSH, Attack-TCP-Flag-SYN   (8 benign + 17 attack + Suspicious)
+label_col_candidates: [activity, label]   # fine-grained class used as `label` in the pipeline
+binary_col: label                          # original coarse column, kept as `coarse_label`
+benign_values: [benign]           # matched case-insensitively, prefix match (e.g. "benign-ssh")
+# NTLFlowLyzer writes this string in delta_start / handshake_duration when no full TCP handshake
+# was seen (~77% of flows); parsed as NaN. `handshake_state` already encodes it.
+nan_strings: ["not a complete handshake"]
+# NTLFlowLyzer writes the packet's absolute time (epoch seconds) into every IAT statistic when a direction
+# has a single packet (the fwd/bwd/all IAT min/max/mean/median/mode/total columns, 18 in all; 69% of flows).
+# Each attack scenario ran in its own 30-min window, so those values leak capture time; found 2026-12-16
+# Values in `epoch_range` are
+# set to `epoch_fill` (an undefined IAT, as CICFlowMeter writes it); other values above `max_plausible`
+# seconds cannot be real IATs and become NaN. make_splits.py refuses to run if epoch-like values remain.
+iat_fix: null   # LEAKY COPY ON PURPOSE: IAT columns keep the capture timestamps (leak audit only)
+drop_label_values: [suspicious, label, activity]   # "suspicious" = out-of-timeline traffic; "label"/"activity" = repeated header rows from merging
+
+# Zero-day holdout groups. This dataset has no tool labels, so we use:
+#   scenario holdout (secondary): one `label` value at a time (17 folds; siblings stay in training)
+#   family holdout (primary): one family at a time (4 folds)
+# Families are grouped by TCP behaviour; to be sanity-checked with scripts/scenario_similarity.py.
+families:
+  syn:      [attack-tcp-syn, attack-tcp-valid-syn, attack-tcp-flag-syn, attack-tcp-flag-osyn,
+             attack-tcp-flag-osynp, attack-tcp-flag-syn-tfo, attack-tcp-flag-syn-time, attack-tcp-flag-syn-ack]
+  ack_rst:  [attack-tcp-flag-ack, attack-tcp-flag-ack-psh, attack-tcp-flag-rst-ack, attack-tcp-flag-mix]
+  bypass:   [attack-tcp-bypass-v1]
+  misc:     [attack-killall-v2, attack-killer-tcp, attack-tcp-control, attack-tcp-igmp]
+
+# Identity / leakage-prone columns, matched as regexes on normalized names.
+leakage_patterns:
+  - '(^|_)(src|dst|source|destination)_?(ip|addr|address|port|mac)$'
+  - '^(flow_)?id$'
+  - 'timestamp|^time$|date'
+  - '(^|_)ip$'
+  - '(^|_)vni$|vxlan_id'
+
+split:
+  seed: 42
+  test_frac: 0.2
+  val_frac: 0.1
+  benign_test_frac: 0.2

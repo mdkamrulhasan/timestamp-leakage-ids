@@ -1,0 +1,7 @@
+dataset,display,meter,flows_sampled,t1_missed_by_drop,t2_epoch_flows,t3_max_rho,t3_time_r2,t4_in_window_auroc,oracle_auroc,oracle_blocked_auroc,t5_gap_tpr_10min,flags
+bccc-aposemat-iot-bot-2024,Aposemat IoT-Bot-2024 (BCCC),NTLFlowLyzer,5299836,,0.74542,0.9926,0.9642,0.9687,0.7559,0.6519,0.0,T2:LEAK T3:LEAK T4:risk T5:low oracle:weak
+bccc-cic-ids2017,"CIC-IDS2017 (BCCC, NTLFlowLyzer)",NTLFlowLyzer,122088,,0.385,0.0855,0.3832,0.8134,0.9866,0.9277,0.0016,T2:LEAK T3:clean T4:risk T5:low oracle:time separates
+bccc-cpacket-cloud-ddos-2024,"Cloud-DDoS-2024 (BCCC, NTLFlowLyzer)",NTLFlowLyzer,31989,,0.68974,0.5127,0.8696,0.9912,0.9728,0.9269,0.0785,T2:LEAK T3:warn T4:risk T5:risk oracle:time separates
+bccc-cpacket-ids-2026,cPacket-IDS-2026 (BCCC),unknown,8049145,,0.67753,0.4019,0.711,0.9485,0.9136,0.892,0.3757,T2:LEAK T3:clean T4:risk T5:risk oracle:time separates
+cse-cic-ids2018-original,"CSE-CIC-IDS2018 (original, CICFlowMeter)",CICFlowMeter-V3,809910,,0.0,0.0918,0.1531,0.6822,0.9283,0.9082,0.0171,T2:clean T3:clean T4:low T5:low oracle:time separates
+nf-unsw-nb15-v3,NF-UNSW-NB15-v3 (NetFlow v3),nProbe (NetFlow v3),118280,flow_end_milliseconds;flow_start_milliseconds,0.0,0.0432,0.0113,0.7503,0.7527,0.7611,-0.0003,T2:clean T3:clean T4:risk T5:low oracle:weak

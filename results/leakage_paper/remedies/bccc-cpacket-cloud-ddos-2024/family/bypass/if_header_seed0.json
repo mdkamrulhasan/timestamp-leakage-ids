@@ -1,0 +1,157 @@
+{
+  "n_test": 239028,
+  "n_benign": 82639,
+  "n_attack": 156389,
+  "auroc": 0.8967006368455743,
+  "pr_auc": 0.9542801270915835,
+  "n_unseen": 138368,
+  "n_known": 18021,
+  "auroc_unseen": 0.9571849942108023,
+  "pr_auc_unseen": 0.9783154182137846,
+  "fpr_test@0.01": 0.01038415276080301,
+  "tpr@0.01": 0.0002749553996764478,
+  "macro_f1@0.01": 0.25522838994498037,
+  "tpr_unseen@0.01": 8.672525439407955e-05,
+  "tpr_known@0.01": 0.0017202153043671272,
+  "fpr_test@0.001": 0.0008611914471375499,
+  "tpr@0.001": 3.3761965355619557e-06,
+  "macro_f1@0.001": 0.2567478947746459,
+  "tpr_unseen@0.001": 3.815911193339491e-06,
+  "tpr_known@0.001": 0.0,
+  "threshold_rule": "val-benign quantile, randomized ties (exact target FPR on validation)",
+  "by_label": {
+    "attack-killall-v2": {
+      "n": 1205,
+      "flag@0.01": 0.0,
+      "flag@0.001": 0.0
+    },
+    "attack-killer-tcp": {
+      "n": 1273,
+      "flag@0.01": 0.0,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-bypass-v1": {
+      "n": 138368,
+      "flag@0.01": 8.672525439407955e-05,
+      "flag@0.001": 3.815911193339491e-06
+    },
+    "attack-tcp-control": {
+      "n": 1153,
+      "flag@0.01": 0.0026019080659150044,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-ack": {
+      "n": 2064,
+      "flag@0.01": 0.00048449612403100775,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-ack-psh": {
+      "n": 1547,
+      "flag@0.01": 0.003232062055591467,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-mix": {
+      "n": 1478,
+      "flag@0.01": 0.0027063599458728013,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-osyn": {
+      "n": 174,
+      "flag@0.01": 0.005747126436781609,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-osynp": {
+      "n": 173,
+      "flag@0.01": 0.005780346820809248,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-rst-ack": {
+      "n": 316,
+      "flag@0.01": 0.0,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-syn": {
+      "n": 1648,
+      "flag@0.01": 0.0036407766990291263,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-syn-ack": {
+      "n": 1666,
+      "flag@0.01": 0.0,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-syn-tfo": {
+      "n": 705,
+      "flag@0.01": 0.0,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-syn-time": {
+      "n": 279,
+      "flag@0.01": 0.014336917562724014,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-igmp": {
+      "n": 1426,
+      "flag@0.01": 0.0021037868162692847,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-syn": {
+      "n": 1345,
+      "flag@0.01": 0.0007434944237918215,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-valid-syn": {
+      "n": 1569,
+      "flag@0.01": 0.0012746972594008922,
+      "flag@0.001": 0.0
+    },
+    "benign": {
+      "n": 60588,
+      "flag@0.01": 0.0056984881494685415,
+      "flag@0.001": 0.0007592262494223278
+    },
+    "benign-email-receive": {
+      "n": 295,
+      "flag@0.01": 0.04745762711864407,
+      "flag@0.001": 0.0
+    },
+    "benign-email-send": {
+      "n": 385,
+      "flag@0.01": 0.10909090909090909,
+      "flag@0.001": 0.0
+    },
+    "benign-ftp": {
+      "n": 101,
+      "flag@0.01": 0.12871287128712872,
+      "flag@0.001": 0.0
+    },
+    "benign-ssh": {
+      "n": 616,
+      "flag@0.01": 0.10537662337662339,
+      "flag@0.001": 0.0
+    },
+    "benign-systemic": {
+      "n": 9575,
+      "flag@0.01": 0.0135110182767624,
+      "flag@0.001": 0.0004294516971279368
+    },
+    "benign-telnet": {
+      "n": 964,
+      "flag@0.01": 0.1043526970954357,
+      "flag@0.001": 0.017634854771784232
+    },
+    "benign-web_browsing_http-s": {
+      "n": 10115,
+      "flag@0.01": 0.014730598121601582,
+      "flag@0.001": 0.00040098863074641594
+    }
+  },
+  "dataset": "bccc-cpacket-cloud-ddos-2024",
+  "protocol": "family",
+  "fold": "bypass",
+  "model": "if_header",
+  "seed": 0,
+  "n_train": 194850,
+  "n_header_features": 57,
+  "threshold_on": "half of benign validation (other half calibrates fusion)"
+}

@@ -1,0 +1,1409 @@
+{
+ "n_flows": 809910,
+ "n_attack": 137086,
+ "n_features": 69,
+ "suspects_zeroed": [],
+ "view": "as released (no T2 suspect columns)",
+ "windows": [
+  {
+   "start": "2018-02-14 02:00",
+   "end": "2018-02-14 03:35",
+   "min": 95,
+   "n_attack": 9310,
+   "label": "ssh-bruteforce",
+   "labels": 1,
+   "n_benign": 3736
+  },
+  {
+   "start": "2018-02-14 10:30",
+   "end": "2018-02-14 12:15",
+   "min": 105,
+   "n_attack": 9579,
+   "label": "ftp-bruteforce",
+   "labels": 1,
+   "n_benign": 10030
+  },
+  {
+   "start": "2018-02-15 09:25",
+   "end": "2018-02-15 10:00",
+   "min": 35,
+   "n_attack": 2174,
+   "label": "dos attacks-goldeneye",
+   "labels": 1,
+   "n_benign": 4055
+  },
+  {
+   "start": "2018-02-15 11:00",
+   "end": "2018-02-15 11:45",
+   "min": 45,
+   "n_attack": 580,
+   "label": "dos attacks-slowloris",
+   "labels": 1,
+   "n_benign": 5115
+  },
+  {
+   "start": "2018-02-16 01:45",
+   "end": "2018-02-16 01:50",
+   "min": 5,
+   "n_attack": 23217,
+   "label": "dos attacks-hulk",
+   "labels": 1,
+   "n_benign": 22366
+  },
+  {
+   "start": "2018-02-16 10:10",
+   "end": "2018-02-16 11:00",
+   "min": 50,
+   "n_attack": 7103,
+   "label": "dos attacks-slowhttptest",
+   "labels": 1,
+   "n_benign": 5
+  },
+  {
+   "start": "2018-02-20 01:10",
+   "end": "2018-02-20 01:30",
+   "min": 20,
+   "n_attack": 48,
+   "label": "ddos attacks-loic-http",
+   "labels": 1,
+   "n_benign": 13139
+  },
+  {
+   "start": "2018-02-20 10:10",
+   "end": "2018-02-20 11:20",
+   "min": 70,
+   "n_attack": 28475,
+   "label": "ddos attacks-loic-http",
+   "labels": 1,
+   "n_benign": 51161
+  },
+  {
+   "start": "2018-02-21 02:10",
+   "end": "2018-02-21 02:35",
+   "min": 25,
+   "n_attack": 34091,
+   "label": "ddos attack-hoic",
+   "labels": 1,
+   "n_benign": 17987
+  },
+  {
+   "start": "2018-02-21 10:05",
+   "end": "2018-02-21 10:45",
+   "min": 40,
+   "n_attack": 90,
+   "label": "ddos attack-loic-udp",
+   "labels": 1,
+   "n_benign": 56
+  },
+  {
+   "start": "2018-02-22 10:55",
+   "end": "2018-02-22 11:10",
+   "min": 15,
+   "n_attack": 6,
+   "label": "brute force -web",
+   "labels": 2,
+   "n_benign": 2273
+  },
+  {
+   "start": "2018-02-23 02:05",
+   "end": "2018-02-23 02:10",
+   "min": 5,
+   "n_attack": 2,
+   "label": "brute force -xss",
+   "labels": 1,
+   "n_benign": 410
+  },
+  {
+   "start": "2018-02-23 03:15",
+   "end": "2018-02-23 03:20",
+   "min": 5,
+   "n_attack": 2,
+   "label": "sql injection",
+   "labels": 1,
+   "n_benign": 391
+  },
+  {
+   "start": "2018-02-23 10:10",
+   "end": "2018-02-23 10:30",
+   "min": 20,
+   "n_attack": 13,
+   "label": "brute force -web",
+   "labels": 1,
+   "n_benign": 2132
+  },
+  {
+   "start": "2018-02-28 01:40",
+   "end": "2018-02-28 02:40",
+   "min": 60,
+   "n_attack": 1295,
+   "label": "infilteration",
+   "labels": 1,
+   "n_benign": 3024
+  },
+  {
+   "start": "2018-02-28 10:50",
+   "end": "2018-02-28 12:05",
+   "min": 75,
+   "n_attack": 2105,
+   "label": "infilteration",
+   "labels": 1,
+   "n_benign": 4161
+  },
+  {
+   "start": "2018-03-01 02:00",
+   "end": "2018-03-01 03:40",
+   "min": 100,
+   "n_attack": 2603,
+   "label": "infilteration",
+   "labels": 1,
+   "n_benign": 1214
+  },
+  {
+   "start": "2018-03-01 09:55",
+   "end": "2018-03-01 10:55",
+   "min": 60,
+   "n_attack": 2019,
+   "label": "infilteration",
+   "labels": 1,
+   "n_benign": 761
+  },
+  {
+   "start": "2018-03-02 01:00",
+   "end": "2018-03-02 03:55",
+   "min": 175,
+   "n_attack": 7031,
+   "label": "bot",
+   "labels": 1,
+   "n_benign": 11473
+  },
+  {
+   "start": "2018-03-02 10:10",
+   "end": "2018-03-02 13:00",
+   "min": 170,
+   "n_attack": 7326,
+   "label": "bot",
+   "labels": 1,
+   "n_benign": 12570
+  }
+ ],
+ "n_windows": 20,
+ "benign_in_windows": 0.2468,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "max_rows": 200000,
+ "A_fixed": {
+  "benign_in_windows": 0.2468,
+  "n_benign_in": 166059,
+  "n_benign_out": 506764,
+  "a_all": {
+   "auroc_mean": 0.6658,
+   "auroc_min": 0.6633,
+   "auroc_max": 0.6672,
+   "runs": 3,
+   "n_pos": 100000,
+   "n_neg": 100000
+  },
+  "b_hour_matched": {
+   "auroc_mean": 0.6819,
+   "auroc_min": 0.6805,
+   "auroc_max": 0.6829,
+   "runs": 3,
+   "n_pos": 100000,
+   "n_neg": 100000
+  },
+  "c_adjacent_hour_matched": {
+   "auroc_mean": 0.6807,
+   "auroc_min": 0.6794,
+   "auroc_max": 0.682,
+   "runs": 3,
+   "n_pos": 100000,
+   "n_neg": 100000
+  },
+  "placebo_hour_matched": {
+   "auroc_mean": 0.5754,
+   "auroc_min": 0.5277,
+   "auroc_max": 0.6958,
+   "runs": 9,
+   "n_pos": 100000,
+   "n_neg": 100000
+  },
+  "specific_to_windows": 0.1065,
+  "top_features_hour_matched": {
+   "fwd_pkt_len_std": 0.641,
+   "fwd_pkt_len_mean": 0.635,
+   "fwd_seg_size_avg": 0.635,
+   "fwd_pkt_len_max": 0.635,
+   "fwd_seg_size_min": 0.61
+  }
+ },
+ "B": {
+  "random": {
+   "summary": [
+    {
+     "model": "gbdt",
+     "fpr_val": 0.01,
+     "fpr_out": 0.00517,
+     "fpr_in": 0.02294,
+     "fpr_out_same_hours": 0.00508,
+     "ratio": 4.4874,
+     "ratio_lo": 3.72759,
+     "ratio_hi": 5.35124,
+     "tpr": 0.95701,
+     "n_test_benign_in": 12310.33333,
+     "n_test_benign_out": 37689.66667
+    },
+    {
+     "model": "iforest_benign_only",
+     "fpr_val": 0.01,
+     "fpr_out": 0.01015,
+     "fpr_in": 0.00704,
+     "fpr_out_same_hours": 0.01011,
+     "ratio": 0.69822,
+     "ratio_lo": 0.54396,
+     "ratio_hi": 0.8628,
+     "tpr": 0.00277,
+     "n_test_benign_in": 12310.33333,
+     "n_test_benign_out": 37689.66667
+    }
+   ],
+   "per_seed": [
+    {
+     "model": "gbdt",
+     "seed": 0,
+     "fpr_val": 0.01,
+     "fpr_out": 0.00447,
+     "fpr_in": 0.02286,
+     "fpr_out_same_hours": 0.00445,
+     "ratio": 5.11833,
+     "ratio_lo": 4.24205,
+     "ratio_hi": 6.09738,
+     "tpr": 0.95726,
+     "n_test_benign_in": 12381,
+     "n_test_benign_out": 37619
+    },
+    {
+     "model": "iforest_benign_only",
+     "seed": 0,
+     "fpr_val": 0.01,
+     "fpr_out": 0.00973,
+     "fpr_in": 0.00678,
+     "fpr_out_same_hours": 0.00963,
+     "ratio": 0.69735,
+     "ratio_lo": 0.54359,
+     "ratio_hi": 0.86685,
+     "tpr": 0.00274,
+     "n_test_benign_in": 12381,
+     "n_test_benign_out": 37619
+    },
+    {
+     "model": "gbdt",
+     "seed": 1,
+     "fpr_val": 0.01,
+     "fpr_out": 0.00515,
+     "fpr_in": 0.02258,
+     "fpr_out_same_hours": 0.00511,
+     "ratio": 4.38649,
+     "ratio_lo": 3.6023,
+     "ratio_hi": 5.28874,
+     "tpr": 0.95736,
+     "n_test_benign_in": 12312,
+     "n_test_benign_out": 37688
+    },
+    {
+     "model": "iforest_benign_only",
+     "seed": 1,
+     "fpr_val": 0.01,
+     "fpr_out": 0.00961,
+     "fpr_in": 0.00763,
+     "fpr_out_same_hours": 0.00964,
+     "ratio": 0.79487,
+     "ratio_lo": 0.6223,
+     "ratio_hi": 0.97362,
+     "tpr": 0.003,
+     "n_test_benign_in": 12312,
+     "n_test_benign_out": 37688
+    },
+    {
+     "model": "gbdt",
+     "seed": 2,
+     "fpr_val": 0.01,
+     "fpr_out": 0.00591,
+     "fpr_in": 0.02337,
+     "fpr_out_same_hours": 0.00568,
+     "ratio": 3.95736,
+     "ratio_lo": 3.33843,
+     "ratio_hi": 4.66762,
+     "tpr": 0.9564,
+     "n_test_benign_in": 12238,
+     "n_test_benign_out": 37762
+    },
+    {
+     "model": "iforest_benign_only",
+     "seed": 2,
+     "fpr_val": 0.01,
+     "fpr_out": 0.01112,
+     "fpr_in": 0.0067,
+     "fpr_out_same_hours": 0.01106,
+     "ratio": 0.60243,
+     "ratio_lo": 0.46598,
+     "ratio_hi": 0.74793,
+     "tpr": 0.00256,
+     "n_test_benign_in": 12238,
+     "n_test_benign_out": 37762
+    }
+   ],
+   "per_window": [
+    {
+     "model": "gbdt",
+     "window": 0,
+     "start": "2018-02-14 02:00",
+     "end": "2018-02-14 03:35",
+     "label": "ssh-bruteforce",
+     "n_benign_test": 824,
+     "fpr": 0.00243,
+     "ci_lo": 0.00067,
+     "ci_hi": 0.00881
+    },
+    {
+     "model": "gbdt",
+     "window": 1,
+     "start": "2018-02-14 10:30",
+     "end": "2018-02-14 12:15",
+     "label": "ftp-bruteforce",
+     "n_benign_test": 2211,
+     "fpr": 0.0,
+     "ci_lo": 0.0,
+     "ci_hi": 0.00173
+    },
+    {
+     "model": "gbdt",
+     "window": 2,
+     "start": "2018-02-15 09:25",
+     "end": "2018-02-15 10:00",
+     "label": "dos attacks-goldeneye",
+     "n_benign_test": 908,
+     "fpr": 0.00441,
+     "ci_lo": 0.00171,
+     "ci_hi": 0.01127
+    },
+    {
+     "model": "gbdt",
+     "window": 3,
+     "start": "2018-02-15 11:00",
+     "end": "2018-02-15 11:45",
+     "label": "dos attacks-slowloris",
+     "n_benign_test": 1149,
+     "fpr": 0.00696,
+     "ci_lo": 0.00353,
+     "ci_hi": 0.01368
+    },
+    {
+     "model": "gbdt",
+     "window": 4,
+     "start": "2018-02-16 01:45",
+     "end": "2018-02-16 01:50",
+     "label": "dos attacks-hulk",
+     "n_benign_test": 4959,
+     "fpr": 0.00464,
+     "ci_lo": 0.00309,
+     "ci_hi": 0.00695
+    },
+    {
+     "model": "gbdt",
+     "window": 6,
+     "start": "2018-02-20 01:10",
+     "end": "2018-02-20 01:30",
+     "label": "ddos attacks-loic-http",
+     "n_benign_test": 2897,
+     "fpr": 0.00242,
+     "ci_lo": 0.00117,
+     "ci_hi": 0.00498
+    },
+    {
+     "model": "gbdt",
+     "window": 7,
+     "start": "2018-02-20 10:10",
+     "end": "2018-02-20 11:20",
+     "label": "ddos attacks-loic-http",
+     "n_benign_test": 11420,
+     "fpr": 0.00298,
+     "ci_lo": 0.00213,
+     "ci_hi": 0.00416
+    },
+    {
+     "model": "gbdt",
+     "window": 8,
+     "start": "2018-02-21 02:10",
+     "end": "2018-02-21 02:35",
+     "label": "ddos attack-hoic",
+     "n_benign_test": 4000,
+     "fpr": 0.0,
+     "ci_lo": 0.0,
+     "ci_hi": 0.00096
+    },
+    {
+     "model": "gbdt",
+     "window": 9,
+     "start": "2018-02-21 10:05",
+     "end": "2018-02-21 10:45",
+     "label": "ddos attack-loic-udp",
+     "n_benign_test": 9,
+     "fpr": 0.0,
+     "ci_lo": 0.0,
+     "ci_hi": 0.29915
+    },
+    {
+     "model": "gbdt",
+     "window": 10,
+     "start": "2018-02-22 10:55",
+     "end": "2018-02-22 11:10",
+     "label": "brute force -web",
+     "n_benign_test": 501,
+     "fpr": 0.0,
+     "ci_lo": 0.0,
+     "ci_hi": 0.00761
+    },
+    {
+     "model": "gbdt",
+     "window": 11,
+     "start": "2018-02-23 02:05",
+     "end": "2018-02-23 02:10",
+     "label": "brute force -xss",
+     "n_benign_test": 98,
+     "fpr": 0.0,
+     "ci_lo": 0.0,
+     "ci_hi": 0.03772
+    },
+    {
+     "model": "gbdt",
+     "window": 12,
+     "start": "2018-02-23 03:15",
+     "end": "2018-02-23 03:20",
+     "label": "sql injection",
+     "n_benign_test": 72,
+     "fpr": 0.0,
+     "ci_lo": 0.0,
+     "ci_hi": 0.05065
+    },
+    {
+     "model": "gbdt",
+     "window": 13,
+     "start": "2018-02-23 10:10",
+     "end": "2018-02-23 10:30",
+     "label": "brute force -web",
+     "n_benign_test": 479,
+     "fpr": 0.00209,
+     "ci_lo": 0.00037,
+     "ci_hi": 0.01173
+    },
+    {
+     "model": "gbdt",
+     "window": 14,
+     "start": "2018-02-28 01:40",
+     "end": "2018-02-28 02:40",
+     "label": "infilteration",
+     "n_benign_test": 710,
+     "fpr": 0.37324,
+     "ci_lo": 0.33843,
+     "ci_hi": 0.40941
+    },
+    {
+     "model": "gbdt",
+     "window": 15,
+     "start": "2018-02-28 10:50",
+     "end": "2018-02-28 12:05",
+     "label": "infilteration",
+     "n_benign_test": 898,
+     "fpr": 0.36526,
+     "ci_lo": 0.3344,
+     "ci_hi": 0.39726
+    },
+    {
+     "model": "gbdt",
+     "window": 16,
+     "start": "2018-03-01 02:00",
+     "end": "2018-03-01 03:40",
+     "label": "infilteration",
+     "n_benign_test": 283,
+     "fpr": 0.26148,
+     "ci_lo": 0.21372,
+     "ci_hi": 0.31563
+    },
+    {
+     "model": "gbdt",
+     "window": 17,
+     "start": "2018-03-01 09:55",
+     "end": "2018-03-01 10:55",
+     "label": "infilteration",
+     "n_benign_test": 174,
+     "fpr": 0.45977,
+     "ci_lo": 0.38739,
+     "ci_hi": 0.53389
+    },
+    {
+     "model": "gbdt",
+     "window": 18,
+     "start": "2018-03-02 01:00",
+     "end": "2018-03-02 03:55",
+     "label": "bot",
+     "n_benign_test": 2525,
+     "fpr": 0.00515,
+     "ci_lo": 0.00301,
+     "ci_hi": 0.00879
+    },
+    {
+     "model": "gbdt",
+     "window": 19,
+     "start": "2018-03-02 10:10",
+     "end": "2018-03-02 13:00",
+     "label": "bot",
+     "n_benign_test": 2814,
+     "fpr": 0.00284,
+     "ci_lo": 0.00144,
+     "ci_hi": 0.0056
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 0,
+     "start": "2018-02-14 02:00",
+     "end": "2018-02-14 03:35",
+     "label": "ssh-bruteforce",
+     "n_benign_test": 824,
+     "fpr": 0.0085,
+     "ci_lo": 0.00412,
+     "ci_hi": 0.01743
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 1,
+     "start": "2018-02-14 10:30",
+     "end": "2018-02-14 12:15",
+     "label": "ftp-bruteforce",
+     "n_benign_test": 2211,
+     "fpr": 0.00905,
+     "ci_lo": 0.00586,
+     "ci_hi": 0.01393
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 2,
+     "start": "2018-02-15 09:25",
+     "end": "2018-02-15 10:00",
+     "label": "dos attacks-goldeneye",
+     "n_benign_test": 908,
+     "fpr": 0.00991,
+     "ci_lo": 0.00522,
+     "ci_hi": 0.01873
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 3,
+     "start": "2018-02-15 11:00",
+     "end": "2018-02-15 11:45",
+     "label": "dos attacks-slowloris",
+     "n_benign_test": 1149,
+     "fpr": 0.01218,
+     "ci_lo": 0.00727,
+     "ci_hi": 0.02035
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 4,
+     "start": "2018-02-16 01:45",
+     "end": "2018-02-16 01:50",
+     "label": "dos attacks-hulk",
+     "n_benign_test": 4959,
+     "fpr": 0.0,
+     "ci_lo": 0.0,
+     "ci_hi": 0.00077
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 6,
+     "start": "2018-02-20 01:10",
+     "end": "2018-02-20 01:30",
+     "label": "ddos attacks-loic-http",
+     "n_benign_test": 2897,
+     "fpr": 0.00483,
+     "ci_lo": 0.00288,
+     "ci_hi": 0.0081
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 7,
+     "start": "2018-02-20 10:10",
+     "end": "2018-02-20 11:20",
+     "label": "ddos attacks-loic-http",
+     "n_benign_test": 11420,
+     "fpr": 0.00884,
+     "ci_lo": 0.00728,
+     "ci_hi": 0.01073
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 8,
+     "start": "2018-02-21 02:10",
+     "end": "2018-02-21 02:35",
+     "label": "ddos attack-hoic",
+     "n_benign_test": 4000,
+     "fpr": 0.0,
+     "ci_lo": 0.0,
+     "ci_hi": 0.00096
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 9,
+     "start": "2018-02-21 10:05",
+     "end": "2018-02-21 10:45",
+     "label": "ddos attack-loic-udp",
+     "n_benign_test": 9,
+     "fpr": 0.11111,
+     "ci_lo": 0.01989,
+     "ci_hi": 0.43501
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 10,
+     "start": "2018-02-22 10:55",
+     "end": "2018-02-22 11:10",
+     "label": "brute force -web",
+     "n_benign_test": 501,
+     "fpr": 0.00798,
+     "ci_lo": 0.00311,
+     "ci_hi": 0.02035
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 11,
+     "start": "2018-02-23 02:05",
+     "end": "2018-02-23 02:10",
+     "label": "brute force -xss",
+     "n_benign_test": 98,
+     "fpr": 0.0102,
+     "ci_lo": 0.0018,
+     "ci_hi": 0.05556
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 12,
+     "start": "2018-02-23 03:15",
+     "end": "2018-02-23 03:20",
+     "label": "sql injection",
+     "n_benign_test": 72,
+     "fpr": 0.04167,
+     "ci_lo": 0.01427,
+     "ci_hi": 0.11549
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 13,
+     "start": "2018-02-23 10:10",
+     "end": "2018-02-23 10:30",
+     "label": "brute force -web",
+     "n_benign_test": 479,
+     "fpr": 0.0167,
+     "ci_lo": 0.00849,
+     "ci_hi": 0.03261
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 14,
+     "start": "2018-02-28 01:40",
+     "end": "2018-02-28 02:40",
+     "label": "infilteration",
+     "n_benign_test": 710,
+     "fpr": 0.01268,
+     "ci_lo": 0.00668,
+     "ci_hi": 0.02391
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 15,
+     "start": "2018-02-28 10:50",
+     "end": "2018-02-28 12:05",
+     "label": "infilteration",
+     "n_benign_test": 898,
+     "fpr": 0.01114,
+     "ci_lo": 0.00606,
+     "ci_hi": 0.02038
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 16,
+     "start": "2018-03-01 02:00",
+     "end": "2018-03-01 03:40",
+     "label": "infilteration",
+     "n_benign_test": 283,
+     "fpr": 0.0106,
+     "ci_lo": 0.00361,
+     "ci_hi": 0.0307
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 17,
+     "start": "2018-03-01 09:55",
+     "end": "2018-03-01 10:55",
+     "label": "infilteration",
+     "n_benign_test": 174,
+     "fpr": 0.00575,
+     "ci_lo": 0.00102,
+     "ci_hi": 0.03183
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 18,
+     "start": "2018-03-02 01:00",
+     "end": "2018-03-02 03:55",
+     "label": "bot",
+     "n_benign_test": 2525,
+     "fpr": 0.00832,
+     "ci_lo": 0.00545,
+     "ci_hi": 0.01268
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 19,
+     "start": "2018-03-02 10:10",
+     "end": "2018-03-02 13:00",
+     "label": "bot",
+     "n_benign_test": 2814,
+     "fpr": 0.01208,
+     "ci_lo": 0.00866,
+     "ci_hi": 0.01684
+    }
+   ],
+   "seeds": 3
+  },
+  "blocked60min": {
+   "summary": [
+    {
+     "model": "gbdt",
+     "fpr_val": 0.01,
+     "fpr_out": 0.00738,
+     "fpr_in": 0.03234,
+     "fpr_out_same_hours": 0.00693,
+     "ratio": 4.718,
+     "ratio_lo": 4.03407,
+     "ratio_hi": 5.60245,
+     "tpr": 0.76373,
+     "n_test_benign_in": 11844.33333,
+     "n_test_benign_out": 32743.0
+    },
+    {
+     "model": "iforest_benign_only",
+     "fpr_val": 0.01,
+     "fpr_out": 0.0116,
+     "fpr_in": 0.00875,
+     "fpr_out_same_hours": 0.01208,
+     "ratio": 0.75675,
+     "ratio_lo": 0.5968,
+     "ratio_hi": 0.93639,
+     "tpr": 0.00834,
+     "n_test_benign_in": 11844.33333,
+     "n_test_benign_out": 32743.0
+    }
+   ],
+   "per_seed": [
+    {
+     "model": "gbdt",
+     "seed": 0,
+     "fpr_val": 0.01,
+     "fpr_out": 0.00998,
+     "fpr_in": 0.01735,
+     "fpr_out_same_hours": 0.00912,
+     "ratio": 1.73815,
+     "ratio_lo": 1.46637,
+     "ratio_hi": 2.07131,
+     "tpr": 0.49804,
+     "n_test_benign_in": 14525,
+     "n_test_benign_out": 22742
+    },
+    {
+     "model": "iforest_benign_only",
+     "seed": 0,
+     "fpr_val": 0.01,
+     "fpr_out": 0.0131,
+     "fpr_in": 0.0084,
+     "fpr_out_same_hours": 0.0135,
+     "ratio": 0.641,
+     "ratio_lo": 0.5187,
+     "ratio_hi": 0.7873,
+     "tpr": 0.00583,
+     "n_test_benign_in": 14525,
+     "n_test_benign_out": 22742
+    },
+    {
+     "model": "gbdt",
+     "seed": 1,
+     "fpr_val": 0.01,
+     "fpr_out": 0.00409,
+     "fpr_in": 0.02119,
+     "fpr_out_same_hours": 0.00405,
+     "ratio": 5.18275,
+     "ratio_lo": 4.36377,
+     "ratio_hi": 6.32024,
+     "tpr": 0.91029,
+     "n_test_benign_in": 13074,
+     "n_test_benign_out": 40362
+    },
+    {
+     "model": "iforest_benign_only",
+     "seed": 1,
+     "fpr_val": 0.01,
+     "fpr_out": 0.01026,
+     "fpr_in": 0.00688,
+     "fpr_out_same_hours": 0.01048,
+     "ratio": 0.67113,
+     "ratio_lo": 0.52655,
+     "ratio_hi": 0.83662,
+     "tpr": 0.00722,
+     "n_test_benign_in": 13074,
+     "n_test_benign_out": 40362
+    },
+    {
+     "model": "gbdt",
+     "seed": 2,
+     "fpr_val": 0.01,
+     "fpr_out": 0.00809,
+     "fpr_in": 0.05848,
+     "fpr_out_same_hours": 0.00762,
+     "ratio": 7.23309,
+     "ratio_lo": 6.27206,
+     "ratio_hi": 8.41579,
+     "tpr": 0.88288,
+     "n_test_benign_in": 7934,
+     "n_test_benign_out": 35125
+    },
+    {
+     "model": "iforest_benign_only",
+     "seed": 2,
+     "fpr_val": 0.01,
+     "fpr_out": 0.01144,
+     "fpr_in": 0.01097,
+     "fpr_out_same_hours": 0.01226,
+     "ratio": 0.95811,
+     "ratio_lo": 0.74515,
+     "ratio_hi": 1.18523,
+     "tpr": 0.01197,
+     "n_test_benign_in": 7934,
+     "n_test_benign_out": 35125
+    }
+   ],
+   "per_window": [
+    {
+     "model": "gbdt",
+     "window": 0,
+     "start": "2018-02-14 02:00",
+     "end": "2018-02-14 03:35",
+     "label": "ssh-bruteforce",
+     "n_benign_test": 1126,
+     "fpr": 0.0071,
+     "ci_lo": 0.0036,
+     "ci_hi": 0.01396
+    },
+    {
+     "model": "gbdt",
+     "window": 1,
+     "start": "2018-02-14 10:30",
+     "end": "2018-02-14 12:15",
+     "label": "ftp-bruteforce",
+     "n_benign_test": 1983,
+     "fpr": 0.00151,
+     "ci_lo": 0.00051,
+     "ci_hi": 0.00444
+    },
+    {
+     "model": "gbdt",
+     "window": 2,
+     "start": "2018-02-15 09:25",
+     "end": "2018-02-15 10:00",
+     "label": "dos attacks-goldeneye",
+     "n_benign_test": 581,
+     "fpr": 0.00516,
+     "ci_lo": 0.00176,
+     "ci_hi": 0.01507
+    },
+    {
+     "model": "gbdt",
+     "window": 3,
+     "start": "2018-02-15 11:00",
+     "end": "2018-02-15 11:45",
+     "label": "dos attacks-slowloris",
+     "n_benign_test": 2288,
+     "fpr": 0.01005,
+     "ci_lo": 0.00671,
+     "ci_hi": 0.01504
+    },
+    {
+     "model": "gbdt",
+     "window": 4,
+     "start": "2018-02-16 01:45",
+     "end": "2018-02-16 01:50",
+     "label": "dos attacks-hulk",
+     "n_benign_test": 6740,
+     "fpr": 0.00772,
+     "ci_lo": 0.00589,
+     "ci_hi": 0.0101
+    },
+    {
+     "model": "gbdt",
+     "window": 6,
+     "start": "2018-02-20 01:10",
+     "end": "2018-02-20 01:30",
+     "label": "ddos attacks-loic-http",
+     "n_benign_test": 1960,
+     "fpr": 0.00306,
+     "ci_lo": 0.0014,
+     "ci_hi": 0.00666
+    },
+    {
+     "model": "gbdt",
+     "window": 7,
+     "start": "2018-02-20 10:10",
+     "end": "2018-02-20 11:20",
+     "label": "ddos attacks-loic-http",
+     "n_benign_test": 11704,
+     "fpr": 0.00205,
+     "ci_lo": 0.00138,
+     "ci_hi": 0.00305
+    },
+    {
+     "model": "gbdt",
+     "window": 10,
+     "start": "2018-02-22 10:55",
+     "end": "2018-02-22 11:10",
+     "label": "brute force -web",
+     "n_benign_test": 321,
+     "fpr": 0.00312,
+     "ci_lo": 0.00055,
+     "ci_hi": 0.01743
+    },
+    {
+     "model": "gbdt",
+     "window": 11,
+     "start": "2018-02-23 02:05",
+     "end": "2018-02-23 02:10",
+     "label": "brute force -xss",
+     "n_benign_test": 136,
+     "fpr": 0.0,
+     "ci_lo": 0.0,
+     "ci_hi": 0.02747
+    },
+    {
+     "model": "gbdt",
+     "window": 12,
+     "start": "2018-02-23 03:15",
+     "end": "2018-02-23 03:20",
+     "label": "sql injection",
+     "n_benign_test": 109,
+     "fpr": 0.0,
+     "ci_lo": 0.0,
+     "ci_hi": 0.03404
+    },
+    {
+     "model": "gbdt",
+     "window": 13,
+     "start": "2018-02-23 10:10",
+     "end": "2018-02-23 10:30",
+     "label": "brute force -web",
+     "n_benign_test": 649,
+     "fpr": 0.00154,
+     "ci_lo": 0.00027,
+     "ci_hi": 0.00868
+    },
+    {
+     "model": "gbdt",
+     "window": 14,
+     "start": "2018-02-28 01:40",
+     "end": "2018-02-28 02:40",
+     "label": "infilteration",
+     "n_benign_test": 779,
+     "fpr": 0.39923,
+     "ci_lo": 0.36541,
+     "ci_hi": 0.43404
+    },
+    {
+     "model": "gbdt",
+     "window": 15,
+     "start": "2018-02-28 10:50",
+     "end": "2018-02-28 12:05",
+     "label": "infilteration",
+     "n_benign_test": 1138,
+     "fpr": 0.35589,
+     "ci_lo": 0.3286,
+     "ci_hi": 0.38415
+    },
+    {
+     "model": "gbdt",
+     "window": 16,
+     "start": "2018-03-01 02:00",
+     "end": "2018-03-01 03:40",
+     "label": "infilteration",
+     "n_benign_test": 310,
+     "fpr": 0.24839,
+     "ci_lo": 0.20356,
+     "ci_hi": 0.29937
+    },
+    {
+     "model": "gbdt",
+     "window": 17,
+     "start": "2018-03-01 09:55",
+     "end": "2018-03-01 10:55",
+     "label": "infilteration",
+     "n_benign_test": 110,
+     "fpr": 0.40909,
+     "ci_lo": 0.32179,
+     "ci_hi": 0.50253
+    },
+    {
+     "model": "gbdt",
+     "window": 18,
+     "start": "2018-03-02 01:00",
+     "end": "2018-03-02 03:55",
+     "label": "bot",
+     "n_benign_test": 2241,
+     "fpr": 0.00803,
+     "ci_lo": 0.00509,
+     "ci_hi": 0.01266
+    },
+    {
+     "model": "gbdt",
+     "window": 19,
+     "start": "2018-03-02 10:10",
+     "end": "2018-03-02 13:00",
+     "label": "bot",
+     "n_benign_test": 3358,
+     "fpr": 0.00476,
+     "ci_lo": 0.00294,
+     "ci_hi": 0.00773
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 0,
+     "start": "2018-02-14 02:00",
+     "end": "2018-02-14 03:35",
+     "label": "ssh-bruteforce",
+     "n_benign_test": 1126,
+     "fpr": 0.01155,
+     "ci_lo": 0.00676,
+     "ci_hi": 0.01965
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 1,
+     "start": "2018-02-14 10:30",
+     "end": "2018-02-14 12:15",
+     "label": "ftp-bruteforce",
+     "n_benign_test": 1983,
+     "fpr": 0.01311,
+     "ci_lo": 0.00896,
+     "ci_hi": 0.01914
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 2,
+     "start": "2018-02-15 09:25",
+     "end": "2018-02-15 10:00",
+     "label": "dos attacks-goldeneye",
+     "n_benign_test": 581,
+     "fpr": 0.00516,
+     "ci_lo": 0.00176,
+     "ci_hi": 0.01507
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 3,
+     "start": "2018-02-15 11:00",
+     "end": "2018-02-15 11:45",
+     "label": "dos attacks-slowloris",
+     "n_benign_test": 2288,
+     "fpr": 0.0118,
+     "ci_lo": 0.00812,
+     "ci_hi": 0.01712
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 4,
+     "start": "2018-02-16 01:45",
+     "end": "2018-02-16 01:50",
+     "label": "dos attacks-hulk",
+     "n_benign_test": 6740,
+     "fpr": 0.0,
+     "ci_lo": 0.0,
+     "ci_hi": 0.00057
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 6,
+     "start": "2018-02-20 01:10",
+     "end": "2018-02-20 01:30",
+     "label": "ddos attacks-loic-http",
+     "n_benign_test": 1960,
+     "fpr": 0.0051,
+     "ci_lo": 0.00277,
+     "ci_hi": 0.00937
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 7,
+     "start": "2018-02-20 10:10",
+     "end": "2018-02-20 11:20",
+     "label": "ddos attacks-loic-http",
+     "n_benign_test": 11704,
+     "fpr": 0.00889,
+     "ci_lo": 0.00734,
+     "ci_hi": 0.01075
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 10,
+     "start": "2018-02-22 10:55",
+     "end": "2018-02-22 11:10",
+     "label": "brute force -web",
+     "n_benign_test": 321,
+     "fpr": 0.01558,
+     "ci_lo": 0.00667,
+     "ci_hi": 0.03594
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 11,
+     "start": "2018-02-23 02:05",
+     "end": "2018-02-23 02:10",
+     "label": "brute force -xss",
+     "n_benign_test": 136,
+     "fpr": 0.00735,
+     "ci_lo": 0.0013,
+     "ci_hi": 0.04047
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 12,
+     "start": "2018-02-23 03:15",
+     "end": "2018-02-23 03:20",
+     "label": "sql injection",
+     "n_benign_test": 109,
+     "fpr": 0.0367,
+     "ci_lo": 0.01436,
+     "ci_hi": 0.09058
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 13,
+     "start": "2018-02-23 10:10",
+     "end": "2018-02-23 10:30",
+     "label": "brute force -web",
+     "n_benign_test": 649,
+     "fpr": 0.02003,
+     "ci_lo": 0.01174,
+     "ci_hi": 0.03397
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 14,
+     "start": "2018-02-28 01:40",
+     "end": "2018-02-28 02:40",
+     "label": "infilteration",
+     "n_benign_test": 779,
+     "fpr": 0.0077,
+     "ci_lo": 0.00353,
+     "ci_hi": 0.0167
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 15,
+     "start": "2018-02-28 10:50",
+     "end": "2018-02-28 12:05",
+     "label": "infilteration",
+     "n_benign_test": 1138,
+     "fpr": 0.01406,
+     "ci_lo": 0.00867,
+     "ci_hi": 0.02272
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 16,
+     "start": "2018-03-01 02:00",
+     "end": "2018-03-01 03:40",
+     "label": "infilteration",
+     "n_benign_test": 310,
+     "fpr": 0.01613,
+     "ci_lo": 0.00691,
+     "ci_hi": 0.0372
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 17,
+     "start": "2018-03-01 09:55",
+     "end": "2018-03-01 10:55",
+     "label": "infilteration",
+     "n_benign_test": 110,
+     "fpr": 0.00909,
+     "ci_lo": 0.00161,
+     "ci_hi": 0.04971
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 18,
+     "start": "2018-03-02 01:00",
+     "end": "2018-03-02 03:55",
+     "label": "bot",
+     "n_benign_test": 2241,
+     "fpr": 0.00982,
+     "ci_lo": 0.00649,
+     "ci_hi": 0.01482
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 19,
+     "start": "2018-03-02 10:10",
+     "end": "2018-03-02 13:00",
+     "label": "bot",
+     "n_benign_test": 3358,
+     "fpr": 0.01281,
+     "ci_lo": 0.00952,
+     "ci_hi": 0.0172
+    }
+   ],
+   "seeds": 3
+  }
+ },
+ "C": {
+  "blocked60min": {
+   "summary": [
+    {
+     "arm": "IN",
+     "n_benign_train": 28886.0,
+     "n_attack_train": 69407.3333,
+     "auroc_all": 0.9064,
+     "auroc_vs_in": 0.8097,
+     "auroc_vs_out": 0.938,
+     "tpr_at_val_thr": 0.6473,
+     "fpr_in": 0.1316,
+     "fpr_out": 0.0108,
+     "n_test_benign_in": 28750.6667,
+     "n_test_benign_out": 95861.3333,
+     "n_test_attack": 65973.0,
+     "auroc_all_sd": 0.0812,
+     "tpr_at_val_thr_sd": 0.2407,
+     "fpr_in_sd": 0.1869,
+     "fpr_out_sd": 0.0018
+    },
+    {
+     "arm": "MIX",
+     "n_benign_train": 28886.0,
+     "n_attack_train": 69407.3333,
+     "auroc_all": 0.8792,
+     "auroc_vs_in": 0.7847,
+     "auroc_vs_out": 0.9117,
+     "tpr_at_val_thr": 0.675,
+     "fpr_in": 0.2093,
+     "fpr_out": 0.0095,
+     "n_test_benign_in": 28750.6667,
+     "n_test_benign_out": 95861.3333,
+     "n_test_attack": 65973.0,
+     "auroc_all_sd": 0.1163,
+     "tpr_at_val_thr_sd": 0.2212,
+     "fpr_in_sd": 0.1598,
+     "fpr_out_sd": 0.0021
+    },
+    {
+     "arm": "OUT",
+     "n_benign_train": 28886.0,
+     "n_attack_train": 69407.3333,
+     "auroc_all": 0.9165,
+     "auroc_vs_in": 0.8176,
+     "auroc_vs_out": 0.9504,
+     "tpr_at_val_thr": 0.6717,
+     "fpr_in": 0.1348,
+     "fpr_out": 0.0069,
+     "n_test_benign_in": 28750.6667,
+     "n_test_benign_out": 95861.3333,
+     "n_test_attack": 65973.0,
+     "auroc_all_sd": 0.0545,
+     "tpr_at_val_thr_sd": 0.1712,
+     "fpr_in_sd": 0.2026,
+     "fpr_out_sd": 0.0058
+    }
+   ],
+   "seeds": 3
+  },
+  "random": {
+   "summary": [
+    {
+     "arm": "IN",
+     "n_benign_train": 25997.3333,
+     "n_attack_train": 68543.0,
+     "auroc_all": 0.9888,
+     "auroc_vs_in": 0.9907,
+     "auroc_vs_out": 0.9882,
+     "tpr_at_val_thr": 0.953,
+     "fpr_in": 0.013,
+     "fpr_out": 0.0083,
+     "n_test_benign_in": 32419.0,
+     "n_test_benign_out": 99038.0,
+     "n_test_attack": 68543.0,
+     "auroc_all_sd": 0.0002,
+     "tpr_at_val_thr_sd": 0.0007,
+     "fpr_in_sd": 0.0012,
+     "fpr_out_sd": 0.0006
+    },
+    {
+     "arm": "MIX",
+     "n_benign_train": 25997.3333,
+     "n_attack_train": 68543.0,
+     "auroc_all": 0.9891,
+     "auroc_vs_in": 0.9906,
+     "auroc_vs_out": 0.9886,
+     "tpr_at_val_thr": 0.9573,
+     "fpr_in": 0.0227,
+     "fpr_out": 0.0059,
+     "n_test_benign_in": 32419.0,
+     "n_test_benign_out": 99038.0,
+     "n_test_attack": 68543.0,
+     "auroc_all_sd": 0.0002,
+     "tpr_at_val_thr_sd": 0.0001,
+     "fpr_in_sd": 0.0012,
+     "fpr_out_sd": 0.0011
+    },
+    {
+     "arm": "OUT",
+     "n_benign_train": 25997.3333,
+     "n_attack_train": 68543.0,
+     "auroc_all": 0.9853,
+     "auroc_vs_in": 0.9748,
+     "auroc_vs_out": 0.9887,
+     "tpr_at_val_thr": 0.935,
+     "fpr_in": 0.0371,
+     "fpr_out": 0.0002,
+     "n_test_benign_in": 32419.0,
+     "n_test_benign_out": 99038.0,
+     "n_test_attack": 68543.0,
+     "auroc_all_sd": 0.0,
+     "tpr_at_val_thr_sd": 0.0085,
+     "fpr_in_sd": 0.0057,
+     "fpr_out_sd": 0.0002
+    }
+   ],
+   "seeds": 3
+  }
+ },
+ "timing_s": {
+  "prep": 0.5,
+  "A": 29.0,
+  "B": 33.3,
+  "C": 118.6
+ },
+ "spec": {
+  "display": "CSE-CIC-IDS2018 (original, CICFlowMeter)",
+  "meter": "CICFlowMeter-V3"
+ },
+ "sample": {
+  "frac": 0.05,
+  "seed": 0,
+  "keep_attacks": false
+ }
+}

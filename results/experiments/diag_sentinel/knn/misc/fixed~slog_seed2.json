@@ -1,0 +1,434 @@
+{
+ "n_test": 148559,
+ "n_benign": 82639,
+ "n_attack": 65920,
+ "auroc": 0.9763336596859991,
+ "pr_auc": 0.9754711250416797,
+ "n_unseen": 25282,
+ "n_known": 40638,
+ "auroc_unseen": 0.9588040992403544,
+ "pr_auc_unseen": 0.9209530163554376,
+ "fpr_test@0.01": 0.010286755344182438,
+ "tpr@0.01": 0.8522107922634855,
+ "macro_f1@0.01": 0.926515333814877,
+ "tpr_unseen@0.01": 0.7452467609313137,
+ "tpr_known@0.01": 0.9187560120119961,
+ "fpr_test@0.001": 0.0011018526361645227,
+ "tpr@0.001": 0.8074635922330097,
+ "macro_f1@0.001": 0.910465464021792,
+ "tpr_unseen@0.001": 0.6688948659125069,
+ "tpr_known@0.001": 0.8936709483734436,
+ "threshold_rule": "val-benign quantile, randomized ties (exact target FPR on validation)",
+ "by_label": {
+  "attack-killall-v2": {
+   "n": 6033,
+   "flag@0.01": 0.7499028289103504,
+   "flag@0.001": 0.6794298027515332
+  },
+  "attack-killer-tcp": {
+   "n": 6254,
+   "flag@0.01": 0.7505340582027502,
+   "flag@0.001": 0.6971538215542054
+  },
+  "attack-tcp-bypass-v1": {
+   "n": 27674,
+   "flag@0.01": 0.9875218227855322,
+   "flag@0.001": 0.9839199248391992
+  },
+  "attack-tcp-control": {
+   "n": 5744,
+   "flag@0.01": 0.6969310616185967,
+   "flag@0.001": 0.6091573816155988
+  },
+  "attack-tcp-flag-ack": {
+   "n": 2064,
+   "flag@0.01": 0.841881496158793,
+   "flag@0.001": 0.7679263565891473
+  },
+  "attack-tcp-flag-ack-psh": {
+   "n": 1547,
+   "flag@0.01": 0.7937617434003611,
+   "flag@0.001": 0.7285067873303167
+  },
+  "attack-tcp-flag-mix": {
+   "n": 1478,
+   "flag@0.01": 0.761654520409959,
+   "flag@0.001": 0.6752368064952639
+  },
+  "attack-tcp-flag-osyn": {
+   "n": 182,
+   "flag@0.01": 0.12731188094416795,
+   "flag@0.001": 0.03296703296703297
+  },
+  "attack-tcp-flag-osynp": {
+   "n": 171,
+   "flag@0.01": 0.24650879815383,
+   "flag@0.001": 0.1111111111111111
+  },
+  "attack-tcp-flag-rst-ack": {
+   "n": 316,
+   "flag@0.01": 0.6107594936708861,
+   "flag@0.001": 0.560126582278481
+  },
+  "attack-tcp-flag-syn": {
+   "n": 1622,
+   "flag@0.01": 0.7748546056742216,
+   "flag@0.001": 0.6726263871763255
+  },
+  "attack-tcp-flag-syn-ack": {
+   "n": 1626,
+   "flag@0.01": 0.8403890810208551,
+   "flag@0.001": 0.7902829028290282
+  },
+  "attack-tcp-flag-syn-tfo": {
+   "n": 660,
+   "flag@0.01": 0.7725492594102459,
+   "flag@0.001": 0.7454545454545455
+  },
+  "attack-tcp-flag-syn-time": {
+   "n": 281,
+   "flag@0.01": 0.196463622871551,
+   "flag@0.001": 0.12455516014234876
+  },
+  "attack-tcp-igmp": {
+   "n": 7251,
+   "flag@0.01": 0.7750865846244805,
+   "flag@0.001": 0.6830781961108813
+  },
+  "attack-tcp-syn": {
+   "n": 1374,
+   "flag@0.01": 0.7807575668566132,
+   "flag@0.001": 0.6855895196506551
+  },
+  "attack-tcp-valid-syn": {
+   "n": 1643,
+   "flag@0.01": 0.8502431022765421,
+   "flag@0.001": 0.8101034692635423
+  },
+  "benign": {
+   "n": 60588,
+   "flag@0.01": 0.006844896101908324,
+   "flag@0.001": 0.0010572390572390572
+  },
+  "benign-email-receive": {
+   "n": 295,
+   "flag@0.01": 0.010169491525423728,
+   "flag@0.001": 0.0
+  },
+  "benign-email-send": {
+   "n": 385,
+   "flag@0.01": 0.007792207792207792,
+   "flag@0.001": 0.0025974025974025974
+  },
+  "benign-ftp": {
+   "n": 101,
+   "flag@0.01": 0.024170847578031347,
+   "flag@0.001": 0.0
+  },
+  "benign-ssh": {
+   "n": 616,
+   "flag@0.01": 0.033021955622852484,
+   "flag@0.001": 0.0016233766233766235
+  },
+  "benign-systemic": {
+   "n": 9575,
+   "flag@0.01": 0.013748658806448967,
+   "flag@0.001": 0.0019843342036553525
+  },
+  "benign-telnet": {
+   "n": 964,
+   "flag@0.01": 0.02074688796680498,
+   "flag@0.001": 0.002074688796680498
+  },
+  "benign-web_browsing_http-s": {
+   "n": 10115,
+   "flag@0.01": 0.02520439164850852,
+   "flag@0.001": 0.0003954522985664854
+  }
+ },
+ "experiment": "knn",
+ "dataset": "bccc-cpacket-cloud-ddos-2024-leaky",
+ "fold": "misc",
+ "view": "fixed",
+ "transform": "slog",
+ "seed": 2,
+ "n_train": 226647,
+ "n_features": 313,
+ "held_out_labels": [
+  "attack-killall-v2",
+  "attack-killer-tcp",
+  "attack-tcp-control",
+  "attack-tcp-igmp"
+ ],
+ "benign_labels": [
+  "benign",
+  "benign-email-receive",
+  "benign-email-send",
+  "benign-ftp",
+  "benign-ssh",
+  "benign-systemic",
+  "benign-telnet",
+  "benign-web_browsing_http-s"
+ ],
+ "const": 1702910976.0,
+ "seconds": 33.4,
+ "diag": {
+  "attack-killall-v2": {
+   "n": 2000,
+   "sentinel_share": 0.236,
+   "attack_neighbours": 0.8164666666666667,
+   "neighbours_with_sentinel": 0.23836666666666667,
+   "same_sentinel_pattern": 0.9949666666666667,
+   "median_distance": 0.024888484738767147,
+   "distance_share_of_sentinel_cols": 0.21992199407958907,
+   "median_hours_to_neighbours": 3.855628057486481
+  },
+  "attack-killer-tcp": {
+   "n": 2000,
+   "sentinel_share": 0.298,
+   "attack_neighbours": 0.8191,
+   "neighbours_with_sentinel": 0.2981333333333333,
+   "same_sentinel_pattern": 0.9998,
+   "median_distance": 0.019570786505937576,
+   "distance_share_of_sentinel_cols": 0.21532953886040207,
+   "median_hours_to_neighbours": 2.679031872948011
+  },
+  "attack-tcp-bypass-v1": {
+   "n": 2000,
+   "sentinel_share": 0.96,
+   "attack_neighbours": 0.9938333333333333,
+   "neighbours_with_sentinel": 0.96,
+   "same_sentinel_pattern": 1.0,
+   "median_distance": 3.769728778024728e-07,
+   "distance_share_of_sentinel_cols": 0.23807334162957655,
+   "median_hours_to_neighbours": 0.007951243784692552
+  },
+  "attack-tcp-control": {
+   "n": 2000,
+   "sentinel_share": 0.2625,
+   "attack_neighbours": 0.7669333333333334,
+   "neighbours_with_sentinel": 0.26393333333333335,
+   "same_sentinel_pattern": 0.9954666666666667,
+   "median_distance": 0.09205754473805428,
+   "distance_share_of_sentinel_cols": 0.16295084641351906,
+   "median_hours_to_neighbours": 1.9013130070765811
+  },
+  "attack-tcp-flag-ack": {
+   "n": 2000,
+   "sentinel_share": 0.156,
+   "attack_neighbours": 0.8843,
+   "neighbours_with_sentinel": 0.156,
+   "same_sentinel_pattern": 0.9996333333333334,
+   "median_distance": 0.05454603396356106,
+   "distance_share_of_sentinel_cols": 0.14514250113976673,
+   "median_hours_to_neighbours": 0.6346823497282135
+  },
+  "attack-tcp-flag-ack-psh": {
+   "n": 1547,
+   "sentinel_share": 0.23141564318034907,
+   "attack_neighbours": 0.8544279250161603,
+   "neighbours_with_sentinel": 0.23141564318034907,
+   "same_sentinel_pattern": 0.9999569058392588,
+   "median_distance": 0.029524534940719604,
+   "distance_share_of_sentinel_cols": 0.1965486032696115,
+   "median_hours_to_neighbours": 1.595565864112642
+  },
+  "attack-tcp-flag-mix": {
+   "n": 1478,
+   "sentinel_share": 0.2374830852503383,
+   "attack_neighbours": 0.8240866035182679,
+   "neighbours_with_sentinel": 0.23811456923770863,
+   "same_sentinel_pattern": 0.9993685160126297,
+   "median_distance": 0.07307803630828857,
+   "distance_share_of_sentinel_cols": 0.17334125264467334,
+   "median_hours_to_neighbours": 1.4146490219566557
+  },
+  "attack-tcp-flag-osyn": {
+   "n": 182,
+   "sentinel_share": 0.8516483516483516,
+   "attack_neighbours": 0.30256410256410254,
+   "neighbours_with_sentinel": 0.8545787545787545,
+   "same_sentinel_pattern": 0.9915750915750916,
+   "median_distance": 3.769728778024728e-07,
+   "distance_share_of_sentinel_cols": 0.054098761617697624,
+   "median_hours_to_neighbours": 25.123718418578306
+  },
+  "attack-tcp-flag-osynp": {
+   "n": 171,
+   "sentinel_share": 0.8596491228070176,
+   "attack_neighbours": 0.3902534113060429,
+   "neighbours_with_sentinel": 0.8604288499025341,
+   "same_sentinel_pattern": 0.9992202729044835,
+   "median_distance": 0.0002719164767768234,
+   "distance_share_of_sentinel_cols": 0.05230708967080366,
+   "median_hours_to_neighbours": 24.01621095140775
+  },
+  "attack-tcp-flag-rst-ack": {
+   "n": 316,
+   "sentinel_share": 0.3987341772151899,
+   "attack_neighbours": 0.6856540084388185,
+   "neighbours_with_sentinel": 0.3987341772151899,
+   "same_sentinel_pattern": 1.0,
+   "median_distance": 0.03489869646728039,
+   "distance_share_of_sentinel_cols": 0.09411767701270506,
+   "median_hours_to_neighbours": 0.3331028173036045
+  },
+  "attack-tcp-flag-syn": {
+   "n": 1622,
+   "sentinel_share": 0.22256473489519113,
+   "attack_neighbours": 0.8345663789560214,
+   "neighbours_with_sentinel": 0.22240032881216604,
+   "same_sentinel_pattern": 0.999835593916975,
+   "median_distance": 0.048199478536844254,
+   "distance_share_of_sentinel_cols": 0.17961626204461545,
+   "median_hours_to_neighbours": 1.2847816183169682
+  },
+  "attack-tcp-flag-syn-ack": {
+   "n": 1626,
+   "sentinel_share": 0.1980319803198032,
+   "attack_neighbours": 0.8913079130791308,
+   "neighbours_with_sentinel": 0.1984419844198442,
+   "same_sentinel_pattern": 0.9990159901599016,
+   "median_distance": 0.03736903518438339,
+   "distance_share_of_sentinel_cols": 0.16967824265953035,
+   "median_hours_to_neighbours": 0.6880916801426146
+  },
+  "attack-tcp-flag-syn-tfo": {
+   "n": 660,
+   "sentinel_share": 0.19090909090909092,
+   "attack_neighbours": 0.8084848484848485,
+   "neighbours_with_sentinel": 0.19111111111111112,
+   "same_sentinel_pattern": 0.9965656565656565,
+   "median_distance": 0.04933002404868603,
+   "distance_share_of_sentinel_cols": 0.049888678544324924,
+   "median_hours_to_neighbours": 0.24162846469216875
+  },
+  "attack-tcp-flag-syn-time": {
+   "n": 281,
+   "sentinel_share": 0.6868327402135231,
+   "attack_neighbours": 0.33594306049822065,
+   "neighbours_with_sentinel": 0.6868327402135231,
+   "same_sentinel_pattern": 0.995729537366548,
+   "median_distance": 0.0049125696532428265,
+   "distance_share_of_sentinel_cols": 0.06053867929777655,
+   "median_hours_to_neighbours": 23.032731592522726
+  },
+  "attack-tcp-igmp": {
+   "n": 2000,
+   "sentinel_share": 0.2285,
+   "attack_neighbours": 0.8327,
+   "neighbours_with_sentinel": 0.22916666666666666,
+   "same_sentinel_pattern": 0.9985333333333334,
+   "median_distance": 0.03168734349310398,
+   "distance_share_of_sentinel_cols": 0.19367408151045049,
+   "median_hours_to_neighbours": 3.4114991095993252
+  },
+  "attack-tcp-syn": {
+   "n": 1374,
+   "sentinel_share": 0.22125181950509462,
+   "attack_neighbours": 0.8390587093643862,
+   "neighbours_with_sentinel": 0.22125181950509462,
+   "same_sentinel_pattern": 0.9998059194565745,
+   "median_distance": 0.031794264912605286,
+   "distance_share_of_sentinel_cols": 0.20492994534843412,
+   "median_hours_to_neighbours": 2.898535423047013
+  },
+  "attack-tcp-valid-syn": {
+   "n": 1643,
+   "sentinel_share": 0.17528910529519173,
+   "attack_neighbours": 0.8988841550010144,
+   "neighbours_with_sentinel": 0.17528910529519173,
+   "same_sentinel_pattern": 1.0,
+   "median_distance": 0.026110291481018066,
+   "distance_share_of_sentinel_cols": 0.21553821753467745,
+   "median_hours_to_neighbours": 2.2926930818955102
+  },
+  "benign": {
+   "n": 2000,
+   "sentinel_share": 0.816,
+   "attack_neighbours": 0.08083333333333333,
+   "neighbours_with_sentinel": 0.816,
+   "same_sentinel_pattern": 1.0,
+   "median_distance": 8.920806635615008e-07,
+   "distance_share_of_sentinel_cols": 0.021807070546546146,
+   "median_hours_to_neighbours": 4.872341980702347
+  },
+  "benign-email-receive": {
+   "n": 295,
+   "sentinel_share": 0.688135593220339,
+   "attack_neighbours": 0.0472316384180791,
+   "neighbours_with_sentinel": 0.687909604519774,
+   "same_sentinel_pattern": 0.9975141242937853,
+   "median_distance": 0.009509860537946224,
+   "distance_share_of_sentinel_cols": 0.006083171078097812,
+   "median_hours_to_neighbours": 41.874350547525616
+  },
+  "benign-email-send": {
+   "n": 385,
+   "sentinel_share": 0.6207792207792208,
+   "attack_neighbours": 0.033073593073593074,
+   "neighbours_with_sentinel": 0.6185281385281385,
+   "same_sentinel_pattern": 0.9974025974025974,
+   "median_distance": 0.009009686298668385,
+   "distance_share_of_sentinel_cols": 0.02331530003966495,
+   "median_hours_to_neighbours": 43.672853606144585
+  },
+  "benign-ftp": {
+   "n": 101,
+   "sentinel_share": 0.6732673267326733,
+   "attack_neighbours": 0.12607260726072608,
+   "neighbours_with_sentinel": 0.6798679867986799,
+   "same_sentinel_pattern": 0.9452145214521452,
+   "median_distance": 0.020179588347673416,
+   "distance_share_of_sentinel_cols": 0.020382466734292542,
+   "median_hours_to_neighbours": 22.50669116364585
+  },
+  "benign-ssh": {
+   "n": 616,
+   "sentinel_share": 0.48538961038961037,
+   "attack_neighbours": 0.07683982683982683,
+   "neighbours_with_sentinel": 0.488961038961039,
+   "same_sentinel_pattern": 0.9840909090909091,
+   "median_distance": 0.166275292634964,
+   "distance_share_of_sentinel_cols": 0.05863112038262048,
+   "median_hours_to_neighbours": 3.0019178284539114
+  },
+  "benign-systemic": {
+   "n": 2000,
+   "sentinel_share": 0.1745,
+   "attack_neighbours": 0.0513,
+   "neighbours_with_sentinel": 0.17473333333333332,
+   "same_sentinel_pattern": 0.9967666666666667,
+   "median_distance": 0.7670311629772186,
+   "distance_share_of_sentinel_cols": 0.10862368920501525,
+   "median_hours_to_neighbours": 3.404085741937161
+  },
+  "benign-telnet": {
+   "n": 964,
+   "sentinel_share": 0.8402489626556017,
+   "attack_neighbours": 0.06950207468879668,
+   "neighbours_with_sentinel": 0.8372752420470263,
+   "same_sentinel_pattern": 0.9932226832641771,
+   "median_distance": 0.05326777696609497,
+   "distance_share_of_sentinel_cols": 0.0494631584255884,
+   "median_hours_to_neighbours": 4.08041654649708
+  },
+  "benign-web_browsing_http-s": {
+   "n": 2000,
+   "sentinel_share": 0.532,
+   "attack_neighbours": 0.09156666666666667,
+   "neighbours_with_sentinel": 0.5336666666666666,
+   "same_sentinel_pattern": 0.9898,
+   "median_distance": 0.10559266433119774,
+   "distance_share_of_sentinel_cols": 0.04026592358725369,
+   "median_hours_to_neighbours": 26.06478246761693
+  },
+  "_training_rows": {
+   "n": 100000,
+   "attack_share": 0.42652,
+   "sentinel_share": 0.57757,
+   "sentinel_share_attack": 0.6092563068554816,
+   "sentinel_share_benign": 0.5540036269791448
+  }
+ }
+}

@@ -1,0 +1,23 @@
+{
+  "dataset": "bccc-cpacket-ids-2026",
+  "n_rows": 2051039,
+  "seed": 0,
+  "grid": true,
+  "protocol": "extra",
+  "held_out": "later",
+  "cut": "2025-09-30 01:41:54.914556416",
+  "held_out_labels": {
+    "slowloris-type-3": 4299,
+    "slowloris-type-2": 3976,
+    "slowloris (slow headers) - slowhttptest": 3567,
+    "slowloris-type-4": 918
+  },
+  "excluded_families": [],
+  "excluded_flows": 0,
+  "sizes": {
+    "train": 1467560,
+    "val": 163063,
+    "test": 420416,
+    "test_unseen": 12760
+  }
+}

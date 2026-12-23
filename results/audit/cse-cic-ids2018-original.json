@@ -1,0 +1,432 @@
+{
+ "info": {
+  "label_col": "label",
+  "label_how": "detected",
+  "dropped_rows": 0,
+  "time_col": "timestamp",
+  "time_how": "date string %d/%m/%Y %H:%M:%S",
+  "time_implausible_rows": 1,
+  "t1_cols": [
+   "timestamp"
+  ],
+  "excluded_cols": [
+   "dst_ip",
+   "dst_port",
+   "flow_id",
+   "label",
+   "row_in_file",
+   "source_file",
+   "src_ip",
+   "src_port",
+   "timestamp"
+  ]
+ },
+ "n_flows": 809910,
+ "n_attack": 137086,
+ "n_features": 69,
+ "thresholds": {
+  "t2_flows": 0.001,
+  "t3_rho": 0.9,
+  "t3_r2": 0.8,
+  "t4_auroc": 0.75,
+  "t5_gap": 0.05,
+  "oracle": 0.9
+ },
+ "T1": {
+  "columns": [
+   {
+    "column": "timestamp",
+    "numeric": false,
+    "spearman_with_time": null,
+    "caught_by_default_drop": true
+   }
+  ],
+  "missed_by_default_drop": [],
+  "flag": "present",
+  "time_col": "timestamp",
+  "time_parse": "date string %d/%m/%Y %H:%M:%S"
+ },
+ "T2": {
+  "window": "capture period +/- 30 days (2018-01-15 01:14 .. 2018-04-01 12:51)",
+  "columns": {},
+  "n_columns_in_window": 0,
+  "n_suspect_columns": 0,
+  "suspects": [],
+  "flows_with_epoch_value": 0.0,
+  "flows_on_diagonal": 0.0,
+  "flows_on_diagonal_benign": 0.0,
+  "flows_on_diagonal_attack": 0.0,
+  "flag": "clean"
+ },
+ "T3": {
+  "top_rho_benign": {
+   "ece_flag_cnt": 0.0918,
+   "rst_flag_cnt": 0.0918,
+   "init_fwd_win_byts": 0.0862,
+   "psh_flag_cnt": 0.0739,
+   "ack_flag_cnt": -0.0708,
+   "fwd_iat_std": -0.053,
+   "flow_iat_std": -0.05,
+   "fwd_seg_size_min": -0.0436,
+   "bwd_iat_std": -0.0424,
+   "fwd_pkt_len_mean": -0.0393
+  },
+  "max_abs_rho": 0.0918,
+  "monotone_columns": [],
+  "r2_benign_time": {
+   "r2_benign_time": 0.1531,
+   "mae_hours": 53.39,
+   "span_hours": 396.0,
+   "n": 100000,
+   "top_features": {
+    "fwd_seg_size_min": 0.353,
+    "bwd_iat_min": 0.06,
+    "subflow_bwd_byts": 0.055,
+    "fwd_pkt_len_mean": 0.047,
+    "idle_min": 0.044
+   }
+  },
+  "r2_benign_time_without_t2": null,
+  "file_order_rho": 0.0457,
+  "flag": "clean"
+ },
+ "T4": {
+  "schedule": [
+   {
+    "label": "benign",
+    "count": 672823,
+    "start": "2018-02-14 01:00",
+    "end": "2018-03-02 12:59",
+    "span_h": 396.0,
+    "windows_gap30min": 21
+   },
+   {
+    "label": "bot",
+    "count": 14357,
+    "start": "2018-03-02 01:00",
+    "end": "2018-03-02 12:59",
+    "span_h": 12.0,
+    "windows_gap30min": 2
+   },
+   {
+    "label": "brute force -web",
+    "count": 29,
+    "start": "2018-02-22 10:13",
+    "end": "2018-02-23 10:49",
+    "span_h": 24.59,
+    "windows_gap30min": 2
+   },
+   {
+    "label": "brute force -xss",
+    "count": 6,
+    "start": "2018-02-22 02:15",
+    "end": "2018-02-23 02:08",
+    "span_h": 23.88,
+    "windows_gap30min": 3
+   },
+   {
+    "label": "ddos attack-hoic",
+    "count": 34091,
+    "start": "2018-02-21 02:11",
+    "end": "2018-02-21 02:33",
+    "span_h": 0.37,
+    "windows_gap30min": 1
+   },
+   {
+    "label": "ddos attack-loic-udp",
+    "count": 90,
+    "start": "2018-02-21 10:09",
+    "end": "2018-02-21 10:43",
+    "span_h": 0.57,
+    "windows_gap30min": 1
+   },
+   {
+    "label": "ddos attacks-loic-http",
+    "count": 28523,
+    "start": "2018-02-20 01:14",
+    "end": "2018-02-20 11:16",
+    "span_h": 10.04,
+    "windows_gap30min": 2
+   },
+   {
+    "label": "dos attacks-goldeneye",
+    "count": 2174,
+    "start": "2018-02-15 09:27",
+    "end": "2018-02-15 09:57",
+    "span_h": 0.49,
+    "windows_gap30min": 1
+   },
+   {
+    "label": "dos attacks-hulk",
+    "count": 23217,
+    "start": "2018-02-16 01:45",
+    "end": "2018-02-16 01:48",
+    "span_h": 0.05,
+    "windows_gap30min": 1
+   },
+   {
+    "label": "dos attacks-slowhttptest",
+    "count": 7103,
+    "start": "2018-02-16 10:12",
+    "end": "2018-02-16 10:58",
+    "span_h": 0.76,
+    "windows_gap30min": 1
+   },
+   {
+    "label": "dos attacks-slowloris",
+    "count": 580,
+    "start": "2018-02-15 11:00",
+    "end": "2018-02-15 11:41",
+    "span_h": 0.7,
+    "windows_gap30min": 1
+   },
+   {
+    "label": "ftp-bruteforce",
+    "count": 9579,
+    "start": "2018-02-14 10:33",
+    "end": "2018-02-14 12:10",
+    "span_h": 1.62,
+    "windows_gap30min": 1
+   },
+   {
+    "label": "infilteration",
+    "count": 8022,
+    "start": "2018-02-28 01:42",
+    "end": "2018-03-01 10:54",
+    "span_h": 33.22,
+    "windows_gap30min": 4
+   },
+   {
+    "label": "sql injection",
+    "count": 5,
+    "start": "2018-02-22 04:17",
+    "end": "2018-02-23 03:17",
+    "span_h": 23.0,
+    "windows_gap30min": 3
+   },
+   {
+    "label": "ssh-bruteforce",
+    "count": 9310,
+    "start": "2018-02-14 02:01",
+    "end": "2018-02-14 03:32",
+    "span_h": 1.52,
+    "windows_gap30min": 1
+   }
+  ],
+  "window_min": 5,
+  "attack_bins": 235,
+  "benign_in_windows": 0.2468,
+  "in_window_auroc": {
+   "auroc": 0.6665,
+   "tpr_1pct": 0.2872,
+   "n_test": 200000,
+   "attack_test": 83029
+  },
+  "in_window_auroc_hour_matched": {
+   "auroc": 0.6822,
+   "tpr_1pct": 0.3269,
+   "n_test": 147925,
+   "attack_test": 73962
+  },
+  "flag": "low"
+ },
+ "T5": {
+  "as released": {
+   "random": {
+    "auroc": 0.9897,
+    "tpr_1pct": 0.9589,
+    "n_test": 200000,
+    "attack_test": 68543
+   },
+   "blocked_1min": {
+    "auroc": 0.9886,
+    "tpr_1pct": 0.9571,
+    "n_test": 206816,
+    "attack_test": 72295,
+    "blocks": 4643
+   },
+   "blocked_10min": {
+    "auroc": 0.9836,
+    "tpr_1pct": 0.9418,
+    "n_test": 159466,
+    "attack_test": 53550,
+    "blocks": 490
+   },
+   "blocked_60min": {
+    "auroc": 0.7726,
+    "tpr_1pct": 0.0927,
+    "n_test": 197379,
+    "attack_test": 75530,
+    "blocks": 89
+   },
+   "gap_1min": {
+    "auroc": 0.0011,
+    "tpr_1pct": 0.0018
+   },
+   "gap_10min": {
+    "auroc": 0.0061,
+    "tpr_1pct": 0.0171
+   },
+   "gap_60min": {
+    "auroc": 0.2171,
+    "tpr_1pct": 0.8662
+   }
+  },
+  "flag": "low"
+ },
+ "oracle": {
+  "random_split": {
+   "auroc": 0.9283,
+   "tpr_1pct": 0.2606,
+   "n_test": 200000,
+   "attack_test": 68543
+  },
+  "hour_of_day_only": {
+   "auroc": 0.8455,
+   "tpr_1pct": 0.1115,
+   "n_test": 200000,
+   "attack_test": 68543
+  },
+  "blocked_10min": {
+   "auroc": 0.9082,
+   "tpr_1pct": 0.1678,
+   "n_test": 159466,
+   "attack_test": 53550
+  },
+  "per_label": {
+   "ddos attack-hoic": {
+    "n": 34091,
+    "auroc": 0.9924,
+    "tpr_1pct": 0.6359
+   },
+   "ddos attacks-loic-http": {
+    "n": 28523,
+    "auroc": 0.9673,
+    "tpr_1pct": 0.1533
+   },
+   "dos attacks-hulk": {
+    "n": 23217,
+    "auroc": 0.9836,
+    "tpr_1pct": 0.3091
+   },
+   "bot": {
+    "n": 14357,
+    "auroc": 0.9872,
+    "tpr_1pct": 0.5141
+   },
+   "ftp-bruteforce": {
+    "n": 9579,
+    "auroc": 0.9935,
+    "tpr_1pct": 0.7374
+   },
+   "ssh-bruteforce": {
+    "n": 9310,
+    "auroc": 0.9974,
+    "tpr_1pct": 1.0
+   },
+   "infilteration": {
+    "n": 8022,
+    "auroc": 0.9951,
+    "tpr_1pct": 0.8439
+   },
+   "dos attacks-slowhttptest": {
+    "n": 7103,
+    "auroc": 0.9999,
+    "tpr_1pct": 1.0
+   },
+   "dos attacks-goldeneye": {
+    "n": 2174,
+    "auroc": 0.998,
+    "tpr_1pct": 1.0
+   },
+   "dos attacks-slowloris": {
+    "n": 580,
+    "auroc": 0.9961,
+    "tpr_1pct": 1.0
+   },
+   "ddos attack-loic-udp": {
+    "n": 90,
+    "auroc": 0.036,
+    "tpr_1pct": 0.0
+   }
+  },
+  "flag": "time separates"
+ },
+ "timing_s": {
+  "T1": 0.8,
+  "T2": 0.3,
+  "T3": 3.3,
+  "T4": 4.0,
+  "T5": 11.3,
+  "oracle": 13.8
+ },
+ "meta": {
+  "files": {
+   "/path/to/project/data/BCCC-CSE-CIC-IDS2018/cse-cic-ids2018/csv/Friday-02-03-2018_TrafficForML_CICFlowMeter.csv": {
+    "rows": 1048575,
+    "sampled": 52269,
+    "bytes": 352368373
+   },
+   "/path/to/project/data/BCCC-CSE-CIC-IDS2018/cse-cic-ids2018/csv/Friday-16-02-2018_TrafficForML_CICFlowMeter.csv": {
+    "rows": 1048575,
+    "sampled": 52709,
+    "bytes": 333723605
+   },
+   "/path/to/project/data/BCCC-CSE-CIC-IDS2018/cse-cic-ids2018/csv/Friday-23-02-2018_TrafficForML_CICFlowMeter.csv": {
+    "rows": 1048575,
+    "sampled": 52242,
+    "bytes": 382840456
+   },
+   "/path/to/project/data/BCCC-CSE-CIC-IDS2018/cse-cic-ids2018/csv/Thuesday-20-02-2018_TrafficForML_CICFlowMeter.csv": {
+    "rows": 7948748,
+    "sampled": 396322,
+    "bytes": 4054925350
+   },
+   "/path/to/project/data/BCCC-CSE-CIC-IDS2018/cse-cic-ids2018/csv/Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv": {
+    "rows": 331125,
+    "sampled": 16546,
+    "bytes": 107842858
+   },
+   "/path/to/project/data/BCCC-CSE-CIC-IDS2018/cse-cic-ids2018/csv/Thursday-15-02-2018_TrafficForML_CICFlowMeter.csv": {
+    "rows": 1048575,
+    "sampled": 52229,
+    "bytes": 375945899
+   },
+   "/path/to/project/data/BCCC-CSE-CIC-IDS2018/cse-cic-ids2018/csv/Thursday-22-02-2018_TrafficForML_CICFlowMeter.csv": {
+    "rows": 1048575,
+    "sampled": 52230,
+    "bytes": 382636202
+   },
+   "/path/to/project/data/BCCC-CSE-CIC-IDS2018/cse-cic-ids2018/csv/Wednesday-14-02-2018_TrafficForML_CICFlowMeter.csv": {
+    "rows": 1048575,
+    "sampled": 52183,
+    "bytes": 358223333
+   },
+   "/path/to/project/data/BCCC-CSE-CIC-IDS2018/cse-cic-ids2018/csv/Wednesday-21-02-2018_TrafficForML_CICFlowMeter.csv": {
+    "rows": 1048575,
+    "sampled": 52248,
+    "bytes": 328893673
+   },
+   "/path/to/project/data/BCCC-CSE-CIC-IDS2018/cse-cic-ids2018/csv/Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv": {
+    "rows": 613104,
+    "sampled": 30932,
+    "bytes": 209249758
+   }
+  },
+  "warnings": [],
+  "sample_frac": 0.05,
+  "seed": 0,
+  "repeated_headers": {
+   "Thursday-01-03-2018_TrafficForML_CICFlowMeter.csv": 2,
+   "Wednesday-28-02-2018_TrafficForML_CICFlowMeter.csv": 4
+  },
+  "sample_seconds": 94.3
+ },
+ "spec": {
+  "display": "CSE-CIC-IDS2018 (original, CICFlowMeter)",
+  "meter": "CICFlowMeter-V3",
+  "paths": [
+   "BCCC-CSE-CIC-IDS2018/cse-cic-ids2018/csv"
+  ]
+ }
+}

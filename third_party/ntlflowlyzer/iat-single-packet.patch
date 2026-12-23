@@ -1,0 +1,22 @@
+diff --git a/NTLFlowLyzer/features/utils.py b/NTLFlowLyzer/features/utils.py
+index 3deb470..35ee532 100644
+--- a/NTLFlowLyzer/features/utils.py
++++ b/NTLFlowLyzer/features/utils.py
+@@ -19,11 +19,12 @@ def calculate_bwd_flow_payload_bytes(flow: Flow):
+ 
+ def calculate_IAT(packets: list):
+     times = [packet.get_timestamp() for packet in packets]
+-    if len(times) > 1:
+-        for i in range(len(times) - 1):
+-            times[i] = times[i + 1] - times[i]
+-        times.pop()
+-    times = [float(t) for t in times]
++    # Fewer than two packets have no inter-arrival time. The stock code
++    # returned the lone packet's absolute capture time here, which then
++    # appeared as an "IAT" (epoch seconds) in every IAT statistic.
++    if len(times) < 2:
++        return []
++    times = [float(times[i + 1] - times[i]) for i in range(len(times) - 1)]
+     return times
+ 
+ 

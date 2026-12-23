@@ -1,0 +1,20 @@
+{
+  "dataset": "bccc-cpacket-cloud-ddos-2024-leaky",
+  "protocol": "extra",
+  "held_out": "day2",
+  "labels": [
+    "attack-tcp-flag-rst-ack",
+    "attack-tcp-flag-syn-tfo",
+    "attack-tcp-flag-syn-time",
+    "attack-tcp-flag-osyn",
+    "attack-tcp-flag-osynp"
+  ],
+  "seed": 42,
+  "n_rows": 641668,
+  "sizes": {
+    "train": 456102,
+    "val": 50678,
+    "test": 134888,
+    "test_unseen": 8193
+  }
+}

@@ -1,0 +1,373 @@
+[
+ {
+  "name": "v1-stock",
+  "n_flows": 5308,
+  "timestamp_parsed": 1.0,
+  "groups": {
+   "total": {
+    "columns": 10,
+    "count_col": "packets_count",
+    "single_and_epoch": 2191,
+    "single_no_epoch": 0,
+    "multi_and_epoch": 0,
+    "multi_no_epoch": 3117,
+    "share_single": 0.41277,
+    "share_epoch": 0.41277,
+    "agreement": 1.0,
+    "stats_epoch_when_single": [
+     "max",
+     "mean",
+     "median",
+     "min",
+     "mode",
+     "total"
+    ]
+   },
+   "fwd": {
+    "columns": 10,
+    "count_col": "fwd_packets_count",
+    "single_and_epoch": 1402,
+    "single_no_epoch": 0,
+    "multi_and_epoch": 0,
+    "multi_no_epoch": 3906,
+    "share_single": 0.26413,
+    "share_epoch": 0.26413,
+    "agreement": 1.0,
+    "stats_epoch_when_single": [
+     "max",
+     "mean",
+     "median",
+     "min",
+     "mode",
+     "total"
+    ]
+   },
+   "bwd": {
+    "columns": 10,
+    "count_col": "bwd_packets_count",
+    "single_and_epoch": 1071,
+    "single_no_epoch": 0,
+    "multi_and_epoch": 0,
+    "multi_no_epoch": 4237,
+    "share_single": 0.20177,
+    "share_epoch": 0.20177,
+    "agreement": 1.0,
+    "stats_epoch_when_single": [
+     "max",
+     "mean",
+     "median",
+     "min",
+     "mode",
+     "total"
+    ]
+   }
+  },
+  "columns": {
+   "packets_iat_mean": {
+    "share_epoch": 0.41277,
+    "share_on_diagonal": 0.41277
+   },
+   "packet_iat_std": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "packet_iat_max": {
+    "share_epoch": 0.41277,
+    "share_on_diagonal": 0.41277
+   },
+   "packet_iat_min": {
+    "share_epoch": 0.41277,
+    "share_on_diagonal": 0.41277
+   },
+   "packet_iat_total": {
+    "share_epoch": 0.41277,
+    "share_on_diagonal": 0.41277
+   },
+   "packets_iat_median": {
+    "share_epoch": 0.41277,
+    "share_on_diagonal": 0.41277
+   },
+   "packets_iat_skewness": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "packets_iat_cov": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "packets_iat_mode": {
+    "share_epoch": 0.41277,
+    "share_on_diagonal": 0.41277
+   },
+   "packets_iat_variance": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "fwd_packets_iat_mean": {
+    "share_epoch": 0.26413,
+    "share_on_diagonal": 0.26413
+   },
+   "fwd_packets_iat_std": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "fwd_packets_iat_max": {
+    "share_epoch": 0.26413,
+    "share_on_diagonal": 0.26413
+   },
+   "fwd_packets_iat_min": {
+    "share_epoch": 0.26413,
+    "share_on_diagonal": 0.26413
+   },
+   "fwd_packets_iat_total": {
+    "share_epoch": 0.26413,
+    "share_on_diagonal": 0.26413
+   },
+   "fwd_packets_iat_median": {
+    "share_epoch": 0.26413,
+    "share_on_diagonal": 0.26413
+   },
+   "fwd_packets_iat_skewness": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "fwd_packets_iat_cov": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "fwd_packets_iat_mode": {
+    "share_epoch": 0.26413,
+    "share_on_diagonal": 0.26413
+   },
+   "fwd_packets_iat_variance": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "bwd_packets_iat_mean": {
+    "share_epoch": 0.20177,
+    "share_on_diagonal": 0.20177
+   },
+   "bwd_packets_iat_std": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "bwd_packets_iat_max": {
+    "share_epoch": 0.20177,
+    "share_on_diagonal": 0.20177
+   },
+   "bwd_packets_iat_min": {
+    "share_epoch": 0.20177,
+    "share_on_diagonal": 0.20177
+   },
+   "bwd_packets_iat_total": {
+    "share_epoch": 0.20177,
+    "share_on_diagonal": 0.20177
+   },
+   "bwd_packets_iat_median": {
+    "share_epoch": 0.20177,
+    "share_on_diagonal": 0.20177
+   },
+   "bwd_packets_iat_skewness": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "bwd_packets_iat_cov": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "bwd_packets_iat_mode": {
+    "share_epoch": 0.20177,
+    "share_on_diagonal": 0.20177
+   },
+   "bwd_packets_iat_variance": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   }
+  },
+  "flows_with_epoch_value": 0.44612,
+  "flows_on_diagonal": 0.44612,
+  "clock_offset_h": [
+   4.0
+  ],
+  "flows_with_single_packet_direction": 0.44612,
+  "flow_level_agreement": 1.0,
+  "by_label": {
+   "friday-first1gb": 0.4461
+  },
+  "path": "/path/to/project/data/CIC-IDS2017-reextract/pilot-friday-1gb/v1-stock"
+ },
+ {
+  "name": "v1-patched",
+  "n_flows": 5308,
+  "timestamp_parsed": 1.0,
+  "groups": {
+   "total": {
+    "columns": 10,
+    "count_col": "packets_count",
+    "single_and_epoch": 0,
+    "single_no_epoch": 2191,
+    "multi_and_epoch": 0,
+    "multi_no_epoch": 3117,
+    "share_single": 0.41277,
+    "share_epoch": 0.0,
+    "agreement": 0.587227,
+    "stats_epoch_when_single": []
+   },
+   "fwd": {
+    "columns": 10,
+    "count_col": "fwd_packets_count",
+    "single_and_epoch": 0,
+    "single_no_epoch": 1402,
+    "multi_and_epoch": 0,
+    "multi_no_epoch": 3906,
+    "share_single": 0.26413,
+    "share_epoch": 0.0,
+    "agreement": 0.73587,
+    "stats_epoch_when_single": []
+   },
+   "bwd": {
+    "columns": 10,
+    "count_col": "bwd_packets_count",
+    "single_and_epoch": 0,
+    "single_no_epoch": 1071,
+    "multi_and_epoch": 0,
+    "multi_no_epoch": 4237,
+    "share_single": 0.20177,
+    "share_epoch": 0.0,
+    "agreement": 0.798229,
+    "stats_epoch_when_single": []
+   }
+  },
+  "columns": {
+   "packets_iat_mean": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "packet_iat_std": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "packet_iat_max": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "packet_iat_min": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "packet_iat_total": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "packets_iat_median": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "packets_iat_skewness": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "packets_iat_cov": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "packets_iat_mode": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "packets_iat_variance": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "fwd_packets_iat_mean": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "fwd_packets_iat_std": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "fwd_packets_iat_max": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "fwd_packets_iat_min": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "fwd_packets_iat_total": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "fwd_packets_iat_median": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "fwd_packets_iat_skewness": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "fwd_packets_iat_cov": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "fwd_packets_iat_mode": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "fwd_packets_iat_variance": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "bwd_packets_iat_mean": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "bwd_packets_iat_std": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "bwd_packets_iat_max": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "bwd_packets_iat_min": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "bwd_packets_iat_total": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "bwd_packets_iat_median": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "bwd_packets_iat_skewness": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "bwd_packets_iat_cov": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "bwd_packets_iat_mode": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   },
+   "bwd_packets_iat_variance": {
+    "share_epoch": 0.0,
+    "share_on_diagonal": 0.0
+   }
+  },
+  "flows_with_epoch_value": 0.0,
+  "flows_on_diagonal": 0.0,
+  "clock_offset_h": [],
+  "flows_with_single_packet_direction": 0.44612,
+  "flow_level_agreement": 0.553881,
+  "by_label": {
+   "friday-first1gb": 0.0
+  },
+  "path": "/path/to/project/data/CIC-IDS2017-reextract/pilot-friday-1gb/v1-patched"
+ }
+]

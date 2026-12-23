@@ -1,0 +1,157 @@
+{
+  "n_test": 149954,
+  "n_benign": 82639,
+  "n_attack": 67315,
+  "auroc": 0.6514151419393902,
+  "pr_auc": 0.7121217656991532,
+  "n_unseen": 27026,
+  "n_known": 40289,
+  "auroc_unseen": 0.4360201991418459,
+  "pr_auc_unseen": 0.25898311359245896,
+  "fpr_test@0.01": 0.010602258013770738,
+  "tpr@0.01": 0.013432370199806889,
+  "macro_f1@0.01": 0.367325267513883,
+  "tpr_unseen@0.01": 0.0015848442240805152,
+  "tpr_known@0.01": 0.021379731440343535,
+  "fpr_test@0.001": 0.001123876135964859,
+  "tpr@0.001": 0.0,
+  "macro_f1@0.001": 0.3550369031201033,
+  "tpr_unseen@0.001": 0.0,
+  "tpr_known@0.001": 0.0,
+  "threshold_rule": "val-benign quantile, randomized ties (exact target FPR on validation)",
+  "by_label": {
+    "attack-killall-v2": {
+      "n": 1195,
+      "flag@0.01": 2.677824267782429e-05,
+      "flag@0.001": 0.0
+    },
+    "attack-killer-tcp": {
+      "n": 1266,
+      "flag@0.01": 0.0008151658767772512,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-bypass-v1": {
+      "n": 27674,
+      "flag@0.01": 0.030449663944496663,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-control": {
+      "n": 1184,
+      "flag@0.01": 0.0016891891891891893,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-ack": {
+      "n": 10683,
+      "flag@0.01": 0.00021716746232331745,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-ack-psh": {
+      "n": 7482,
+      "flag@0.01": 0.0037765303394814223,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-mix": {
+      "n": 7416,
+      "flag@0.01": 0.001504854368932039,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-osyn": {
+      "n": 173,
+      "flag@0.01": 0.006150289017341041,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-osynp": {
+      "n": 176,
+      "flag@0.01": 0.0010909090909090918,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-rst-ack": {
+      "n": 1445,
+      "flag@0.01": 0.0007584775086505191,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-syn": {
+      "n": 1619,
+      "flag@0.01": 0.002490426189005559,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-syn-ack": {
+      "n": 1643,
+      "flag@0.01": 1.947656725502132e-05,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-syn-tfo": {
+      "n": 676,
+      "flag@0.01": 0.004532544378698225,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-flag-syn-time": {
+      "n": 252,
+      "flag@0.01": 0.008063492063492064,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-igmp": {
+      "n": 1411,
+      "flag@0.01": 0.0015081502480510276,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-syn": {
+      "n": 1369,
+      "flag@0.01": 0.0015076698319941564,
+      "flag@0.001": 0.0
+    },
+    "attack-tcp-valid-syn": {
+      "n": 1651,
+      "flag@0.01": 0.000625075711689885,
+      "flag@0.001": 0.0
+    },
+    "benign": {
+      "n": 60588,
+      "flag@0.01": 0.006271472898923879,
+      "flag@0.001": 0.0010287965813812515
+    },
+    "benign-email-receive": {
+      "n": 295,
+      "flag@0.01": 0.11186440677966102,
+      "flag@0.001": 0.0
+    },
+    "benign-email-send": {
+      "n": 385,
+      "flag@0.01": 0.09107532467532467,
+      "flag@0.001": 0.0
+    },
+    "benign-ftp": {
+      "n": 101,
+      "flag@0.01": 0.10891089108910891,
+      "flag@0.001": 0.0024878487848784873
+    },
+    "benign-ssh": {
+      "n": 616,
+      "flag@0.01": 0.1038961038961039,
+      "flag@0.001": 0.0
+    },
+    "benign-systemic": {
+      "n": 9575,
+      "flag@0.01": 0.012667154046997389,
+      "flag@0.001": 0.00020887728459530026
+    },
+    "benign-telnet": {
+      "n": 964,
+      "flag@0.01": 0.1252448132780083,
+      "flag@0.001": 0.023369294605809127
+    },
+    "benign-web_browsing_http-s": {
+      "n": 10115,
+      "flag@0.01": 0.010983292140385566,
+      "flag@0.001": 0.0005698467622343055
+    }
+  },
+  "dataset": "bccc-cpacket-cloud-ddos-2024",
+  "protocol": "family",
+  "fold": "ack_rst",
+  "model": "if_header",
+  "seed": 0,
+  "n_train": 225392,
+  "n_header_features": 57,
+  "threshold_on": "half of benign validation (other half calibrates fusion)"
+}

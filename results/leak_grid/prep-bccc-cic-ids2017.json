@@ -1,0 +1,139 @@
+{
+ "dataset": "bccc-cic-ids2017",
+ "audit": "bccc-cic-ids2017",
+ "sample": 1.0,
+ "n_flows": 2438052,
+ "n_attack": 651813,
+ "n_features": 111,
+ "labels": {
+  "benign": 1786239,
+  "dos_hulk": 349240,
+  "port_scan": 161323,
+  "ddos_loit": 95733,
+  "ftp-patator": 9531,
+  "dos_goldeneye": 8364,
+  "dos_slowhttptest": 6860,
+  "ssh-patator": 5949,
+  "botnet_ares": 5508,
+  "dos_slowloris": 5177,
+  "web_brute_force": 2734,
+  "web_xss": 1358,
+  "web_sql_injection": 24,
+  "heartbleed": 12
+ },
+ "families": {
+  "benign": 1786239,
+  "dos": 369641,
+  "portscan": 161323,
+  "ddos": 95733,
+  "bruteforce": 15480,
+  "botnet": 5508,
+  "web": 4116,
+  "heartbleed": 12
+ },
+ "fix": {
+  "col_names": [
+   "packets_iat_mean",
+   "packet_iat_std",
+   "packet_iat_max",
+   "packet_iat_min",
+   "packet_iat_total",
+   "fwd_packets_iat_mean",
+   "fwd_packets_iat_std",
+   "fwd_packets_iat_max",
+   "fwd_packets_iat_min",
+   "fwd_packets_iat_total",
+   "bwd_packets_iat_mean",
+   "bwd_packets_iat_std",
+   "bwd_packets_iat_max",
+   "bwd_packets_iat_min",
+   "bwd_packets_iat_total"
+  ],
+  "lo": 1496477186.304384,
+  "hi": 1502035136.258917,
+  "fill": 0.0,
+  "max_plausible": 1000000.0,
+  "window": [
+   "2017-06-03 08:06:26.304384",
+   "2017-08-06 15:58:56.258917120"
+  ]
+ },
+ "fix_stats": {
+  "values_set_to_fill": 7399588,
+  "values_set_to_nan": 0,
+  "flows_with_epoch_in_fixed_cols": 0.38528,
+  "epoch_values_left_after_fix": {}
+ },
+ "splits": {
+  "random/all": {
+   "train": 1706635,
+   "val": 243806,
+   "test": 487611
+  },
+  "family/botnet": {
+   "train": 1751432,
+   "val": 194604,
+   "test": 492016,
+   "test_unseen": 5508
+  },
+  "family/bruteforce": {
+   "train": 1744252,
+   "val": 193806,
+   "test": 499994,
+   "test_unseen": 15480
+  },
+  "family/ddos": {
+   "train": 1686470,
+   "val": 187386,
+   "test": 564196,
+   "test_unseen": 95733
+  },
+  "family/dos": {
+   "train": 1489256,
+   "val": 165473,
+   "test": 783323,
+   "test_unseen": 369641
+  },
+  "family/portscan": {
+   "train": 1639245,
+   "val": 182139,
+   "test": 616668,
+   "test_unseen": 161323
+  },
+  "family/web": {
+   "train": 1752434,
+   "val": 194715,
+   "test": 490903,
+   "test_unseen": 4116
+  },
+  "extra/later": {
+   "train": 1566351,
+   "val": 174040,
+   "test": 697661,
+   "test_unseen": 262564
+  }
+ },
+ "attack_months": {
+  "botnet": {
+   "2017-07": 5508
+  },
+  "bruteforce": {
+   "2017-07": 15480
+  },
+  "ddos": {
+   "2017-07": 95733
+  },
+  "dos": {
+   "2017-07": 369641
+  },
+  "heartbleed": {
+   "2017-07": 12
+  },
+  "portscan": {
+   "2017-07": 161323
+  },
+  "web": {
+   "2017-07": 4116
+  }
+ }
+}

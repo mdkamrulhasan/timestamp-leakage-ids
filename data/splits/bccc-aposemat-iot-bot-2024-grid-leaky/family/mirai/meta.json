@@ -1,0 +1,14 @@
+{
+  "dataset": "bccc-aposemat-iot-bot-2024",
+  "n_rows": 2405496,
+  "seed": 0,
+  "grid": true,
+  "protocol": "family",
+  "held_out": "mirai",
+  "sizes": {
+    "train": 1011957,
+    "val": 112440,
+    "test": 1281099,
+    "test_unseen": 1000000
+  }
+}

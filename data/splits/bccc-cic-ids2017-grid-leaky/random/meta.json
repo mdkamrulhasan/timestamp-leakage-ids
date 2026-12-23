@@ -1,0 +1,12 @@
+{
+  "dataset": "bccc-cic-ids2017",
+  "n_rows": 2438052,
+  "seed": 0,
+  "grid": true,
+  "protocol": "random",
+  "sizes": {
+    "train": 1706635,
+    "val": 243806,
+    "test": 487611
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "n_test": 487611,
+  "n_benign": 357248,
+  "n_attack": 130363,
+  "auroc": 0.9876286913695681,
+  "pr_auc": 0.9663367510926013,
+  "fpr_test@0.01": 0.010206459401476084,
+  "tpr@0.01": 0.7524220829529851,
+  "macro_f1@0.01": 0.8984469254190846,
+  "fpr_test@0.001": 0.0009347498096560372,
+  "tpr@0.001": 0.39685076478755477,
+  "macro_f1@0.001": 0.7337836388631596,
+  "threshold_rule": "val-benign quantile, randomized ties (exact target FPR on validation)",
+  "by_label": {
+    "benign": {
+      "n": 357248,
+      "flag@0.01": 0.010206459401476084,
+      "flag@0.001": 0.0009347498096560372
+    },
+    "botnet_ares": {
+      "n": 1102,
+      "flag@0.01": 0.7141560798548094,
+      "flag@0.001": 0.005132713248638838
+    },
+    "ddos_loit": {
+      "n": 19147,
+      "flag@0.01": 0.9947250221966888,
+      "flag@0.001": 0.8230532198255601
+    },
+    "dos_goldeneye": {
+      "n": 1673,
+      "flag@0.01": 0.7405857740585774,
+      "flag@0.001": 0.30484160191273163
+    },
+    "dos_hulk": {
+      "n": 69848,
+      "flag@0.01": 0.6074189668995533,
+      "flag@0.001": 0.4165330431794754
+    },
+    "dos_slowhttptest": {
+      "n": 1372,
+      "flag@0.01": 0.6107871720116618,
+      "flag@0.001": 0.06851311953352769
+    },
+    "dos_slowloris": {
+      "n": 1035,
+      "flag@0.01": 0.7323671497584541,
+      "flag@0.001": 0.26570048309178745
+    },
+    "ftp-patator": {
+      "n": 1906,
+      "flag@0.01": 0.49737670514165794,
+      "flag@0.001": 0.0
+    },
+    "heartbleed": {
+      "n": 2,
+      "flag@0.01": 0.0,
+      "flag@0.001": 0.0
+    },
+    "port_scan": {
+      "n": 32265,
+      "flag@0.01": 0.9894312722764605,
+      "flag@0.001": 0.18586703858670386
+    },
+    "ssh-patator": {
+      "n": 1190,
+      "flag@0.01": 0.10168067226890756,
+      "flag@0.001": 0.0
+    },
+    "web_brute_force": {
+      "n": 547,
+      "flag@0.01": 0.0,
+      "flag@0.001": 0.0
+    },
+    "web_sql_injection": {
+      "n": 5,
+      "flag@0.01": 0.0,
+      "flag@0.001": 0.0
+    },
+    "web_xss": {
+      "n": 271,
+      "flag@0.01": 0.0,
+      "flag@0.001": 0.0
+    }
+  },
+  "dataset": "bccc-cic-ids2017-grid-leaky",
+  "protocol": "random",
+  "fold": "all",
+  "model": "logreg",
+  "feature_set": "raw",
+  "transform": "default",
+  "base_model": "logreg",
+  "epochs_run": null,
+  "seed": 0,
+  "n_train": 611801,
+  "n_features": 111,
+  "device": "cpu",
+  "fit_seconds": 26.86,
+  "score_us_per_flow": 0.783
+}

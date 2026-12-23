@@ -1,0 +1,339 @@
+{
+ "info": {
+  "label_col": "attack",
+  "label_how": "config",
+  "dropped_rows": 0,
+  "time_col": "flow_start_milliseconds",
+  "time_how": "ms",
+  "time_implausible_rows": 0,
+  "t1_cols": [
+   "flow_end_milliseconds",
+   "flow_start_milliseconds"
+  ],
+  "excluded_cols": [
+   "attack",
+   "flow_end_milliseconds",
+   "flow_start_milliseconds",
+   "ipv4_dst_addr",
+   "ipv4_src_addr",
+   "l4_dst_port",
+   "l4_src_port",
+   "label",
+   "row_in_file",
+   "source_file"
+  ]
+ },
+ "n_flows": 118280,
+ "n_attack": 6393,
+ "n_features": 47,
+ "thresholds": {
+  "t2_flows": 0.001,
+  "t3_rho": 0.9,
+  "t3_r2": 0.8,
+  "t4_auroc": 0.75,
+  "t5_gap": 0.05,
+  "oracle": 0.9
+ },
+ "T1": {
+  "columns": [
+   {
+    "column": "flow_end_milliseconds",
+    "numeric": true,
+    "spearman_with_time": 1.0,
+    "caught_by_default_drop": false
+   },
+   {
+    "column": "flow_start_milliseconds",
+    "numeric": true,
+    "spearman_with_time": 1.0,
+    "caught_by_default_drop": false
+   }
+  ],
+  "missed_by_default_drop": [
+   "flow_end_milliseconds",
+   "flow_start_milliseconds"
+  ],
+  "flag": "present",
+  "time_col": "flow_start_milliseconds",
+  "time_parse": "ms"
+ },
+ "T2": {
+  "window": "capture period +/- 30 days (2014-12-23 11:51 .. 2015-03-20 12:27)",
+  "columns": {},
+  "n_columns_in_window": 0,
+  "n_suspect_columns": 0,
+  "suspects": [],
+  "flows_with_epoch_value": 0.0,
+  "flows_on_diagonal": 0.0,
+  "flows_on_diagonal_benign": 0.0,
+  "flows_on_diagonal_attack": 0.0,
+  "flag": "clean"
+ },
+ "T3": {
+  "top_rho_benign": {
+   "min_ttl": -0.0432,
+   "l7_proto": 0.024,
+   "src_to_dst_avg_throughput": 0.0193,
+   "min_ip_pkt_len": -0.0188,
+   "flow_duration_milliseconds": -0.0186,
+   "dns_ttl_answer": 0.0177,
+   "dns_query_type": 0.0175,
+   "dst_to_src_iat_avg": -0.0168,
+   "src_to_dst_iat_max": -0.0165,
+   "dst_to_src_iat_max": -0.0159
+  },
+  "max_abs_rho": 0.0432,
+  "monotone_columns": [],
+  "r2_benign_time": {
+   "r2_benign_time": 0.0113,
+   "mae_hours": 312.54,
+   "span_hours": 648.7,
+   "n": 100000,
+   "top_features": {
+    "dns_ttl_answer": 0.259,
+    "dst_to_src_second_bytes": 0.069,
+    "tcp_flags": 0.069,
+    "duration_in": 0.067,
+    "l7_proto": 0.065
+   }
+  },
+  "r2_benign_time_without_t2": null,
+  "file_order_rho": -0.6307,
+  "flag": "clean"
+ },
+ "T4": {
+  "schedule": [
+   {
+    "label": "analysis",
+    "count": 57,
+    "start": "2015-01-22 13:20",
+    "end": "2015-02-18 12:15",
+    "span_h": 646.92,
+    "windows_gap30min": 7
+   },
+   {
+    "label": "backdoor",
+    "count": 201,
+    "start": "2015-01-22 12:20",
+    "end": "2015-02-18 12:29",
+    "span_h": 648.15,
+    "windows_gap30min": 11
+   },
+   {
+    "label": "benign",
+    "count": 111887,
+    "start": "2015-01-22 11:50",
+    "end": "2015-02-18 12:29",
+    "span_h": 648.65,
+    "windows_gap30min": 2
+   },
+   {
+    "label": "dos",
+    "count": 278,
+    "start": "2015-01-22 11:52",
+    "end": "2015-02-18 12:21",
+    "span_h": 648.5,
+    "windows_gap30min": 2
+   },
+   {
+    "label": "exploits",
+    "count": 2121,
+    "start": "2015-01-22 11:51",
+    "end": "2015-02-18 12:22",
+    "span_h": 648.52,
+    "windows_gap30min": 2
+   },
+   {
+    "label": "fuzzers",
+    "count": 1730,
+    "start": "2015-01-22 11:54",
+    "end": "2015-02-18 12:19",
+    "span_h": 648.42,
+    "windows_gap30min": 2
+   },
+   {
+    "label": "generic",
+    "count": 979,
+    "start": "2015-01-22 11:59",
+    "end": "2015-02-18 12:22",
+    "span_h": 648.37,
+    "windows_gap30min": 2
+   },
+   {
+    "label": "reconnaissance",
+    "count": 880,
+    "start": "2015-01-22 11:53",
+    "end": "2015-02-18 12:15",
+    "span_h": 648.37,
+    "windows_gap30min": 2
+   },
+   {
+    "label": "shellcode",
+    "count": 142,
+    "start": "2015-01-22 12:05",
+    "end": "2015-02-18 12:19",
+    "span_h": 648.23,
+    "windows_gap30min": 6
+   },
+   {
+    "label": "worms",
+    "count": 5,
+    "start": "2015-01-22 12:59",
+    "end": "2015-02-18 11:08",
+    "span_h": 646.14,
+    "windows_gap30min": 5
+   }
+  ],
+  "window_min": 5,
+  "attack_bins": 169,
+  "benign_in_windows": 0.5789,
+  "in_window_auroc": {
+   "auroc": 0.5854,
+   "tpr_1pct": 0.0499,
+   "n_test": 55944,
+   "attack_test": 32388
+  },
+  "in_window_auroc_hour_matched": {
+   "auroc": 0.7503,
+   "tpr_1pct": 0.2192,
+   "n_test": 2682,
+   "attack_test": 1341
+  },
+  "flag": "risk"
+ },
+ "T5": {
+  "as released": {
+   "random": {
+    "auroc": 0.9997,
+    "tpr_1pct": 0.9997,
+    "n_test": 59140,
+    "attack_test": 3196
+   },
+   "blocked_1min": {
+    "auroc": 1.0,
+    "tpr_1pct": 1.0,
+    "n_test": 56919,
+    "attack_test": 3101,
+    "blocks": 1458
+   },
+   "blocked_10min": {
+    "auroc": 1.0,
+    "tpr_1pct": 1.0,
+    "n_test": 54095,
+    "attack_test": 2433,
+    "blocks": 149
+   },
+   "blocked_60min": {
+    "auroc": 1.0,
+    "tpr_1pct": 1.0,
+    "n_test": 48874,
+    "attack_test": 3180,
+    "blocks": 26
+   },
+   "gap_1min": {
+    "auroc": -0.0003,
+    "tpr_1pct": -0.0003
+   },
+   "gap_10min": {
+    "auroc": -0.0003,
+    "tpr_1pct": -0.0003
+   },
+   "gap_60min": {
+    "auroc": -0.0003,
+    "tpr_1pct": -0.0003
+   }
+  },
+  "flag": "low"
+ },
+ "oracle": {
+  "random_split": {
+   "auroc": 0.7527,
+   "tpr_1pct": 0.0194,
+   "n_test": 59140,
+   "attack_test": 3196
+  },
+  "hour_of_day_only": {
+   "auroc": 0.7526,
+   "tpr_1pct": 0.02,
+   "n_test": 59140,
+   "attack_test": 3196
+  },
+  "blocked_10min": {
+   "auroc": 0.7611,
+   "tpr_1pct": 0.0,
+   "n_test": 54095,
+   "attack_test": 2433
+  },
+  "per_label": {
+   "exploits": {
+    "n": 2121,
+    "auroc": 0.7367,
+    "tpr_1pct": 0.0245
+   },
+   "fuzzers": {
+    "n": 1730,
+    "auroc": 0.8055,
+    "tpr_1pct": 0.0254
+   },
+   "generic": {
+    "n": 979,
+    "auroc": 0.8382,
+    "tpr_1pct": 0.0286
+   },
+   "reconnaissance": {
+    "n": 880,
+    "auroc": 0.7575,
+    "tpr_1pct": 0.0341
+   },
+   "dos": {
+    "n": 278,
+    "auroc": 0.7537,
+    "tpr_1pct": 0.1079
+   },
+   "backdoor": {
+    "n": 201,
+    "auroc": 0.9498,
+    "tpr_1pct": 0.4
+   },
+   "shellcode": {
+    "n": 142,
+    "auroc": 0.786,
+    "tpr_1pct": 0.2113
+   },
+   "analysis": {
+    "n": 57,
+    "auroc": 0.9368,
+    "tpr_1pct": 0.2414
+   }
+  },
+  "flag": "weak"
+ },
+ "timing_s": {
+  "T1": 0.1,
+  "T2": 0.0,
+  "T3": 5.2,
+  "T4": 1.8,
+  "T5": 2.7,
+  "oracle": 4.7
+ },
+ "meta": {
+  "files": {
+   "/path/to/project/data/f7546561558c07c5_NFV3DATA-A11964_A11964/data/NF-UNSW-NB15-v3.csv": {
+    "rows": 2365424,
+    "sampled": 118280,
+    "bytes": 577360958
+   }
+  },
+  "warnings": [],
+  "sample_frac": 0.05,
+  "seed": 0,
+  "sample_seconds": 4.4
+ },
+ "spec": {
+  "display": "NF-UNSW-NB15-v3 (NetFlow v3)",
+  "meter": "nProbe (NetFlow v3)",
+  "paths": [
+   "f7546561558c07c5_NFV3DATA-A11964_A11964/data/NF-UNSW-NB15-v3.csv"
+  ]
+ }
+}

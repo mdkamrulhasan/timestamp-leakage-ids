@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact"
+type: software
+authors:
+  - family-names: Hasan
+    given-names: Kamrul
+    affiliation: "Grand Valley State University"

@@ -1,0 +1,384 @@
+{
+ "n_test": 616668,
+ "n_benign": 357247,
+ "n_attack": 259421,
+ "auroc": 0.980751783728246,
+ "pr_auc": 0.9670980404993398,
+ "n_unseen": 161323,
+ "n_known": 98098,
+ "auroc_unseen": 0.9757930570411519,
+ "pr_auc_unseen": 0.9201458784323948,
+ "fpr_test@0.01": 0.009895674421338737,
+ "tpr@0.01": 0.5739704958349555,
+ "macro_f1@0.01": 0.7921127692936851,
+ "tpr_unseen@0.01": 0.5121340416431631,
+ "tpr_known@0.01": 0.6756610736202573,
+ "fpr_test@0.001": 0.0011056775844163842,
+ "tpr@0.001": 0.22044861441440747,
+ "macro_f1@0.001": 0.5698397897526576,
+ "tpr_unseen@0.001": 0.00946548229328738,
+ "tpr_known@0.001": 0.5674121796570776,
+ "threshold_rule": "val-benign quantile, randomized ties (exact target FPR on validation)",
+ "by_label": {
+  "benign": {
+   "n": 357247,
+   "flag@0.01": 0.009895674421338737,
+   "flag@0.001": 0.0011056775844163842
+  },
+  "botnet_ares": {
+   "n": 1102,
+   "flag@0.01": 0.47186932849364793,
+   "flag@0.001": 0.0
+  },
+  "ddos_loit": {
+   "n": 19147,
+   "flag@0.01": 0.9957173447537473,
+   "flag@0.001": 0.9770198986786441
+  },
+  "dos_goldeneye": {
+   "n": 1658,
+   "flag@0.01": 0.7762364294330518,
+   "flag@0.001": 0.4620024125452352
+  },
+  "dos_hulk": {
+   "n": 69851,
+   "flag@0.01": 0.6060328413336961,
+   "flag@0.001": 0.5094128931582941
+  },
+  "dos_slowhttptest": {
+   "n": 1375,
+   "flag@0.01": 0.6152727272727273,
+   "flag@0.001": 0.15054545454545454
+  },
+  "dos_slowloris": {
+   "n": 1044,
+   "flag@0.01": 0.6934865900383141,
+   "flag@0.001": 0.3764367816091954
+  },
+  "ftp-patator": {
+   "n": 1860,
+   "flag@0.01": 0.589247311827957,
+   "flag@0.001": 0.0016129032258064516
+  },
+  "heartbleed": {
+   "n": 2,
+   "flag@0.01": 0.0,
+   "flag@0.001": 0.0
+  },
+  "port_scan": {
+   "n": 161323,
+   "flag@0.01": 0.5121340416431631,
+   "flag@0.001": 0.00946548229328738
+  },
+  "ssh-patator": {
+   "n": 1236,
+   "flag@0.01": 0.3325242718446602,
+   "flag@0.001": 0.0024271844660194173
+  },
+  "web_brute_force": {
+   "n": 557,
+   "flag@0.01": 0.0,
+   "flag@0.001": 0.0
+  },
+  "web_sql_injection": {
+   "n": 8,
+   "flag@0.01": 0.0,
+   "flag@0.001": 0.0
+  },
+  "web_xss": {
+   "n": 258,
+   "flag@0.01": 0.0,
+   "flag@0.001": 0.0
+  }
+ },
+ "experiment": "lr",
+ "dataset": "bccc-cic-ids2017-grid-leaky",
+ "fold": "portscan",
+ "view": "only-fwd",
+ "transform": "default",
+ "seed": 1,
+ "n_train": 501703,
+ "n_features": 111,
+ "held_out_labels": [
+  "port_scan"
+ ],
+ "benign_labels": [
+  "benign"
+ ],
+ "const": 1499262592.0,
+ "seconds": 61.1,
+ "diag": {
+  "threshold_logit": 1.7939164638519287,
+  "intercept": -4.8234333992004395,
+  "benign_val": {
+   "n": 142900,
+   "sentinel_share": 0.3515745276417075,
+   "logit": -19.306559226223904,
+   "groups": {
+    "not_iat": -14.721406338078896,
+    "other_iat": -0.2974635317068654,
+    "sentinel_cols_all": -0.5429269010041814,
+    "sentinel_cols_bwd": 1.0329289205428642,
+    "sentinel_cols_fwd": 0.045742023223616764
+   }
+  },
+  "benign_val_top1pct": {
+   "n": 1488,
+   "sentinel_share": 0.7311827956989247,
+   "logit": 2.5531313065439463,
+   "groups": {
+    "not_iat": 6.585177808359105,
+    "other_iat": -0.17220714782434765,
+    "sentinel_cols_all": 1.1026615846741905,
+    "sentinel_cols_bwd": -1.0263190097526036,
+    "sentinel_cols_fwd": 0.8872514702880414
+   }
+  },
+  "classes": {
+   "benign": {
+    "n": 357247,
+    "sentinel_share": 0.350715331409361,
+    "logit": -19.2779896955908,
+    "groups": {
+     "not_iat": -14.70857545086955,
+     "other_iat": -0.2522920680912834,
+     "sentinel_cols_all": -0.591575727463261,
+     "sentinel_cols_bwd": 1.050848683830042,
+     "sentinel_cols_fwd": 0.047038266203690796
+    },
+    "flag@0.01": 0.009836170853039025,
+    "flag_with_sentinel": 0.020208333562682635,
+    "flag_without_sentinel": 0.004233579789183247
+   },
+   "botnet_ares": {
+    "n": 1102,
+    "sentinel_share": 0.8348457350272233,
+    "logit": -0.07397036450473848,
+    "groups": {
+     "not_iat": 4.021330231114438,
+     "other_iat": -1.262481626278692,
+     "sentinel_cols_all": 2.5016609425986096,
+     "sentinel_cols_bwd": -1.6579850775117018,
+     "sentinel_cols_fwd": 1.1469385647730472
+    },
+    "flag@0.01": 0.47186932849364793,
+    "flag_with_sentinel": 0.5652173913043478,
+    "flag_without_sentinel": 0.0
+   },
+   "ddos_loit": {
+    "n": 19147,
+    "sentinel_share": 0.000626730036036977,
+    "logit": 6.257623093671411,
+    "groups": {
+     "not_iat": 11.32470129010895,
+     "other_iat": 4.158902545101914,
+     "sentinel_cols_all": -3.7555748107053906,
+     "sentinel_cols_bwd": -0.16634313869294676,
+     "sentinel_cols_fwd": -0.4806293929406742
+    },
+    "flag@0.01": 0.9957173447537473,
+    "flag_with_sentinel": 1.0,
+    "flag_without_sentinel": 0.9957146590018291
+   },
+   "dos_goldeneye": {
+    "n": 1658,
+    "sentinel_share": 0.05790108564535585,
+    "logit": 4.620565750536175,
+    "groups": {
+     "not_iat": 9.848419013730867,
+     "other_iat": 1.4529649254352537,
+     "sentinel_cols_all": -8.759009128636416,
+     "sentinel_cols_bwd": 7.195287864444052,
+     "sentinel_cols_fwd": -0.29366352523714123
+    },
+    "flag@0.01": 0.7762364294330518,
+    "flag_with_sentinel": 0.0,
+    "flag_without_sentinel": 0.823943661971831
+   },
+   "dos_hulk": {
+    "n": 69851,
+    "sentinel_share": 0.37778986700261985,
+    "logit": 4.714725781022125,
+    "groups": {
+     "not_iat": 9.668084004313034,
+     "other_iat": -1.3558470804046792,
+     "sentinel_cols_all": 2.5816385515501494,
+     "sentinel_cols_bwd": -1.445986015308753,
+     "sentinel_cols_fwd": 0.09026972007281227
+    },
+    "flag@0.01": 0.6060328413336961,
+    "flag_with_sentinel": 0.0004926295047178749,
+    "flag_without_sentinel": 0.9737011642354241
+   },
+   "dos_slowhttptest": {
+    "n": 1375,
+    "sentinel_share": 0.2727272727272727,
+    "logit": 3.224091957948424,
+    "groups": {
+     "not_iat": 10.616039327534763,
+     "other_iat": 7.747196466359225,
+     "sentinel_cols_all": -12.63405680594661,
+     "sentinel_cols_bwd": 2.2070658222545276,
+     "sentinel_cols_fwd": 0.11128054694695906
+    },
+    "flag@0.01": 0.6152727272727273,
+    "flag_with_sentinel": 0.072,
+    "flag_without_sentinel": 0.819
+   },
+   "dos_slowloris": {
+    "n": 1044,
+    "sentinel_share": 0.19923371647509577,
+    "logit": 3.169329120923847,
+    "groups": {
+     "not_iat": 13.34742314970813,
+     "other_iat": -0.09935598880395122,
+     "sentinel_cols_all": -8.905762369191395,
+     "sentinel_cols_bwd": 3.6904856628699094,
+     "sentinel_cols_fwd": -0.040027934458406494
+    },
+    "flag@0.01": 0.6934865900383141,
+    "flag_with_sentinel": 0.02403846153846154,
+    "flag_without_sentinel": 0.8600478468899522
+   },
+   "ftp-patator": {
+    "n": 1860,
+    "sentinel_share": 0.5870967741935483,
+    "logit": 1.7076859002992988,
+    "groups": {
+     "not_iat": 5.351995155824128,
+     "other_iat": -1.5190831060691545,
+     "sentinel_cols_all": 0.3877774066822503,
+     "sentinel_cols_bwd": 1.9649231167890693,
+     "sentinel_cols_fwd": 0.3455067262734457
+    },
+    "flag@0.01": 0.589247311827957,
+    "flag_with_sentinel": 0.4175824175824176,
+    "flag_without_sentinel": 0.8333333333333334
+   },
+   "heartbleed": {
+    "n": 2,
+    "sentinel_share": 0.5,
+    "logit": -62.330075956881046,
+    "groups": {
+     "not_iat": -68.45221257209778,
+     "other_iat": -1.6617555618286133,
+     "sentinel_cols_all": -2.3715524673461914,
+     "sentinel_cols_bwd": 14.190413534641266,
+     "sentinel_cols_fwd": 0.7884645089507103
+    },
+    "flag@0.01": 0.0,
+    "flag_with_sentinel": 0.0,
+    "flag_without_sentinel": 0.0
+   },
+   "port_scan": {
+    "n": 161323,
+    "sentinel_share": 0.9986734687552302,
+    "logit": 1.8672744117655595,
+    "groups": {
+     "not_iat": 5.4571260301851385,
+     "other_iat": -1.5109336599241605,
+     "sentinel_cols_all": 2.98366115697661,
+     "sentinel_cols_bwd": -1.6925336922604945,
+     "sentinel_cols_fwd": 1.4533879759889055
+    },
+    "flag@0.01": 0.5121340416431631,
+    "flag_with_sentinel": 0.5122867127224425,
+    "flag_without_sentinel": 0.397196261682243
+   },
+   "ssh-patator": {
+    "n": 1236,
+    "sentinel_share": 0.4797734627831715,
+    "logit": 0.28698230011563464,
+    "groups": {
+     "not_iat": 3.3273032035642456,
+     "other_iat": -1.5614270429009374,
+     "sentinel_cols_all": 0.05442649367171969,
+     "sentinel_cols_bwd": 3.7316690349656017,
+     "sentinel_cols_fwd": -0.44155598998455553
+    },
+    "flag@0.01": 0.3325242718446602,
+    "flag_with_sentinel": 0.0016863406408094434,
+    "flag_without_sentinel": 0.6376360808709176
+   },
+   "web_brute_force": {
+    "n": 557,
+    "sentinel_share": 0.5080789946140036,
+    "logit": -1.090471227678405,
+    "groups": {
+     "not_iat": 1.709235332598592,
+     "other_iat": 2.870582550175528,
+     "sentinel_cols_all": -1.6103474568956844,
+     "sentinel_cols_bwd": 0.30589611012374907,
+     "sentinel_cols_fwd": 0.45759563551984955
+    },
+    "flag@0.01": 0.0,
+    "flag_with_sentinel": 0.0,
+    "flag_without_sentinel": 0.0
+   },
+   "web_sql_injection": {
+    "n": 8,
+    "sentinel_share": 0.375,
+    "logit": -1.1440492160618305,
+    "groups": {
+     "not_iat": 5.260232031345367,
+     "other_iat": -1.8374283462762833,
+     "sentinel_cols_all": -1.3225452899932861,
+     "sentinel_cols_bwd": 2.0874358266592026,
+     "sentinel_cols_fwd": -0.5083100385963917
+    },
+    "flag@0.01": 0.0,
+    "flag_with_sentinel": 0.0,
+    "flag_without_sentinel": 0.0
+   },
+   "web_xss": {
+    "n": 258,
+    "sentinel_share": 0.49224806201550386,
+    "logit": -1.0084657317330672,
+    "groups": {
+     "not_iat": 1.847563878048298,
+     "other_iat": 3.1906420639319015,
+     "sentinel_cols_all": -1.776145854661631,
+     "sentinel_cols_bwd": 0.07496132915334185,
+     "sentinel_cols_fwd": 0.47794625099546223
+    },
+    "flag@0.01": 0.0,
+    "flag_with_sentinel": 0.0,
+    "flag_without_sentinel": 0.0
+   }
+  },
+  "on_fixed_inputs": {
+   "benign": 0.009656351065767628,
+   "botnet_ares": 0.030852994555353903,
+   "ddos_loit": 0.9959262547657597,
+   "dos_goldeneye": 0.8259953320581248,
+   "dos_hulk": 0.6356628803919702,
+   "dos_slowhttptest": 0.6754423231796863,
+   "dos_slowloris": 0.7150720062931883,
+   "ftp-patator": 0.4806712165274252,
+   "heartbleed": 0.0,
+   "port_scan": 0.012403687013011163,
+   "ssh-patator": 0.46958493754332004,
+   "web_brute_force": 0.0,
+   "web_sql_injection": 0.0,
+   "web_xss": 0.0
+  },
+  "largest_weights": {
+   "bwd_avg_segment_size": -18.165430068969727,
+   "total_payload_bytes": 14.156588554382324,
+   "bytes_rate": -12.870353698730469,
+   "payload_bytes_variance": -10.319466590881348,
+   "fwd_packets_count": -10.237098693847656,
+   "bwd_payload_bytes_variance": 9.851916313171387,
+   "max_header_bytes": -8.708669662475586,
+   "bwd_bulk_state_count": -8.573495864868164,
+   "fwd_max_header_bytes": -8.55032730102539,
+   "fwd_total_payload_bytes": -8.216007232666016,
+   "syn_flag_counts": 8.169222831726074,
+   "fwd_bytes_rate": 8.079547882080078,
+   "fwd_min_header_bytes": 7.7427897453308105,
+   "total_header_bytes": 7.525920867919922,
+   "fin_flag_counts": 7.513765335083008
+  },
+  "n_iter": 555
+ }
+}

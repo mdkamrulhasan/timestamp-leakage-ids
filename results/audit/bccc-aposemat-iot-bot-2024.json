@@ -1,0 +1,556 @@
+{
+ "info": {
+  "label_col": "sample_classification",
+  "label_how": "config",
+  "dropped_rows": 0,
+  "flag_col": "binary_classification",
+  "label_vs_flag": {
+   "-": {
+    "0": 1226179,
+    "1": 0
+   },
+   "gagfyt": {
+    "0": 0,
+    "1": 179317
+   },
+   "mirai": {
+    "0": 0,
+    "1": 3894340
+   }
+  },
+  "time_col": "timestamp",
+  "time_how": "date string %Y-%m-%d %H:%M:%S.%f; 290 values without a date",
+  "time_implausible_rows": 0,
+  "time_unusable_rows": 295,
+  "time_unusable_by_file": {
+   "Benign_IoT23.csv": {
+    "unusable": 37,
+    "of": 1226179
+   },
+   "Bots_Gagfyt.csv": {
+    "unusable": 1,
+    "of": 179317
+   },
+   "Mirai_merged.csv": {
+    "unusable": 257,
+    "of": 3894340
+   }
+  },
+  "t1_cols": [
+   "timestamp"
+  ],
+  "excluded_cols": [
+   "binary_classification",
+   "dst_ip",
+   "dst_port",
+   "flow_id",
+   "row_in_file",
+   "sample_classification",
+   "source_file",
+   "src_ip",
+   "src_port",
+   "timestamp"
+  ]
+ },
+ "n_flows": 5299836,
+ "n_attack": 4073657,
+ "n_features": 286,
+ "thresholds": {
+  "t2_flows": 0.001,
+  "t3_rho": 0.9,
+  "t3_r2": 0.8,
+  "t4_auroc": 0.75,
+  "t5_gap": 0.05,
+  "oracle": 0.9
+ },
+ "T1": {
+  "columns": [
+   {
+    "column": "timestamp",
+    "numeric": false,
+    "spearman_with_time": null,
+    "caught_by_default_drop": true
+   }
+  ],
+  "missed_by_default_drop": [],
+  "flag": "present",
+  "time_col": "timestamp",
+  "time_parse": "date string %Y-%m-%d %H:%M:%S.%f; 290 values without a date"
+ },
+ "T2": {
+  "window": "capture period +/- 30 days (2018-11-20 17:00 .. 2019-10-20 18:28)",
+  "columns": {
+   "fwd_packets_iat_mean": {
+    "unit": "s",
+    "share_in_window": 0.74529,
+    "share_on_diagonal": 0.74533,
+    "clock_offset_h": 5.0,
+    "clock_offset_h_by_file": {
+     "Benign_IoT23.csv": 5.0,
+     "Bots_Gagfyt.csv": 4.0,
+     "Mirai_merged.csv": 5.0
+    }
+   },
+   "fwd_packets_iat_max": {
+    "unit": "s",
+    "share_in_window": 0.74529,
+    "share_on_diagonal": 0.74533,
+    "clock_offset_h": 5.0,
+    "clock_offset_h_by_file": {
+     "Benign_IoT23.csv": 5.0,
+     "Bots_Gagfyt.csv": 4.0,
+     "Mirai_merged.csv": 5.0
+    }
+   },
+   "fwd_packets_iat_min": {
+    "unit": "s",
+    "share_in_window": 0.74529,
+    "share_on_diagonal": 0.74533,
+    "clock_offset_h": 5.0,
+    "clock_offset_h_by_file": {
+     "Benign_IoT23.csv": 5.0,
+     "Bots_Gagfyt.csv": 4.0,
+     "Mirai_merged.csv": 5.0
+    }
+   },
+   "fwd_packets_iat_total": {
+    "unit": "s",
+    "share_in_window": 0.74529,
+    "share_on_diagonal": 0.74533,
+    "clock_offset_h": 5.0,
+    "clock_offset_h_by_file": {
+     "Benign_IoT23.csv": 5.0,
+     "Bots_Gagfyt.csv": 4.0,
+     "Mirai_merged.csv": 5.0
+    }
+   },
+   "fwd_packets_iat_median": {
+    "unit": "s",
+    "share_in_window": 0.74529,
+    "share_on_diagonal": 0.74533,
+    "clock_offset_h": 5.0,
+    "clock_offset_h_by_file": {
+     "Benign_IoT23.csv": 5.0,
+     "Bots_Gagfyt.csv": 4.0,
+     "Mirai_merged.csv": 5.0
+    }
+   },
+   "fwd_packets_iat_mode": {
+    "unit": "s",
+    "share_in_window": 0.74529,
+    "share_on_diagonal": 0.74533,
+    "clock_offset_h": 5.0,
+    "clock_offset_h_by_file": {
+     "Benign_IoT23.csv": 5.0,
+     "Bots_Gagfyt.csv": 4.0,
+     "Mirai_merged.csv": 5.0
+    }
+   },
+   "packets_iat_mean": {
+    "unit": "s",
+    "share_in_window": 0.7452,
+    "share_on_diagonal": 0.74523,
+    "clock_offset_h": 5.0,
+    "clock_offset_h_by_file": {
+     "Benign_IoT23.csv": 5.0,
+     "Bots_Gagfyt.csv": 4.0,
+     "Mirai_merged.csv": 5.0
+    }
+   },
+   "packet_iat_max": {
+    "unit": "s",
+    "share_in_window": 0.7452,
+    "share_on_diagonal": 0.74523,
+    "clock_offset_h": 5.0,
+    "clock_offset_h_by_file": {
+     "Benign_IoT23.csv": 5.0,
+     "Bots_Gagfyt.csv": 4.0,
+     "Mirai_merged.csv": 5.0
+    }
+   },
+   "packet_iat_min": {
+    "unit": "s",
+    "share_in_window": 0.7452,
+    "share_on_diagonal": 0.74523,
+    "clock_offset_h": 5.0,
+    "clock_offset_h_by_file": {
+     "Benign_IoT23.csv": 5.0,
+     "Bots_Gagfyt.csv": 4.0,
+     "Mirai_merged.csv": 5.0
+    }
+   },
+   "packet_iat_total": {
+    "unit": "s",
+    "share_in_window": 0.7452,
+    "share_on_diagonal": 0.74523,
+    "clock_offset_h": 5.0,
+    "clock_offset_h_by_file": {
+     "Benign_IoT23.csv": 5.0,
+     "Bots_Gagfyt.csv": 4.0,
+     "Mirai_merged.csv": 5.0
+    }
+   },
+   "packets_iat_median": {
+    "unit": "s",
+    "share_in_window": 0.7452,
+    "share_on_diagonal": 0.74523,
+    "clock_offset_h": 5.0,
+    "clock_offset_h_by_file": {
+     "Benign_IoT23.csv": 5.0,
+     "Bots_Gagfyt.csv": 4.0,
+     "Mirai_merged.csv": 5.0
+    }
+   },
+   "packets_iat_mode": {
+    "unit": "s",
+    "share_in_window": 0.7452,
+    "share_on_diagonal": 0.74523,
+    "clock_offset_h": 5.0,
+    "clock_offset_h_by_file": {
+     "Benign_IoT23.csv": 5.0,
+     "Bots_Gagfyt.csv": 4.0,
+     "Mirai_merged.csv": 5.0
+    }
+   },
+   "bwd_packets_iat_mean": {
+    "unit": "s",
+    "share_in_window": 0.00019,
+    "share_on_diagonal": 0.00019,
+    "clock_offset_h": 5.0
+   },
+   "bwd_packets_iat_max": {
+    "unit": "s",
+    "share_in_window": 0.00019,
+    "share_on_diagonal": 0.00019,
+    "clock_offset_h": 5.0
+   },
+   "bwd_packets_iat_min": {
+    "unit": "s",
+    "share_in_window": 0.00019,
+    "share_on_diagonal": 0.00019,
+    "clock_offset_h": 5.0
+   },
+   "bwd_packets_iat_total": {
+    "unit": "s",
+    "share_in_window": 0.00019,
+    "share_on_diagonal": 0.00019,
+    "clock_offset_h": 5.0
+   },
+   "bwd_packets_iat_median": {
+    "unit": "s",
+    "share_in_window": 0.00019,
+    "share_on_diagonal": 0.00019,
+    "clock_offset_h": 5.0
+   },
+   "bwd_packets_iat_mode": {
+    "unit": "s",
+    "share_in_window": 0.00019,
+    "share_on_diagonal": 0.00019,
+    "clock_offset_h": 5.0
+   }
+  },
+  "n_columns_in_window": 18,
+  "n_suspect_columns": 12,
+  "suspects": [
+   "packets_iat_mean",
+   "packet_iat_max",
+   "packet_iat_min",
+   "packet_iat_total",
+   "packets_iat_median",
+   "packets_iat_mode",
+   "fwd_packets_iat_mean",
+   "fwd_packets_iat_max",
+   "fwd_packets_iat_min",
+   "fwd_packets_iat_total",
+   "fwd_packets_iat_median",
+   "fwd_packets_iat_mode"
+  ],
+  "flows_with_epoch_value": 0.74538,
+  "flows_on_diagonal": 0.74542,
+  "flows_on_diagonal_benign": 0.89519,
+  "flows_on_diagonal_attack": 0.70034,
+  "flag": "LEAK",
+  "strength": {
+   "(a) suspect columns only, raw": {
+    "auroc": 0.7565,
+    "tpr_1pct": 0.4259,
+    "n_test": 200000,
+    "attack_test": 100000
+   },
+   "(b) suspect columns only, epoch -> 0": {
+    "auroc": 0.685,
+    "tpr_1pct": 0.296,
+    "n_test": 200000,
+    "attack_test": 100000
+   },
+   "(c) all features, raw": {
+    "auroc": 1.0,
+    "tpr_1pct": 0.9999,
+    "n_test": 200000,
+    "attack_test": 100000
+   },
+   "(d) all features, epoch -> 0": {
+    "auroc": 1.0,
+    "tpr_1pct": 0.9999,
+    "n_test": 200000,
+    "attack_test": 100000
+   }
+  }
+ },
+ "T3": {
+  "top_rho_benign": {
+   "packet_iat_total": 0.9926,
+   "packet_iat_min": 0.9926,
+   "packets_iat_mode": 0.9926,
+   "packets_iat_median": 0.9926,
+   "packets_iat_mean": 0.9926,
+   "packet_iat_max": 0.9926,
+   "fwd_packets_iat_total": 0.9926,
+   "fwd_packets_iat_min": 0.9926,
+   "fwd_packets_iat_mode": 0.9926,
+   "fwd_packets_iat_median": 0.9926
+  },
+  "max_abs_rho": 0.9926,
+  "monotone_columns": [
+   "packet_iat_total",
+   "packet_iat_min",
+   "packets_iat_mode",
+   "packets_iat_median",
+   "packets_iat_mean",
+   "packet_iat_max",
+   "fwd_packets_iat_total",
+   "fwd_packets_iat_min",
+   "fwd_packets_iat_mode",
+   "fwd_packets_iat_median"
+  ],
+  "r2_benign_time": {
+   "r2_benign_time": 0.9642,
+   "mae_hours": 1.37,
+   "span_hours": 5526.4,
+   "n": 100000,
+   "top_features": {
+    "fwd_packets_iat_median": 0.996,
+    "rst_flag_percentage_in_total": 0.003,
+    "fwd_init_win_bytes": 0.0,
+    "fwd_packets_iat_mean": 0.0,
+    "std_packets_delta_time": 0.0
+   }
+  },
+  "r2_benign_time_without_t2": {
+   "r2_benign_time": 0.9607,
+   "mae_hours": 2.1,
+   "span_hours": 5526.4,
+   "n": 100000,
+   "top_features": {
+    "total_header_bytes": 0.589,
+    "fwd_init_win_bytes": 0.406,
+    "cov_packets_delta_time": 0.003,
+    "bwd_packets_iat_min": 0.002,
+    "variance_packets_delta_time": 0.0
+   }
+  },
+  "file_order_rho": 0.1078,
+  "flag": "LEAK"
+ },
+ "T4": {
+  "schedule": [
+   {
+    "label": "-",
+    "count": 1226142,
+    "start": "2018-07-21 05:33",
+    "end": "2019-03-08 20:25",
+    "span_h": 5534.87,
+    "windows_gap30min": 22
+   },
+   {
+    "label": "gagfyt",
+    "count": 179316,
+    "start": "2019-09-19 20:46",
+    "end": "2019-09-20 18:28",
+    "span_h": 21.7,
+    "windows_gap30min": 2
+   },
+   {
+    "label": "mirai",
+    "count": 3894083,
+    "start": "2018-12-21 23:07",
+    "end": "2019-03-09 07:24",
+    "span_h": 1856.27,
+    "windows_gap30min": 6
+   }
+  ],
+  "window_min": 5,
+  "attack_bins": 409,
+  "benign_in_windows": 0.8419,
+  "in_window_auroc": {
+   "auroc": 0.9992,
+   "tpr_1pct": 0.9971,
+   "n_test": 200000,
+   "attack_test": 103095
+  },
+  "in_window_auroc_hour_matched": {
+   "auroc": 0.9687,
+   "tpr_1pct": 0.8856,
+   "n_test": 26166,
+   "attack_test": 13083
+  },
+  "flag": "risk"
+ },
+ "T5": {
+  "as released": {
+   "random": {
+    "auroc": 1.0,
+    "tpr_1pct": 1.0,
+    "n_test": 200000,
+    "attack_test": 100000
+   },
+   "blocked_1min": {
+    "auroc": 1.0,
+    "tpr_1pct": 1.0,
+    "n_test": 205339,
+    "attack_test": 103690,
+    "blocks": 3812
+   },
+   "blocked_10min": {
+    "auroc": 1.0,
+    "tpr_1pct": 1.0,
+    "n_test": 185824,
+    "attack_test": 89976,
+    "blocks": 455
+   },
+   "blocked_60min": {
+    "auroc": 0.6177,
+    "tpr_1pct": 0.2744,
+    "n_test": 341792,
+    "attack_test": 158693,
+    "blocks": 92
+   },
+   "gap_1min": {
+    "auroc": 0.0,
+    "tpr_1pct": 0.0
+   },
+   "gap_10min": {
+    "auroc": 0.0,
+    "tpr_1pct": 0.0
+   },
+   "gap_60min": {
+    "auroc": 0.3823,
+    "tpr_1pct": 0.7256
+   }
+  },
+  "epoch -> 0": {
+   "random": {
+    "auroc": 1.0,
+    "tpr_1pct": 1.0,
+    "n_test": 200000,
+    "attack_test": 100000
+   },
+   "blocked_1min": {
+    "auroc": 1.0,
+    "tpr_1pct": 1.0,
+    "n_test": 205339,
+    "attack_test": 103690,
+    "blocks": 3812
+   },
+   "blocked_10min": {
+    "auroc": 1.0,
+    "tpr_1pct": 1.0,
+    "n_test": 185824,
+    "attack_test": 89976,
+    "blocks": 455
+   },
+   "blocked_60min": {
+    "auroc": 0.5638,
+    "tpr_1pct": 0.1525,
+    "n_test": 341792,
+    "attack_test": 158693,
+    "blocks": 92
+   },
+   "gap_1min": {
+    "auroc": 0.0,
+    "tpr_1pct": 0.0
+   },
+   "gap_10min": {
+    "auroc": 0.0,
+    "tpr_1pct": 0.0
+   },
+   "gap_60min": {
+    "auroc": 0.4362,
+    "tpr_1pct": 0.8475
+   }
+  },
+  "flag": "low"
+ },
+ "oracle": {
+  "random_split": {
+   "auroc": 0.7559,
+   "tpr_1pct": 0.4285,
+   "n_test": 200000,
+   "attack_test": 100000
+  },
+  "hour_of_day_only": {
+   "auroc": 0.6705,
+   "tpr_1pct": 0.1648,
+   "n_test": 200000,
+   "attack_test": 100000
+  },
+  "blocked_10min": {
+   "auroc": 0.6519,
+   "tpr_1pct": 0.2198,
+   "n_test": 185824,
+   "attack_test": 89976
+  },
+  "per_label": {
+   "mirai": {
+    "n": 3894083,
+    "auroc": 0.7332,
+    "tpr_1pct": 0.4018
+   },
+   "gagfyt": {
+    "n": 179316,
+    "auroc": 1.0,
+    "tpr_1pct": 1.0
+   }
+  },
+  "flag": "weak"
+ },
+ "timing_s": {
+  "T1": 5.1,
+  "T2": 43.0,
+  "T3": 6.3,
+  "T4": 7.8,
+  "T5": 64.4,
+  "oracle": 4.3
+ },
+ "meta": {
+  "files": {
+   "/path/to/project/data/BCCC-Aposemat-IoT-BoT-2024/Benign_IoT23.csv": {
+    "rows": 24528833,
+    "sampled": 1226179,
+    "bytes": 35079748307
+   },
+   "/path/to/project/data/BCCC-Aposemat-IoT-BoT-2024/Bots_Gagfyt.csv": {
+    "rows": 3578485,
+    "sampled": 179317,
+    "bytes": 5372520582
+   },
+   "/path/to/project/data/BCCC-Aposemat-IoT-BoT-2024/Mirai_merged.zip::Mirai_merged.csv": {
+    "rows": 77900179,
+    "sampled": 3894340,
+    "bytes": 111447628325
+   }
+  },
+  "warnings": [],
+  "sample_frac": 0.05,
+  "seed": 0,
+  "sample_seconds": 809.4
+ },
+ "spec": {
+  "display": "Aposemat IoT-Bot-2024 (BCCC)",
+  "meter": "NTLFlowLyzer",
+  "paths": [
+   "BCCC-Aposemat-IoT-BoT-2024",
+   "?Benign_IoT23.csv"
+  ]
+ }
+}

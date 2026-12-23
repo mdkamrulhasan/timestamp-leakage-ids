@@ -1,0 +1,544 @@
+{
+ "n_flows": 118280,
+ "n_attack": 6393,
+ "n_features": 47,
+ "suspects_zeroed": [],
+ "view": "as released (no T2 suspect columns)",
+ "windows": [
+  {
+   "start": "2015-01-22 11:50",
+   "end": "2015-01-22 13:50",
+   "min": 120,
+   "n_attack": 872,
+   "label": "fuzzers",
+   "labels": 9,
+   "n_benign": 8836
+  },
+  {
+   "start": "2015-02-18 00:20",
+   "end": "2015-02-18 12:30",
+   "min": 730,
+   "n_attack": 5521,
+   "label": "exploits",
+   "labels": 9,
+   "n_benign": 55939
+  }
+ ],
+ "n_windows": 2,
+ "benign_in_windows": 0.5789,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "max_rows": 200000,
+ "A_fixed": {
+  "benign_in_windows": 0.5789,
+  "n_benign_in": 64775,
+  "n_benign_out": 47112,
+  "a_all": {
+   "auroc_mean": 0.5806,
+   "auroc_min": 0.5788,
+   "auroc_max": 0.5835,
+   "runs": 3,
+   "n_pos": 64775,
+   "n_neg": 47112
+  },
+  "b_hour_matched": {
+   "auroc_mean": 0.7505,
+   "auroc_min": 0.7494,
+   "auroc_max": 0.7518,
+   "runs": 3,
+   "n_pos": 2682,
+   "n_neg": 2682
+  },
+  "c_adjacent_hour_matched": {
+   "auroc_mean": 0.7028,
+   "auroc_min": 0.6977,
+   "auroc_max": 0.7071,
+   "runs": 3,
+   "n_pos": 820,
+   "n_neg": 820
+  },
+  "placebo_hour_matched": {
+   "auroc_mean": 0.725,
+   "auroc_min": 0.6456,
+   "auroc_max": 0.7994,
+   "runs": 8,
+   "n_pos": 2137,
+   "n_neg": 2137,
+   "skipped": "1 of 9: fewer than 200 flows on one side"
+  },
+  "specific_to_windows": 0.0255,
+  "top_features_hour_matched": {
+   "num_pkts_256_to_512_bytes": 0.538,
+   "dst_to_src_iat_avg": 0.462,
+   "src_to_dst_iat_max": 0.463,
+   "l7_proto": 0.534,
+   "src_to_dst_avg_throughput": 0.534
+  }
+ },
+ "B": {
+  "random": {
+   "summary": [
+    {
+     "model": "gbdt",
+     "fpr_val": 0.01,
+     "fpr_out": 0.00729,
+     "fpr_in": 0.01132,
+     "fpr_out_same_hours": 0.00903,
+     "ratio": 1.61837,
+     "ratio_lo": 1.36188,
+     "ratio_hi": 1.94025,
+     "tpr": 0.9999,
+     "n_test_benign_in": 32420.66667,
+     "n_test_benign_out": 23523.0
+    },
+    {
+     "model": "iforest_benign_only",
+     "fpr_val": 0.01,
+     "fpr_out": 0.0093,
+     "fpr_in": 0.0117,
+     "fpr_out_same_hours": 0.00808,
+     "ratio": 1.2601,
+     "ratio_lo": 1.0613,
+     "ratio_hi": 1.49654,
+     "tpr": 0.00615,
+     "n_test_benign_in": 32420.66667,
+     "n_test_benign_out": 23523.0
+    }
+   ],
+   "per_seed": [
+    {
+     "model": "gbdt",
+     "seed": 0,
+     "fpr_val": 0.01,
+     "fpr_out": 0.00668,
+     "fpr_in": 0.01128,
+     "fpr_out_same_hours": 0.01045,
+     "ratio": 1.68979,
+     "ratio_lo": 1.41919,
+     "ratio_hi": 2.03545,
+     "tpr": 0.99969,
+     "n_test_benign_in": 32434,
+     "n_test_benign_out": 23510
+    },
+    {
+     "model": "iforest_benign_only",
+     "seed": 0,
+     "fpr_val": 0.01,
+     "fpr_out": 0.00842,
+     "fpr_in": 0.01085,
+     "fpr_out_same_hours": 0.00766,
+     "ratio": 1.28863,
+     "ratio_lo": 1.08571,
+     "ratio_hi": 1.54927,
+     "tpr": 0.00469,
+     "n_test_benign_in": 32434,
+     "n_test_benign_out": 23510
+    },
+    {
+     "model": "gbdt",
+     "seed": 1,
+     "fpr_val": 0.01,
+     "fpr_out": 0.00937,
+     "fpr_in": 0.01128,
+     "fpr_out_same_hours": 0.01098,
+     "ratio": 1.20364,
+     "ratio_lo": 1.0184,
+     "ratio_hi": 1.43052,
+     "tpr": 1.0,
+     "n_test_benign_in": 32459,
+     "n_test_benign_out": 23484
+    },
+    {
+     "model": "iforest_benign_only",
+     "seed": 1,
+     "fpr_val": 0.01,
+     "fpr_out": 0.01013,
+     "fpr_in": 0.01257,
+     "fpr_out_same_hours": 0.00952,
+     "ratio": 1.24028,
+     "ratio_lo": 1.05803,
+     "ratio_hi": 1.46283,
+     "tpr": 0.00907,
+     "n_test_benign_in": 32459,
+     "n_test_benign_out": 23484
+    },
+    {
+     "model": "gbdt",
+     "seed": 2,
+     "fpr_val": 0.01,
+     "fpr_out": 0.00581,
+     "fpr_in": 0.0114,
+     "fpr_out_same_hours": 0.00566,
+     "ratio": 1.96168,
+     "ratio_lo": 1.64805,
+     "ratio_hi": 2.35477,
+     "tpr": 1.0,
+     "n_test_benign_in": 32369,
+     "n_test_benign_out": 23575
+    },
+    {
+     "model": "iforest_benign_only",
+     "seed": 2,
+     "fpr_val": 0.01,
+     "fpr_out": 0.00933,
+     "fpr_in": 0.01168,
+     "fpr_out_same_hours": 0.00707,
+     "ratio": 1.25139,
+     "ratio_lo": 1.04015,
+     "ratio_hi": 1.47751,
+     "tpr": 0.00469,
+     "n_test_benign_in": 32369,
+     "n_test_benign_out": 23575
+    }
+   ],
+   "per_window": [
+    {
+     "model": "gbdt",
+     "window": 0,
+     "start": "2015-01-22 11:50",
+     "end": "2015-01-22 13:50",
+     "label": "fuzzers",
+     "n_benign_test": 13126,
+     "fpr": 0.01227,
+     "ci_lo": 0.01052,
+     "ci_hi": 0.0143
+    },
+    {
+     "model": "gbdt",
+     "window": 1,
+     "start": "2015-02-18 00:20",
+     "end": "2015-02-18 12:30",
+     "label": "exploits",
+     "n_benign_test": 84136,
+     "fpr": 0.01117,
+     "ci_lo": 0.01048,
+     "ci_hi": 0.01191
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 0,
+     "start": "2015-01-22 11:50",
+     "end": "2015-01-22 13:50",
+     "label": "fuzzers",
+     "n_benign_test": 13126,
+     "fpr": 0.0144,
+     "ci_lo": 0.0125,
+     "ci_hi": 0.01658
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 1,
+     "start": "2015-02-18 00:20",
+     "end": "2015-02-18 12:30",
+     "label": "exploits",
+     "n_benign_test": 84136,
+     "fpr": 0.01128,
+     "ci_lo": 0.01059,
+     "ci_hi": 0.01202
+    }
+   ],
+   "seeds": 3
+  },
+  "blocked60min": {
+   "summary": [
+    {
+     "model": "gbdt",
+     "fpr_val": 0.01,
+     "fpr_out": 0.00774,
+     "fpr_in": 0.01242,
+     "fpr_out_same_hours": 0.0097,
+     "ratio": 1.62642,
+     "ratio_lo": 1.35949,
+     "ratio_hi": 2.00613,
+     "tpr": 1.0,
+     "n_test_benign_in": 33882.33333,
+     "n_test_benign_out": 21006.0
+    },
+    {
+     "model": "iforest_benign_only",
+     "fpr_val": 0.01,
+     "fpr_out": 0.00829,
+     "fpr_in": 0.01139,
+     "fpr_out_same_hours": 0.00801,
+     "ratio": 1.39365,
+     "ratio_lo": 1.17155,
+     "ratio_hi": 1.68349,
+     "tpr": 0.00571,
+     "n_test_benign_in": 33882.33333,
+     "n_test_benign_out": 21006.0
+    }
+   ],
+   "per_seed": [
+    {
+     "model": "gbdt",
+     "seed": 0,
+     "fpr_val": 0.01,
+     "fpr_out": 0.00676,
+     "fpr_in": 0.01425,
+     "fpr_out_same_hours": 0.00732,
+     "ratio": 2.10871,
+     "ratio_lo": 1.70572,
+     "ratio_hi": 2.74955,
+     "tpr": 1.0,
+     "n_test_benign_in": 32077,
+     "n_test_benign_out": 13617
+    },
+    {
+     "model": "iforest_benign_only",
+     "seed": 0,
+     "fpr_val": 0.01,
+     "fpr_out": 0.00984,
+     "fpr_in": 0.01284,
+     "fpr_out_same_hours": 0.01098,
+     "ratio": 1.30521,
+     "ratio_lo": 1.09709,
+     "ratio_hi": 1.61107,
+     "tpr": 0.00566,
+     "n_test_benign_in": 32077,
+     "n_test_benign_out": 13617
+    },
+    {
+     "model": "gbdt",
+     "seed": 1,
+     "fpr_val": 0.01,
+     "fpr_out": 0.00881,
+     "fpr_in": 0.01378,
+     "fpr_out_same_hours": 0.00947,
+     "ratio": 1.56394,
+     "ratio_lo": 1.36795,
+     "ratio_hi": 1.8077,
+     "tpr": 1.0,
+     "n_test_benign_in": 37313,
+     "n_test_benign_out": 24977
+    },
+    {
+     "model": "iforest_benign_only",
+     "seed": 1,
+     "fpr_val": 0.01,
+     "fpr_out": 0.00657,
+     "fpr_in": 0.01045,
+     "fpr_out_same_hours": 0.00666,
+     "ratio": 1.59185,
+     "ratio_lo": 1.32092,
+     "ratio_hi": 1.90432,
+     "tpr": 0.00677,
+     "n_test_benign_in": 37313,
+     "n_test_benign_out": 24977
+    },
+    {
+     "model": "gbdt",
+     "seed": 2,
+     "fpr_val": 0.01,
+     "fpr_out": 0.00766,
+     "fpr_in": 0.00924,
+     "fpr_out_same_hours": 0.01231,
+     "ratio": 1.20661,
+     "ratio_lo": 1.00481,
+     "ratio_hi": 1.46113,
+     "tpr": 1.0,
+     "n_test_benign_in": 32257,
+     "n_test_benign_out": 24424
+    },
+    {
+     "model": "iforest_benign_only",
+     "seed": 2,
+     "fpr_val": 0.01,
+     "fpr_out": 0.00848,
+     "fpr_in": 0.01088,
+     "fpr_out_same_hours": 0.0064,
+     "ratio": 1.2839,
+     "ratio_lo": 1.09664,
+     "ratio_hi": 1.53509,
+     "tpr": 0.0047,
+     "n_test_benign_in": 32257,
+     "n_test_benign_out": 24424
+    }
+   ],
+   "per_window": [
+    {
+     "model": "gbdt",
+     "window": 0,
+     "start": "2015-01-22 11:50",
+     "end": "2015-01-22 13:50",
+     "label": "fuzzers",
+     "n_benign_test": 13217,
+     "fpr": 0.01347,
+     "ci_lo": 0.01164,
+     "ci_hi": 0.01558
+    },
+    {
+     "model": "gbdt",
+     "window": 1,
+     "start": "2015-02-18 00:20",
+     "end": "2015-02-18 12:30",
+     "label": "exploits",
+     "n_benign_test": 88430,
+     "fpr": 0.01234,
+     "ci_lo": 0.01163,
+     "ci_hi": 0.01309
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 0,
+     "start": "2015-01-22 11:50",
+     "end": "2015-01-22 13:50",
+     "label": "fuzzers",
+     "n_benign_test": 13217,
+     "fpr": 0.01369,
+     "ci_lo": 0.01185,
+     "ci_hi": 0.01582
+    },
+    {
+     "model": "iforest_benign_only",
+     "window": 1,
+     "start": "2015-02-18 00:20",
+     "end": "2015-02-18 12:30",
+     "label": "exploits",
+     "n_benign_test": 88430,
+     "fpr": 0.01099,
+     "ci_lo": 0.01033,
+     "ci_hi": 0.0117
+    }
+   ],
+   "seeds": 3
+  }
+ },
+ "C": {
+  "blocked60min": {
+   "summary": [
+    {
+     "arm": "IN",
+     "n_benign_train": 20683.3333,
+     "n_attack_train": 3039.0,
+     "auroc_all": 1.0,
+     "auroc_vs_in": 1.0,
+     "auroc_vs_out": 1.0,
+     "tpr_at_val_thr": 0.9999,
+     "fpr_in": 0.0119,
+     "fpr_out": 0.0077,
+     "n_test_benign_in": 33882.3333,
+     "n_test_benign_out": 21006.0,
+     "n_test_attack": 3354.0,
+     "auroc_all_sd": 0.0,
+     "tpr_at_val_thr_sd": 0.0002,
+     "fpr_in_sd": 0.0014,
+     "fpr_out_sd": 0.0019
+    },
+    {
+     "arm": "MIX",
+     "n_benign_train": 20683.3333,
+     "n_attack_train": 3039.0,
+     "auroc_all": 1.0,
+     "auroc_vs_in": 1.0,
+     "auroc_vs_out": 1.0,
+     "tpr_at_val_thr": 0.9999,
+     "fpr_in": 0.0138,
+     "fpr_out": 0.0067,
+     "n_test_benign_in": 33882.3333,
+     "n_test_benign_out": 21006.0,
+     "n_test_attack": 3354.0,
+     "auroc_all_sd": 0.0,
+     "tpr_at_val_thr_sd": 0.0002,
+     "fpr_in_sd": 0.0034,
+     "fpr_out_sd": 0.001
+    },
+    {
+     "arm": "OUT",
+     "n_benign_train": 20683.3333,
+     "n_attack_train": 3039.0,
+     "auroc_all": 0.9999,
+     "auroc_vs_in": 0.9999,
+     "auroc_vs_out": 1.0,
+     "tpr_at_val_thr": 0.9999,
+     "fpr_in": 0.0189,
+     "fpr_out": 0.0007,
+     "n_test_benign_in": 33882.3333,
+     "n_test_benign_out": 21006.0,
+     "n_test_attack": 3354.0,
+     "auroc_all_sd": 0.0,
+     "tpr_at_val_thr_sd": 0.0002,
+     "fpr_in_sd": 0.0065,
+     "fpr_out_sd": 0.0011
+    }
+   ],
+   "seeds": 3
+  },
+  "random": {
+   "summary": [
+    {
+     "arm": "IN",
+     "n_benign_train": 18896.3333,
+     "n_attack_train": 3196.6667,
+     "auroc_all": 1.0,
+     "auroc_vs_in": 1.0,
+     "auroc_vs_out": 1.0,
+     "tpr_at_val_thr": 0.9999,
+     "fpr_in": 0.0105,
+     "fpr_out": 0.0079,
+     "n_test_benign_in": 32420.6667,
+     "n_test_benign_out": 23523.0,
+     "n_test_attack": 3196.3333,
+     "auroc_all_sd": 0.0,
+     "tpr_at_val_thr_sd": 0.0002,
+     "fpr_in_sd": 0.0003,
+     "fpr_out_sd": 0.0015
+    },
+    {
+     "arm": "MIX",
+     "n_benign_train": 18896.3333,
+     "n_attack_train": 3196.6667,
+     "auroc_all": 1.0,
+     "auroc_vs_in": 1.0,
+     "auroc_vs_out": 1.0,
+     "tpr_at_val_thr": 0.9999,
+     "fpr_in": 0.0121,
+     "fpr_out": 0.0068,
+     "n_test_benign_in": 32420.6667,
+     "n_test_benign_out": 23523.0,
+     "n_test_attack": 3196.3333,
+     "auroc_all_sd": 0.0,
+     "tpr_at_val_thr_sd": 0.0002,
+     "fpr_in_sd": 0.0019,
+     "fpr_out_sd": 0.0011
+    },
+    {
+     "arm": "OUT",
+     "n_benign_train": 18896.3333,
+     "n_attack_train": 3196.6667,
+     "auroc_all": 0.9999,
+     "auroc_vs_in": 0.9999,
+     "auroc_vs_out": 1.0,
+     "tpr_at_val_thr": 0.9998,
+     "fpr_in": 0.0029,
+     "fpr_out": 0.0001,
+     "n_test_benign_in": 32420.6667,
+     "n_test_benign_out": 23523.0,
+     "n_test_attack": 3196.3333,
+     "auroc_all_sd": 0.0,
+     "tpr_at_val_thr_sd": 0.0004,
+     "fpr_in_sd": 0.0041,
+     "fpr_out_sd": 0.0001
+    }
+   ],
+   "seeds": 3
+  }
+ },
+ "timing_s": {
+  "prep": 0.1,
+  "A": 19.6,
+  "B": 23.9,
+  "C": 18.7
+ },
+ "spec": {
+  "display": "NF-UNSW-NB15-v3 (NetFlow v3)",
+  "meter": "nProbe (NetFlow v3)"
+ },
+ "sample": {
+  "frac": 0.05,
+  "seed": 0,
+  "keep_attacks": false
+ }
+}

@@ -1,0 +1,158 @@
+{
+  "n_test": 413975,
+  "n_benign": 400000,
+  "n_attack": 13975,
+  "auroc": 0.9903233041144902,
+  "pr_auc": 0.8360881044211157,
+  "n_unseen": 4709,
+  "n_known": 9266,
+  "auroc_unseen": 0.9880455932788278,
+  "pr_auc_unseen": 0.7182539028799169,
+  "fpr_test@0.01": 0.009635,
+  "tpr@0.01": 0.9522003577817532,
+  "macro_f1@0.01": 0.9245455429801341,
+  "tpr_unseen@0.01": 0.9766404756848588,
+  "tpr_known@0.01": 0.9397798402762789,
+  "fpr_test@0.001": 0.0008678042000000001,
+  "tpr@0.001": 0.004843185688729876,
+  "macro_f1@0.001": 0.495943043723408,
+  "tpr_unseen@0.001": 0.004459545551072415,
+  "tpr_known@0.001": 0.005038152385063675,
+  "threshold_rule": "val-benign quantile, randomized ties (exact target FPR on validation)",
+  "by_label": {
+    "apache - mhddos": {
+      "n": 896,
+      "flag@0.01": 0.9665178571428571,
+      "flag@0.001": 0.0
+    },
+    "benign": {
+      "n": 400000,
+      "flag@0.01": 0.009635,
+      "flag@0.001": 0.0008678042000000001
+    },
+    "bot - mhddos": {
+      "n": 459,
+      "flag@0.01": 0.9368191721132898,
+      "flag@0.001": 0.002178649237472767
+    },
+    "cfb - mhddos": {
+      "n": 8,
+      "flag@0.01": 0.125,
+      "flag@0.001": 0.0
+    },
+    "cfbuam - mhddos": {
+      "n": 584,
+      "flag@0.01": 0.9931506849315068,
+      "flag@0.001": 0.0
+    },
+    "cookie - mhddos": {
+      "n": 486,
+      "flag@0.01": 0.9711934156378601,
+      "flag@0.001": 0.00823045267489712
+    },
+    "dgb - mhddos": {
+      "n": 68,
+      "flag@0.01": 0.9264705882352942,
+      "flag@0.001": 0.0
+    },
+    "downloader - mhddos": {
+      "n": 84,
+      "flag@0.01": 0.8095238095238095,
+      "flag@0.001": 0.023809523809523808
+    },
+    "even - mhddos": {
+      "n": 820,
+      "flag@0.01": 0.974390243902439,
+      "flag@0.001": 0.0012195121951219512
+    },
+    "fragmented / malformed packets hping3": {
+      "n": 711,
+      "flag@0.01": 0.8832630098452883,
+      "flag@0.001": 0.0
+    },
+    "get flood - mhddos": {
+      "n": 65,
+      "flag@0.01": 0.5076923076923077,
+      "flag@0.001": 0.0
+    },
+    "get flood - wrk": {
+      "n": 12,
+      "flag@0.01": 0.3333333333333333,
+      "flag@0.001": 0.0
+    },
+    "head - mhddos": {
+      "n": 63,
+      "flag@0.01": 0.8571428571428571,
+      "flag@0.001": 0.0
+    },
+    "killer - mhddos": {
+      "n": 613,
+      "flag@0.01": 0.9282218597063622,
+      "flag@0.001": 0.0
+    },
+    "post flood - mhddos": {
+      "n": 447,
+      "flag@0.01": 0.9910514541387024,
+      "flag@0.001": 0.0022371364653243847
+    },
+    "rhex - mhddos": {
+      "n": 357,
+      "flag@0.01": 0.957983193277311,
+      "flag@0.001": 0.0028011204481792717
+    },
+    "slowloris (slow headers) - slowhttptest": {
+      "n": 4709,
+      "flag@0.01": 0.9766404756848588,
+      "flag@0.001": 0.004459545551072415
+    },
+    "slowloris-type-2": {
+      "n": 785,
+      "flag@0.01": 0.9859872611464968,
+      "flag@0.001": 0.0
+    },
+    "slowloris-type-3": {
+      "n": 880,
+      "flag@0.01": 0.9772727272727273,
+      "flag@0.001": 0.0022727272727272726
+    },
+    "slowloris-type-4": {
+      "n": 174,
+      "flag@0.01": 0.9827586206896551,
+      "flag@0.001": 0.0
+    },
+    "spoofed-source syn - hping3": {
+      "n": 370,
+      "flag@0.01": 0.6945945945945946,
+      "flag@0.001": 0.0
+    },
+    "stress - mhddos": {
+      "n": 160,
+      "flag@0.01": 0.85625,
+      "flag@0.001": 0.01875
+    },
+    "syn flood - hping3": {
+      "n": 988,
+      "flag@0.01": 0.9473684210526315,
+      "flag@0.001": 0.032068340080971675
+    },
+    "tor - mhddos": {
+      "n": 236,
+      "flag@0.01": 0.9364406779661016,
+      "flag@0.001": 0.0
+    }
+  },
+  "dataset": "bccc-cpacket-ids-2026-grid-leaky",
+  "protocol": "family",
+  "fold": "slowhttptest",
+  "model": "logreg",
+  "feature_set": "raw",
+  "transform": "default",
+  "base_model": "logreg",
+  "epochs_run": null,
+  "seed": 0,
+  "n_train": 233358,
+  "n_features": 320,
+  "device": "cpu",
+  "fit_seconds": 18.4,
+  "score_us_per_flow": 2.806
+}

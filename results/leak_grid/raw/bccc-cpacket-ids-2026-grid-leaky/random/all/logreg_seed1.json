@@ -1,0 +1,150 @@
+{
+  "n_test": 410208,
+  "n_benign": 400000,
+  "n_attack": 10208,
+  "auroc": 0.9909681205916928,
+  "pr_auc": 0.7834243655967894,
+  "fpr_test@0.01": 0.00941,
+  "tpr@0.01": 0.9398510971786834,
+  "macro_f1@0.01": 0.9043648743572134,
+  "fpr_test@0.001": 0.000835,
+  "tpr@0.001": 0.0018612852664576802,
+  "macro_f1@0.001": 0.49530223003029383,
+  "threshold_rule": "val-benign quantile, randomized ties (exact target FPR on validation)",
+  "by_label": {
+    "apache - mhddos": {
+      "n": 880,
+      "flag@0.01": 0.9522727272727273,
+      "flag@0.001": 0.0
+    },
+    "benign": {
+      "n": 400000,
+      "flag@0.01": 0.00941,
+      "flag@0.001": 0.000835
+    },
+    "bot - mhddos": {
+      "n": 452,
+      "flag@0.01": 0.9446902654867256,
+      "flag@0.001": 0.008849557522123894
+    },
+    "cfb - mhddos": {
+      "n": 8,
+      "flag@0.01": 0.375,
+      "flag@0.001": 0.0
+    },
+    "cfbuam - mhddos": {
+      "n": 622,
+      "flag@0.01": 0.9935691318327974,
+      "flag@0.001": 0.0
+    },
+    "cookie - mhddos": {
+      "n": 471,
+      "flag@0.01": 0.9554140127388535,
+      "flag@0.001": 0.0
+    },
+    "dgb - mhddos": {
+      "n": 72,
+      "flag@0.01": 0.9027777777777778,
+      "flag@0.001": 0.0
+    },
+    "downloader - mhddos": {
+      "n": 80,
+      "flag@0.01": 0.725,
+      "flag@0.001": 0.0375
+    },
+    "even - mhddos": {
+      "n": 825,
+      "flag@0.01": 0.9781818181818182,
+      "flag@0.001": 0.0024242424242424242
+    },
+    "fragmented / malformed packets hping3": {
+      "n": 711,
+      "flag@0.01": 0.8748241912798875,
+      "flag@0.001": 0.0
+    },
+    "get flood - mhddos": {
+      "n": 69,
+      "flag@0.01": 0.5217391304347826,
+      "flag@0.001": 0.0
+    },
+    "get flood - wrk": {
+      "n": 12,
+      "flag@0.01": 0.5833333333333334,
+      "flag@0.001": 0.0
+    },
+    "head - mhddos": {
+      "n": 69,
+      "flag@0.01": 0.9565217391304348,
+      "flag@0.001": 0.0
+    },
+    "killer - mhddos": {
+      "n": 602,
+      "flag@0.01": 0.9368770764119602,
+      "flag@0.001": 0.0
+    },
+    "post flood - mhddos": {
+      "n": 446,
+      "flag@0.01": 0.968609865470852,
+      "flag@0.001": 0.002242152466367713
+    },
+    "rhex - mhddos": {
+      "n": 352,
+      "flag@0.01": 0.96875,
+      "flag@0.001": 0.002840909090909091
+    },
+    "slowloris (slow headers) - slowhttptest": {
+      "n": 942,
+      "flag@0.01": 0.9808917197452229,
+      "flag@0.001": 0.0074309978768577496
+    },
+    "slowloris-type-2": {
+      "n": 795,
+      "flag@0.01": 0.9836477987421384,
+      "flag@0.001": 0.0
+    },
+    "slowloris-type-3": {
+      "n": 860,
+      "flag@0.01": 0.9755813953488373,
+      "flag@0.001": 0.0011627906976744186
+    },
+    "slowloris-type-4": {
+      "n": 184,
+      "flag@0.01": 0.9565217391304348,
+      "flag@0.001": 0.0
+    },
+    "spoofed-source syn - hping3": {
+      "n": 374,
+      "flag@0.01": 0.6764705882352942,
+      "flag@0.001": 0.0
+    },
+    "stress - mhddos": {
+      "n": 154,
+      "flag@0.01": 0.8636363636363636,
+      "flag@0.001": 0.0
+    },
+    "syn flood - hping3": {
+      "n": 985,
+      "flag@0.01": 0.932994923857868,
+      "flag@0.001": 0.0
+    },
+    "tor - mhddos": {
+      "n": 243,
+      "flag@0.01": 0.9629629629629629,
+      "flag@0.001": 0.0
+    }
+  },
+  "dataset": "bccc-cpacket-ids-2026-grid-leaky",
+  "protocol": "random",
+  "fold": "all",
+  "model": "logreg",
+  "feature_set": "raw",
+  "transform": "default",
+  "base_model": "logreg",
+  "epochs_run": null,
+  "seed": 1,
+  "n_train": 235727,
+  "n_features": 320,
+  "device": "cpu",
+  "fit_seconds": 20.27,
+  "score_us_per_flow": 2.728
+}
