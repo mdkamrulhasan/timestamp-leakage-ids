@@ -48,15 +48,13 @@ python -m pytest tests -q      # synthetic data only, a few minutes on a CPU
 ## Citation
 
 ```bibtex
-@misc{hasan2026timestamp,
-  title         = {Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact},
-  author        = {Hasan, Kamrul},
-  year          = {2026},
-  eprint        = {2612.39747},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.CR},
-  doi           = {10.48550/arXiv.2612.39747},
-  url           = {https://arxiv.org/abs/2612.39747}
+@article{hasan2026timestamp,
+  title   = {Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact},
+  author  = {Hasan, Kamrul},
+  journal = {arXiv preprint arXiv:2612.39747},
+  year    = {2026},
+  doi     = {10.48550/arXiv.2612.39747},
+  url     = {https://arxiv.org/abs/2612.39747}
 }
 ```
 
