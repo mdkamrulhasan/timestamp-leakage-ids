@@ -1,7 +1,8 @@
 # Timestamp Leakage in Flow-Based Intrusion Detection Datasets
 
-Code and aggregate results for the paper *Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause,
-Prevalence, and Impact* (Kamrul Hasan, Grand Valley State University).
+Code and aggregate results for the paper [*Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause,
+Prevalence, and Impact*](https://arxiv.org/abs/2612.39747) (Kamrul Hasan, Grand Valley State University, 2026). If you
+use the code or the results, please [cite the paper](#citation).
 
 The NTLFlowLyzer flow meter writes a packet's absolute capture time into its inter-arrival-time (IAT) features when a
 flow direction holds a single packet. In datasets whose attacks were captured in their own time windows, capture time is
@@ -42,6 +43,21 @@ committed results without any dataset.
 
 ```bash
 python -m pytest tests -q      # synthetic data only, a few minutes on a CPU
+```
+
+## Citation
+
+```bibtex
+@misc{hasan2026timestamp,
+  title         = {Timestamp Leakage in Flow-Based Intrusion Detection Datasets: Root Cause, Prevalence, and Impact},
+  author        = {Hasan, Kamrul},
+  year          = {2026},
+  eprint        = {2612.39747},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CR},
+  doi           = {10.48550/arXiv.2612.39747},
+  url           = {https://arxiv.org/abs/2612.39747}
+}
 ```
 
 ## Licence
